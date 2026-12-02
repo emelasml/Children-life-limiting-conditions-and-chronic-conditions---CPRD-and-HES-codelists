@@ -1,0 +1,2460 @@
+medcode,CleansedReadCode,readterm,rawcat,cat
+47974,F130600,Aicardi Goutieres syndrome,neurology,neur
+98753,P228300,Aicardi syndrome,congenital,cong
+59855,F100300,Metachromatic leucodystrophy,Metabolic,meta
+59035,F100z00,Leucodystrophy NOS,Metabolic,meta
+43203,F100.00,Leucodystrophy,Metabolic,meta
+108041,C308200,X-linked adrenoleucodystrophy,Metabolic,meta
+25695,SP08800,Chronic graft-versus-host disease,Other,ollc
+22728,SP08700,Acute graft-versus-host disease,Other,ollc
+48211,F10y000,Alper's disease,Neurology,neur
+71526,PKyF.00,Alstrom syndrome,congenital,cong
+68181,P002.11,Hemianencephaly,congenital,cong
+38608,L250.11,Suspect fetal anencephaly,congenital,cong
+46583,P234.00,Hydranencephaly,congenital,cong
+94467,P0z..00,Anencephalus and similar anomalies NOS,congenital,cong
+11531,P00..00,Anencephalus,congenital,cong
+109394,P00y.00,Other specified anencephalus,congenital,cong
+72707,P0...00,Anencephalus and similar anomalies,congenital,cong
+66499,P00z.00,Anencephalus NOS,congenital,cong
+25306,PKyz511,Angelman syndrome,congenital,cong
+98617,PKyz711,Angelman syndrome,congenital,cong
+97059,PKyz700,Angelman's syndrome,congenital,cong
+61100,P51y.11,Transposition of aorta,congenital,cong
+69858,P510.00,Total great vessel transposition,congenital,cong
+102980,P511200,Incomplete great vessel transposition,congenital,cong
+48697,7A65000,Transposition of valve of vein,congenital,cong
+63390,P512.00,Corrected great vessel transposition,congenital,cong
+100622,P51z.11,Transposition of arterial trunk NEC,congenital,cong
+2816,P51..00,Transposition of great vessels,congenital,cong
+62169,P51y.00,Other specified transposition of great vessels,congenital,cong
+69061,D200011,Constitutional aplastic anaemia without malformation,Haematology,haem
+37539,D2...00,Aplastic and other anaemias,Haematology,haem
+15658,D201.00,Acquired aplastic anaemia,Haematology,haem
+102848,D200200,Constitutional aplastic anaemia with malformation,Haematology,haem
+21723,D201z00,Acquired aplastic anaemia NOS,Haematology,haem
+15422,D20..00,Aplastic anaemia,Haematology,haem
+41142,D204.00,Idiopathic aplastic anaemia,Haematology,haem
+68087,D20z.00,Aplastic anaemia NOS,Haematology,haem
+69027,D200.00,Constitutional aplastic anaemia,Haematology,haem
+23320,N233011,Arthrogryposis multiplex congenita.,congenital,cong
+38479,PFy0.00,Arthrogryposis multiplex congenita,congenital,cong
+60165,PFy4.00,Other arthrogryposis syndromes,congenital,cong
+31418,N233000,Arthrogryposis,congenital,cong
+66155,C306200,Argininosuccinic aciduria,Metabolic,meta
+73583,F14y000,Ataxia-telangiectasia,Neurology,neur
+96256,F37y100,Axonal sensorimotor neuropathy,Neurology,neur
+100175,PKyE.00,Barber-Say syndrome,congenital,cong
+44871,C308000,Medium chain acyl-CoA dehydrogenase deficiency,Metabolic,meta
+107840,C308100,Multiple acyl-CoA dehydrogenase deficiencies,Metabolic,meta
+56951,F101200,Spielmeyer-Vogt (Batten) disease,Metabolic,meta
+73742,F427K00,Lipofuscinosis NOS,Metabolic,meta
+97454,F427K11,Lipofuscinosis NEC,Metabolic,meta
+50554,Q48E.11,Periventricular leukomalacia,perinatal,peri
+19007,Q48E.00,Periventricular leucomalacia,perinatal,peri
+50444,PB61z00,Biliary atresia NOS,congenital,cong
+25597,PB61.00,Biliary atresia,congenital,cong
+6883,Q317000,Perinatal bronchopulmonary dysplasia,perinatal,peri
+21249,F232.00,Congenital quadriplegia,Neurology,neur
+9271,F240.00,Quadriplegia,Neurology,neur
+23566,Q490.00,Neonatal cardiac failure,perinatal,peri
+20822,Q48y100,Congenital cardiac failure,perinatal,peri
+3204,G55..00,Cardiomyopathy,circulatory,circ
+44272,F391B00,Cardiomyopathy in Duchenne muscular dystrophy,circulatory,circ
+9402,G55y.11,Secondary dilated cardiomyopathy,circulatory,circ
+7535,G554400,Primary dilated cardiomyopathy,circulatory,circ
+64837,G558200,Dystrophic cardiomyopathy,circulatory,circ
+41488,G554100,Constrictive cardiomyopathy,circulatory,circ
+8010,G551.00,Hypertrophic obstructive cardiomyopathy,circulatory,circ
+27683,G558100,Cardiomyopathy in myotonic dystrophy,circulatory,circ
+21852,G554200,Familial cardiomyopathy,circulatory,circ
+70855,G558000,Cardiomyopathy in Friedreich's ataxia,circulatory,circ
+22993,G55z.00,Cardiomyopathy NOS,circulatory,circ
+35540,F240100,Spastic tetraplegia,Neurology,neur
+48126,F232.11,Tetraplegia - congenital,Neurology,neur
+16117,F240.11,Tetraplegia,Neurology,neur
+109223,PJ50311,Trisomy 9 Mosaic Syndrome,congenital,cong
+65509,PJ50300,Trisomy 9,congenital,cong
+46787,PJ2z.11,TRISOMY 18 NOS,congenital,cong
+69476,PJ50200,Trisomy 8,congenital,cong
+19038,PJ1z.11,Trisomy 13 NOS,congenital,cong
+103873,PJ20.00,"Trisomy 18, meiotic nondisjunction",congenital,cong
+33642,PJ2..00,Edward's syndrome - trisomy 18,congenital,cong
+93133,PJ22.00,"Trisomy 18, translocation",congenital,cong
+43565,PJ11.00,"Trisomy 13, mosaicism",congenital,cong
+106114,PJ51400,Trisomy 9p syndrome,congenital,cong
+102102,PJ12.11,Partial trisomy 13 in Patau's syndrome,congenital,cong
+67234,PJ21.00,"Trisomy 18, mosaicism",congenital,cong
+107162,PJ22.11,Partial trisomy 18 in Edward's syndrome,congenital,cong
+72139,PJ10.00,"Trisomy 13, meiotic nondisjunction",congenital,cong
+46133,PJ12.00,"Trisomy 13, translocation",congenital,cong
+35665,PJ1..00,Patau's syndrome - trisomy 13,congenital,cong
+62395,C306100,Citrullinaemia,metabolic,meta
+109288,A411000,Sporadic Creutzfeldt-Jakob disease,neurology,neur
+48531,F11x700,Cerebral degeneration due to Jakob - Creutzfeldt disease,neurology,neur
+70709,4L49.00,Prion protein markers for Creutzfeldt-Jakob disease,neurology,neur
+38286,A411.00,Jakob-Creutzfeldt disease,neurology,neur
+54106,Eu02100,[X]Dementia in Creutzfeldt-Jakob disease,neurology,neur
+108947,PKyz.11,Cockayne's syndrome,congenital,cong
+36567,PKy6100,Cockayne syndrome,congenital,cong
+93561,P601z00,Congenital atresia of pulmonary valve NOS,congenital,cong
+3862,P601.00,Congenital atresia of the pulmonary valve,congenital,cong
+19584,Q401.00,Congenital cytomegalovirus infection,congenital,cong
+5393,F391000,Duchenne muscular dystrophy,neurology,neur
+22174,F390z00,Congenital hereditary muscular dystrophy NOS,neurology,neur
+64690,F390.00,Congenital hereditary muscular dystrophy,Neurology,neur
+5964,F39B.00,Muscular dystrophy,Neurology,neur
+53317,F383.00,Congenital and developmental myasthenia,Neurology,neur
+55634,Q442.00,Neonatal myasthenia gravis,Neurology,neur
+103722,F390500,Congenital myopathy,Neurology,neur
+34704,F390100,Central core disease,Neurology,neur
+36566,F390400,Nemaline body disease,Neurology,neur
+63786,K01w.00,Congenital nephrotic syndrome,genitourinary,geni
+111370,K01wz00,Congenital nephrotic syndrome NOS,genitourinary,geni
+110749,K01w200,Congenital nephrotic syndrome with focal glomerulosclerosis,genitourinary,geni
+72303,K01w000,Finnish nephrosis syndrome,genitourinary,geni
+58671,K0A5300,Heredtry nephrpthy NEC difus mesangial prolif glomnephrit,genitourinary,geni
+108591,K01w100,Drash syndrome,genitourinary,geni
+47342,Q48y000,Congenital renal failure,genitourinary,geni
+20151,Q400.00,Congenital rubella,congenital,cong
+25304,Q402300,Congenital toxoplasmosis,congenital,cong
+18321,PG56012,Conradi - Hunermann syndrome,congenital,cong
+21418,PKy6011,Cornelia de Lange syndrome,congenital,cong
+51323,R210z00,[D]Sudden infant death syndrome NOS,other,ollc
+94533,RyuC000,[X]Sudden infant death syndrome,other,ollc
+48288,R210200,[D]Nonspecific sudden infant death,other,ollc
+13581,R210.00,[D]Sudden infant death syndrome,other,ollc
+27475,13M3.00,Sudden infant death,other,ollc
+28178,BBa0.00,[M]Craniopharyngioma,cancer,onco
+100610,C370400,Arthropathy in cystic fibrosis,respiratory,resp
+36622,C370111,Meconium ileus in cystic fibrosis,respiratory,resp
+110454,C370700,Liver disease due to cystic fibrosis,respiratory,resp
+69017,C370100,Cystic fibrosis with meconium ileus,respiratory,resp
+18905,C370300,Cystic fibrosis with intestinal manifestations,respiratory,resp
+106858,1JW..00,Suspected cystic fibrosis,respiratory,resp
+93380,C10N100,Cystic fibrosis related diabetes mellitus,respiratory,resp
+65344,C370000,Cystic fibrosis with no meconium ileus,respiratory,resp
+100430,66k..00,Cystic fibrosis monitoring,respiratory,resp
+106432,C370900,Exacerbation of cystic fibrosis,respiratory,resp
+73065,C370y00,Cystic fibrosis with other manifestations,respiratory,resp
+102922,C370800,Cystic fibrosis related cirrhosis,respiratory,resp
+18914,C370200,Cystic fibrosis with pulmonary manifestations,respiratory,resp
+103224,C370500,Cystic fibrosis with distal intestinal obstruction syndrome,respiratory,resp
+6220,C370.00,Cystic fibrosis,respiratory,resp
+49770,C370z00,Cystic fibrosis NOS,respiratory,resp
+111077,C300800,Juvenile nephropathic cystinosis,Metabolic,meta
+32464,C300000,Cystinosis,Metabolic,meta
+59218,P10y000,Dandy - Walker syndrome with spina bifida,congenital,cong
+18537,P233.11,Dandy - Walker syndrome,congenital,cong
+10955,C391100,Di George syndrome,Haematology,haem
+103582,PJ33600,Chromosome 22q11 deletion syndrome,Haematology,haem
+65091,PJ33211,18q- syndrome,congenital,cong
+111120,PJ33113,18q deletion syndrome,congenital,cong
+105679,F25G.11,Dravet syndrome,Neurology,neur
+46794,PH3y800,Epidermolysis bullosa letalis,other,ollc
+35420,PH3y900,Epidermolysis bullosa dystrophica,other,ollc
+4272,PH3y200,Epidermolysis bullosa,other,ollc
+39017,PJ2z.00,Edward's syndrome NOS,congenital,cong
+9011,P543.00,Eisenmenger's complex,congenital,cong
+42784,P226.00,Microgyria,congenital,cong
+42636,C307y11,Methylmalonic acidaemia,metabolic,meta
+85988,P210.00,Hydromicrocephaly,congenital,cong
+33939,P21z.00,Microcephalus NOS,congenital,cong
+5712,P21..00,Microcephalus,congenital,cong
+69613,C377100,Mucolipidosis type III,metabolic,meta
+109608,C300A00,Congenital Fanconi syndrome,metabolic,meta
+34754,D200100,Fanconi's familial refractory anaemia,Haematology,haem
+64625,D200111,Fanconi's hypoplastic anaemia,Haematology,haem
+27377,F152200,Progressive bulbar palsy,Neurology,neur
+104054,PKyL.00,FG syndrome,congenital,cong
+66019,L254.11,Suspect fetal damage from maternal alcohol,congenital,cong
+66699,PK83.00,Fetus and newborn affected by maternal use of alcohol,congenital,cong
+97916,Q007111,Fetal alcohol syndrome,congenital,cong
+23945,PK80.00,Fetal alcohol syndrome,congenital,cong
+32603,PJyy400,Fragile X syndrome,congenital,cong
+10628,PJyy200,Fragile X chromosome,congenital,cong
+4165,F140.00,Friedreich's ataxia,Neurology,neur
+49181,F101400,Gangliosidosis,metabolic,meta
+20699,7H19500,Closure of gastrochisis,gastrointestinal,gast
+57139,C30y800,Glutaric aciduria Type 1,metabolic,meta
+55636,F130100,Hallervorden-Spatz disease,neurology,neur
+34161,P225.00,Holoprosencephaly,congenital,cong
+1204,G30..14,Heart attack,circulatory,circ
+241,G30..00,Acute myocardial infarction,circulatory,circ
+31210,B150100,Hepatoblastoma of liver,cancer,onco
+57677,BBL8.00,[M]Hepatoblastoma,cancer,onco
+54934,F030400,Encephalitis due to herpes simplex virus,neurology,neur
+41245,F030411,Herpes simplex encephalitis,neurology,neur
+27853,A789500,HIV disease resulting in Kaposi's sarcoma,Haematology,haem
+96751,AyuCB00,"[X]HIV disease result/haematological+immunologic abnorms,NEC",Haematology,haem
+107807,AyuC100,[X]HIV disease resulting in other viral infections,Haematology,haem
+69767,AyuC600,[X]HIV disease resulting in other non-Hodgkin's lymphoma,Haematology,haem
+44617,A789600,HIV disease resulting in Burkitt's lymphoma,Haematology,haem
+2835,43C3.11,HIV positive,Haematology,haem
+8281,A789A00,HIV disease resulting in wasting syndrome,Haematology,haem
+37006,A789000,HIV disease resulting in mycobacterial infection,Haematology,haem
+108054,A789511,HIV disease resulting in Kaposi sarcoma,Haematology,haem
+69766,A788200,HIV infection with persistent generalised lymphadenopathy,Haematology,haem
+66368,A789100,HIV disease resulting in cytomegaloviral disease,Haematology,haem
+105324,A789800,HIV disease resulting in multiple malignant neoplasms,Haematology,haem
+44288,R109.00,[D]Laboratory evidence of human immunodeficiency virus [HIV],Haematology,haem
+67575,A788W00,HIV disease resulting in unspecified malignant neoplasm,Haematology,haem
+65117,A789900,HIV disease resulting in lymphoid interstitial pneumonitis,Haematology,haem
+27641,A789300,HIV disease resulting in Pneumocystis carinii pneumonia,Haematology,haem
+51708,A789X00,"HIV dis reslt/oth mal neopl/lymph,h'matopoetc+reltd tissu",Haematology,haem
+71450,A788X00,HIV disease resulting/unspcf infectious+parasitic disease,Haematology,haem
+102252,AyuCC00,[X]HIV disease resulting in other specified conditions,Haematology,haem
+23951,A789200,HIV disease resulting in candidiasis,Haematology,haem
+104134,AyuC400,[X]HIV disease resulting/other infectious+parasitic diseases,Haematology,haem
+41185,Eu02400,[X]Dementia in human immunodef virus [HIV] disease,Haematology,haem
+50076,A789400,HIV disease resulting in multiple infections,Haematology,haem
+104717,A789311,HIV disease resulting in Pneumocystis jirovecii pneumonia,Haematology,haem
+102117,AyuC300,[X]HIV disease resulting in multiple infections,Haematology,haem
+16443,C375211,Hunter's syndrome,Metabolic,meta
+63652,F103000,Cerebral degeneration in Hunter's disease,Metabolic,meta
+103139,C375400,"Mucopolysaccharidosis, type IV",Metabolic,meta
+61650,C375200,"Mucopolysaccharidosis, type II",Metabolic,meta
+70439,C375300,"Mucopolysaccharidosis, type III",Metabolic,meta
+69381,C375100,"Mucopolysaccharidosis, type 1",Metabolic,meta
+104999,C375z00,Mucopolysaccharidosis NOS,Metabolic,meta
+62762,C375600,"Mucopolysaccharidosis, type VI",Metabolic,meta
+22851,C375.00,Mucopolysaccharidosis,Metabolic,meta
+3591,F134.00,Huntington's chorea,Neurology,neur
+37014,Eu02200,[X]Dementia in Huntington's disease,Neurology,neur
+33390,C375112,Hurler's syndrome,Metabolic,meta
+103891,C375.13,Hurler's syndrome,Metabolic,meta
+20772,P67..00,Hypoplastic left heart syndrome,congenital,cong
+96637,790M400,Biventricular repair of hypoplastic left heart syndrome,congenital,cong
+104239,Q48F.00,Hypoxic ischaemic encephalopathy of newborn,perinatal,peri
+45903,F100000,Krabbe's disease,Metabolic,meta
+8267,F363.00,Refsum's disease,Neurology,neur
+49322,F256z00,Infantile spasms NOS,Neurology,neur
+4478,F256.00,Infantile spasms,Neurology,neur
+39023,F256.12,West syndrome,Neurology,neur
+43005,Q200012,Intracranial haemorrhage in fetus or newborn,perinatal,peri
+34921,P22y111,Joubert syndrome,congenital,cong
+93963,F101600,Sandhoff disease,Metabolic,meta
+105956,C315200,Kearns-Sayre syndrome,other,ollc
+11513,PH30.00,Congenital ectodermal dysplasia,congenital,cong
+65121,PHz..11,Congenital ectodermal defect,congenital,cong
+36839,PFy1.00,Larsen's syndrome,other,ollc
+48300,F10y100,Leigh's disease,Neurology,neur
+34792,F250500,Lennox-Gastaut syndrome,Neurology,neur
+67927,C372300,Lesch-Nyhan syndrome,Metabolic,meta
+108623,C372.11,Lesch - Nyhan syndrome,Metabolic,meta
+62644,C372011,Lesch - Nyhan syndrome,Metabolic,meta
+97092,F100100,Schulz's disease,congenital,cong
+53382,F100200,Pelizaeus-Merzbacher disease,Metabolic,meta
+102338,F21y600,Vanishing white matter disease,Metabolic,meta
+108652,PyuAD00,[X]Li-Fraumeni syndrome,Haematology,haem
+28210,F391300,Other limb-girdle muscular dystrophy,Neurology,neur
+34950,P223.11,Lissencephaly,congenital,cong
+99711,C302511,Oculocerebrorenal syndrome,metabolic,meta
+59343,C302512,Oculocerebrorenal dystrophy,metabolic,meta
+16038,C303300,Maple syrup urine disease,metabolic,meta
+28663,PKy9200,Menke's syndrome,metabolic,meta
+44201,PB57.00,Microcolon,gastrointestinal,gast
+67762,F103100,Cerebral degeneration in mucopolysaccharidoses,metabolic,meta
+2298,F203.00,Exacerbation of multiple sclerosis,Neurology,neur
+96607,F206.00,Primary progressive multiple sclerosis,Neurology,neur
+684,F20..00,Multiple sclerosis,Neurology,neur
+96291,F204.00,Benign multiple sclerosis,Neurology,neur
+23730,F202.00,Generalised multiple sclerosis,Neurology,neur
+96246,F208.00,Secondary progressive multiple sclerosis,Neurology,neur
+40344,F200.00,Multiple sclerosis of the brain stem,Neurology,neur
+95972,F207.00,Relapsing and remitting multiple sclerosis,Neurology,neur
+20493,F20z.00,Multiple sclerosis NOS,Neurology,neur
+25429,F390300,Myotubular myopathy,Neurology,neur
+65343,F102100,Cerebral degeneration in Niemann-Pick disease,metabolic,meta
+46516,C327200,Niemann-Pick disease,metabolic,meta
+106012,Q48F.11,Perinatal hypoxic - ischaemic encephalopathy,perinatal,peri
+1391,C327100,Gaucher's disease,metabolic,meta
+42017,C306400,Hyperammonaemia,metabolic,meta
+16854,B927.00,Neurofibromatosis - Von Recklinghausen's disease,congenital,cong
+100900,B927.12,Neurofibromatosis type 1,congenital,cong
+765,BBe1.00,[M]Neurofibromatosis NOS,congenital,cong
+36785,BBe1.11,[M]Multiple neurofibromatosis,congenital,cong
+101052,B929.00,Neurofibromatosis type 2,congenital,cong
+23455,BBe1.12,[M]Von Recklinghausen's disease,congenital,cong
+12067,B927.11,Von Recklinghausen's disease,congenital,cong
+105186,P26..00,Disorder of neuronal migration and differentiation,congenital,cong
+110169,PKyD.00,Nicolaides-Baraitser syndrome,congenital,cong
+10166,C307000,Hyperglycinaemia,metabolic,meta
+59155,Fy04.11,Ondine's curse,neurology,neur
+15343,PG52.00,Osteopetrosis,other,ollc
+103646,PG52200,Osteopetrosis - tarda type,other,ollc
+44759,PG52000,Osteopetrosis - unclassified,other,ollc
+93177,PG52100,Osteopetrosis - congenita type,congenital,cong
+4158,PG51.00,Osteogenesis imperfecta,congenital,cong
+97751,PG51600,Osteogenesis imperfecta type IV,congenital,cong
+69436,PG51500,Osteogenesis imperfecta type III,congenital,cong
+58635,PG51300,Osteogenesis imperfecta type I,congenital,cong
+98662,PG51400,Osteogenesis imperfecta type II,congenital,cong
+53933,PG51z00,Osteogenesis imperfecta NOS,congenital,cong
+103017,PG51200,Osteogenesis imperfecta - unclassifiable,congenital,cong
+35649,C31y200,Oxalosis,Metabolic,meta
+102921,F10y200,PEHO syndrome,Neurology,neur
+61769,PKyC.00,Pena-Shokeir syndrome type I,congenital,cong
+48084,PKy9400,Zellweger's syndrome,congenital,cong
+50251,PF55100,Acrocephalosyndactyly (Pfeiffer),congenital,cong
+25657,A752.00,Pfeiffer's disease,congenital,cong
+46110,A75..12,Pfeiffer's disease,congenital,cong
+59001,C310112,Pompe's disease,Metabolic,meta
+23960,PD03011,Potter's syndrome,genitourinary,geni
+73612,PE02.00,Potter's facies,genitourinary,geni
+63634,PD00000,Bilateral renal agenesis,genitourinary,geni
+10956,PKy9300,Prader - Willi syndrome,congenital,cong
+27280,PKy0.12,Prader-Willi syndrome,congenital,cong
+41461,PKy0.11,Prader-Willi Syndrome,congenital,cong
+94925,Pyu9D00,[X]Primary ciliary dyskinesia,respiratory,resp
+30119,C1zy100,Progeria,Metabolic,meta
+108131,F146.00,Early onset cerebellar ataxia with hypogonadism,Neurology,neur
+32874,C362z11,Acidaemia NOS,Metabolic,meta
+42643,PK64.00,Proteus syndrome,congenital,cong
+51911,P74z800,Atresia of pulmonary vein,congenital,cong
+31112,P732.00,Pulmonary artery atresia,congenital,cong
+32508,P738.00,Atresia of pulmonary artery with septal defect,congenital,cong
+245,G410.00,Primary pulmonary hypertension,congenital,cong
+63359,C315000,Pyruvate dehydrogenase deficiency,Metabolic,meta
+61930,Kyu2.00,[X]Renal failure,genitourinary,geni
+11773,7L1A.11,Dialysis for renal failure,genitourinary,geni
+6712,K050.00,End stage renal failure,genitourinary,geni
+53852,K05..12,End stage renal failure,genitourinary,geni
+512,K05..00,Chronic renal failure,genitourinary,geni
+31042,Eu84200,[X]Rett's syndrome,Neurology,neur
+33353,F11y000,Reye's syndrome,Neurology,neur
+43325,PKy7300,Rubenstein - Tayi syndrome,congenital,cong
+52677,A412.00,Subacute sclerosing panencephalitis,Neurology,neur
+43712,C375311,Sanfilippo syndrome,Metabolic,meta
+111036,C375.18,Sanfilippo's syndrome,Metabolic,meta
+28824,P240200,Schizencephaly,Neurology,neur
+48293,C392100,Severe combined immunodeficiency,Haematology,haem
+49542,C392500,Severe combined immunodef with low or normal B-cell numbers,Haematology,haem
+31541,C392300,Severe combined immunodefiency with reticular dysgenesis,Haematology,haem
+66073,C392400,Severe combined immunodef with low T- and B-cell numbers,Haematology,haem
+24437,PB5z.12,Short bowel syndrome,gastrointestinal,gast
+23775,J62y.12,Liver failure NOS,gastrointestinal,gast
+39945,J600011,Acute liver failure,gastrointestinal,gast
+21769,J625.11,[X] Liver failure,gastrointestinal,gast
+14242,42D4.00,RBC's - sickle cells present,Haematology,haem
+33522,PKy6300,Smith - Lemli - Opitz syndrome,congenital,cong
+33811,PG4D.00,Metaphyseal chondrodysplasia,congenital,cong
+48184,PG4E.00,Spondylometaphyseal dysplasia,congenital,cong
+46790,P10..00,Spina bifida with hydrocephalus,congenital,cong
+50565,P100200,Thoracic spina bifida with hydrocephalus,congenital,cong
+103284,P102300,Lumbar spina bifida with hydrocephalus - open,congenital,cong
+47288,P102z00,Spina bifida with hydrocephalus - open NOS,congenital,cong
+109243,P100100,Cervical spina bifida with hydrocephalus,congenital,cong
+90482,P103z11,Thoracolumbar spina bifida with hydrocephalus - closed,congenital,cong
+57113,P100300,Lumbar spina bifida with hydrocephalus,congenital,cong
+42497,P100.00,Unspecified spina bifida with hydrocephalus,congenital,cong
+3947,P1...00,Spina bifida,congenital,cong
+21802,P1z..00,Spina bifida NOS,congenital,cong
+93902,P103.00,Spina bifida with hydrocephalus - closed,congenital,cong
+106579,Pyu0400,[X]Unspecified spina bifida with hydrocephalus,congenital,cong
+98811,P102.00,Spina bifida with hydrocephalus - open,congenital,cong
+73085,P10y.00,Other specified spina bifida with hydrocephalus,congenital,cong
+60623,P102400,Sacral spina bifida with hydrocephalus - open,congenital,cong
+64717,P10z.00,Spina bifida with hydrocephalus NOS,congenital,cong
+57243,P102200,Thoracic spina bifida with hydrocephalus - open,congenital,cong
+5306,P100000,"Spina bifida with hydrocephalus, unspecified",congenital,cong
+98298,P100z00,Spina bifida with hydrocephalus NOS,congenital,cong
+9179,F151.00,Spinal muscular atrophy,Neurology,neur
+95615,F150.11,Infantile spinal muscular atrophy,Neurology,neur
+101222,F151111,Juvenile spinal muscular atrophy,Neurology,neur
+70572,F151000,Unspecified spinal muscular atrophy,Neurology,neur
+57632,F151z00,Spinal muscular atrophy NOS,Neurology,neur
+33334,F150.00,Werdnig - Hoffmann disease,Neurology,neur
+16711,PKy7B00,Stickler syndrome,congenital,cong
+102171,C304400,Sulphite oxidase deficiency,metabolic,meta
+53517,PB33.12,Congenital aganglionic megacolon,gastrointestinal,gast
+52258,PB33.00,Total intestinal aganglionosis,gastrointestinal,gast
+73539,P51z.00,Great vessel transposition NOS,congenital,cong
+64470,7904y00,Other correction of transposition of great vessels OS,congenital,cong
+38411,7904z00,Other correction of transposition of great vessels NOS,congenital,cong
+108021,790Jz00,Other repair of transposition of great arteries NOS,congenital,cong
+28355,7904,Other correction of transposition of great vessels,congenital,cong
+110833,PJ50400,Trisomy 10,congenital,cong
+72265,PJ1z.00,Patau's syndrome NOS,congenital,cong
+4479,PK5..00,Tuberous sclerosis,congenital,cong
+60673,PKyz000,"Ullrich - Feichtiger syndrome, chimaera",neurology,neur
+60079,PJ63z11,Bonnevie-Ullrich syndrome NOS,neurology,neur
+48879,J637.00,Hepatic veno-occlusive disease,gastrointestinal,gast
+108922,K01w112,Wilms' tumour + nephrotic syndrome + pseudohermaphroditism,congenital,cong
+17314,BBL7112,[M]Wilms' tumour,cancer,onco
+7945,F256000,Hypsarrhythmia,neurology,neur
+16087,PKy4.00,William syndrome,congenital,cong
+23415,F256100,Salaam attacks,Neurology,neur
+31663,2826,O/E - salaam attack,Neurology,neur
+33948,PJ32.11,Wolff - Hirschorn syndrome,congenital,cong
+106926,PKyP.11,Wolfram syndrome,metabolic,meta
+109868,C327300,Wolman disease,Metabolic,meta
+105035,F211.00,Schilder's disease,Neurology,neur
+15907,B16z.00,Malignant neoplasm gallbladder/extrahepatic bile ducts NOS,cancer,onco
+51921,B306200,Malignant neoplasm of pubis,cancer,onco
+42070,B345.00,Malignant neoplasm of lower-outer quadrant of female breast,cancer,onco
+31574,BBb0.00,"[M]Glioma, malignant",cancer,onco
+45222,B343.00,Malignant neoplasm of lower-inner quadrant of female breast,cancer,onco
+31546,B341.00,Malignant neoplasm of central part of female breast,cancer,onco
+95458,B300300,Malignant neoplasm of nasal bone,cancer,onco
+94220,B540100,Malignant neoplasm of adrenal medulla,cancer,onco
+49132,B517100,Malignant neoplasm of medulla oblongata,cancer,onco
+68155,B430100,Malignant neoplasm of fundus of corpus uteri,cancer,onco
+108638,B305A00,Malignant neoplasm of third metacarpal bone,cancer,onco
+110993,B305800,Malignant neoplasm of first metacarpal bone,cancer,onco
+10946,B136.00,Malignant neoplasm of ascending colon,cancer,onco
+45071,B314.00,Malignant neoplasm of connective and soft tissue of abdomen,cancer,onco
+63925,ByuA200,"[X]Malignant neoplasm of meninges, unspecified",cancer,onco
+9088,B130.00,Malignant neoplasm of hepatic flexure of colon,cancer,onco
+10864,B132.00,Malignant neoplasm of descending colon,cancer,onco
+3213,B430.00,"Malignant neoplasm of corpus uteri, excluding isthmus",cancer,onco
+16967,B432.00,Malignant neoplasm of overlapping lesion of corpus uteri,cancer,onco
+70380,B335000,Malignant neoplasm of skin of axillary fold,cancer,onco
+101805,B507000,Malignant neoplasm of lacrimal sac,cancer,onco
+108363,B509.00,Malignant melanoma of eye,cancer,onco
+23711,BBg1000,"[M]Malignant lymphoma, diffuse NOS",cancer,onco
+12582,B224100,Malignant neoplasm of lower lobe of lung,cancer,onco
+23480,B335900,Malignant neoplasm of perianal skin,cancer,onco
+61194,B337z00,Malignant neoplasm of skin of lower limb or hip NOS,cancer,onco
+15868,B335z00,"Malignant neoplasm of skin of trunk, excluding scrotum, NOS",cancer,onco
+68964,BBgA.00,"[M]Malignant lymphoma, centroblastic-centrocytic, diffuse",cancer,onco
+68332,ByuC600,[X]2ndry malignant neoplasm/oth+unspec parts/nervous system,cancer,onco
+31188,B224.00,"Malignant neoplasm of lower lobe, bronchus or lung",cancer,onco
+106915,B073100,Malignant neoplasm of nasopharyngeal soft palate surface,cancer,onco
+319,B21..00,Malignant neoplasm of larynx,cancer,onco
+3903,B22z.00,Malignant neoplasm of bronchus or lung NOS,cancer,onco
+107916,B201000,Malignant neoplasm of auditory (Eustachian) tube,cancer,onco
+54685,B326100,Malignant melanoma of upper arm,cancer,onco
+46153,B443.00,Malignant neoplasm of parametrium,cancer,onco
+52511,B515.00,Malignant neoplasm of cerebral ventricles,cancer,onco
+33869,BBgR.00,"[M]Malignant lymphoma, large cell, diffuse NOS",cancer,onco
+71652,BBgP.00,"[M]Malignant lymphoma, mixed small and large cell, diffuse",cancer,onco
+52570,B487.00,"Malignant neoplasm, overlapping lesion of penis",cancer,onco
+17841,B481.00,Malignant neoplasm of glans penis,cancer,onco
+66270,B000000,"Malignant neoplasm of upper lip, external",cancer,onco
+40595,Byu2000,"[X]Malignant neoplasm of bronchus or lung, unspecified",cancer,onco
+103796,B051.00,Malignant neoplasm of vestibule of mouth,cancer,onco
+94441,B003300,"Malignant neoplasm of lower lip, oral aspect",cancer,onco
+42153,B32y.00,Malignant melanoma of other specified skin site,cancer,onco
+16500,B58z.00,Secondary malignant neoplasm of other specified site NOS,cancer,onco
+73744,B322z00,Malignant melanoma of ear and external auricular canal NOS,cancer,onco
+98740,B000z00,"Malignant neoplasm of upper lip, vermilion border NOS",cancer,onco
+87113,B54X.00,"Malignant neoplasm-pluriglandular involvement,unspecified",cancer,onco
+107878,B213200,Malignant neoplasm of cuneiform cartilage,cancer,onco
+5842,B58..00,Secondary malignant neoplasm of other specified sites,cancer,onco
+97547,B551200,Malignant neoplasm of intrathoracic site NOS,cancer,onco
+40598,Byu7.00,[X]Malignant neoplasm of female genital organs,cancer,onco
+40592,Byu5.00,[X]Malignant neoplasm of mesothelial and soft tissue,cancer,onco
+49145,B58y700,Secondary malignant neoplasm of penis,cancer,onco
+18712,B4A..11,Renal malignant neoplasm,cancer,onco
+68399,B004200,"Malignant neoplasm of lip unspecified, mucosa",cancer,onco
+50777,B524600,"Malignant neoplasm,overlap lesion periph nerve & auton ns",cancer,onco
+70942,B510400,Malignant neoplasm of hypothalamus,cancer,onco
+63979,B013100,Malignant neoplasm of frenulum linguae,cancer,onco
+73213,B581.00,Secondary malignant neoplasm of other urinary organs,cancer,onco
+33843,B583.00,Secondary malignant neoplasm of brain and spinal cord,cancer,onco
+53910,B453.00,Malignant neoplasm of clitoris,cancer,onco
+43761,B451.00,Malignant neoplasm of labia majora,cancer,onco
+16639,ZV10300,[V]Personal history of malignant neoplasm of breast,cancer,onco
+72127,B484.00,Malignant neoplasm of epididymis,cancer,onco
+95182,B308100,Malignant neoplasm of talus,cancer,onco
+38488,B013z00,Malignant neoplasm of ventral tongue surface NOS,cancer,onco
+107258,B011100,Malignant neoplasm of midline of tongue,cancer,onco
+58903,B550z00,"Malignant neoplasm of head, neck and face NOS",cancer,onco
+46255,B327.00,Malignant melanoma of lower limb and hip,cancer,onco
+42429,B33X.00,Malignant neoplasm overlapping lesion of skin,cancer,onco
+66457,ZV10y00,[V]Personal history of other specified malignant neoplasm,cancer,onco
+111311,B317.00,"Malignant neoplasm, overlap lesion connective & soft tissue",cancer,onco
+50696,B62y100,"Malignant lymphoma NOS of lymph nodes of head, face and neck",cancer,onco
+110433,B574100,Secondary malignant neoplasm of jejunum,cancer,onco
+40671,Byu8.00,[X]Malignant neoplasm of male genital organs,cancer,onco
+26134,B064000,"Malignant neoplasm of epiglottis, free border",cancer,onco
+61064,B24X.00,"Malignant neoplasm of mediastinum, part unspecified",cancer,onco
+24397,B061.00,Malignant neoplasm of tonsillar fossa,cancer,onco
+50157,G210.00,Malignant hypertensive heart disease,cancer,onco
+4137,B570.00,Secondary malignant neoplasm of lung,cancer,onco
+16213,B572.00,Secondary malignant neoplasm of pleura,cancer,onco
+21698,B221z00,Malignant neoplasm of main bronchus NOS,cancer,onco
+69761,B00zz00,"Malignant neoplasm of lip, vermilion border NOS",cancer,onco
+54134,B223z00,"Malignant neoplasm of middle lobe, bronchus or lung NOS",cancer,onco
+68018,ZV10011,[V]Personal history of malignant neoplasm of anus,cancer,onco
+58177,ZV10015,[V]Personal history of malignant neoplasm of liver,cancer,onco
+57727,ZV10014,[V]Personal history of malignant neoplasm of large intestine,cancer,onco
+62785,ZV10017,[V]Personal history of malignant neoplasm of rectum,cancer,onco
+51001,ZV10016,[V]Personal history of malignant neoplasm of oesophagus,cancer,onco
+99931,ZV10019,[V]Personal history of malignant neoplasm of tongue,cancer,onco
+49447,ZV10018,[V]Personal history of malignant neoplasm of stomach,cancer,onco
+40608,ByuB.00,[X]Malignant neoplasm of thyroid and other endocrine glands,cancer,onco
+70928,B022.00,Malignant neoplasm of sublingual gland,cancer,onco
+30577,B336200,Malignant neoplasm of skin of fore-arm,cancer,onco
+100002,B062z00,Malignant neoplasm of tonsillar fossa NOS,cancer,onco
+67211,B523z00,Malignant neoplasm of spinal meninges NOS,cancer,onco
+47810,B59..00,Malignant neoplasm of unspecified site,cancer,onco
+94355,B55y200,Malignant neoplasm of flank NOS,cancer,onco
+62182,B200300,Malignant neoplasm of vestibule of nose,cancer,onco
+110766,B521000,Malignant neoplasm of cerebral dura mater,cancer,onco
+57427,B62y000,Malignant lymphoma NOS of unspecified site,cancer,onco
+54305,B327200,Malignant melanoma of knee,cancer,onco
+53515,B332.00,Malignant neoplasm skin of ear and external auricular canal,cancer,onco
+49360,B031.00,Malignant neoplasm of lower gum,cancer,onco
+38978,B15z.00,Malignant neoplasm of liver and intrahepatic bile ducts NOS,cancer,onco
+24511,BB09.00,"[M]Malignant tumour, giant cell type",cancer,onco
+95629,B325500,Malignant melanoma of perineum,cancer,onco
+53369,B327900,Malignant melanoma of great toe,cancer,onco
+67451,B30W.00,Malignant neoplasm/overlap lesion/bone+articulr cartilage,cancer,onco
+57260,B322.00,Malignant melanoma of ear and external auricular canal,cancer,onco
+111289,B002000,"Malignant neoplasm of upper lip, buccal aspect",cancer,onco
+65625,B324.00,Malignant melanoma of scalp and neck,cancer,onco
+69951,B055100,Malignant neoplasm of roof of mouth,cancer,onco
+65164,B326.00,Malignant melanoma of upper limb and shoulder,cancer,onco
+62080,B332100,Malignant neoplasm of skin of external auditory meatus,cancer,onco
+35816,ZV10511,[V]Personal history of malignant neoplasm of bladder,cancer,onco
+41931,B550100,Malignant neoplasm of cheek NOS,cancer,onco
+9618,B56..00,Secondary and unspecified malignant neoplasm of lymph nodes,cancer,onco
+99493,B002.00,"Malignant neoplasm of upper lip, inner aspect",cancer,onco
+97593,BBZG.00,"[M]Ameloblastoma, malignant",cancer,onco
+71301,BBQA100,"[M]Struma ovarii, malignant",cancer,onco
+63105,B62y500,Malignant lymphoma NOS of lymph node inguinal region and leg,cancer,onco
+45267,B55z.00,Malignant neoplasm of other and ill defined site NOS,cancer,onco
+15027,B62yz00,Malignant lymphoma NOS,cancer,onco
+27483,B240.00,Malignant neoplasm of thymus,cancer,onco
+89593,B151200,Malignant neoplasm of intrahepatic biliary passages,cancer,onco
+55588,Byu7300,"[X]Malignant neoplasm of female genital organ, unspecified",cancer,onco
+10698,B450100,Malignant neoplasm of vaginal vault,cancer,onco
+55953,B300400,Malignant neoplasm of occipital bone,cancer,onco
+15036,B626.00,Malignant mast cell tumours,cancer,onco
+62840,B013.00,Malignant neoplasm of ventral surface of tongue,cancer,onco
+57235,B410000,Malignant neoplasm of endocervical canal,cancer,onco
+56715,B34y.00,Malignant neoplasm of other site of female breast,cancer,onco
+16280,B550400,Malignant neoplasm of neck NOS,cancer,onco
+47205,B017.00,Malignant overlapping lesion of tongue,cancer,onco
+37096,B015.00,"Malignant neoplasm of tongue, junctional zone",cancer,onco
+91586,B311400,Malignant neoplasm of connective and soft tissue of finger,cancer,onco
+40014,B310100,Malignant neoplasm of soft tissue of face,cancer,onco
+54494,B350.00,Malignant neoplasm of nipple and areola of male breast,cancer,onco
+72668,G210100,Malignant hypertensive heart disease with CCF,cancer,onco
+28163,B13z.00,Malignant neoplasm of colon NOS,cancer,onco
+48519,B065.00,Malignant neoplasm of junctional region of epiglottis,cancer,onco
+64602,B470.00,Malignant neoplasm of undescended testis,cancer,onco
+51795,B545000,Malignant neoplasm of glomus jugulare,cancer,onco
+68641,B517z00,Malignant neoplasm of brain stem NOS,cancer,onco
+31673,BBX1.12,"[M]Osteoclastoma, malignant",cancer,onco
+95783,B17yz00,Malignant neoplasm of specified site of pancreas NOS,cancer,onco
+66750,B24z.00,"Malignant neoplasm of heart, thymus and mediastinum NOS",cancer,onco
+109745,B32G.00,Malignant melanoma stage IV M1a,cancer,onco
+19162,B493.00,Malignant neoplasm of anterior wall of urinary bladder,cancer,onco
+42416,B105.00,Malignant neoplasm of lower third of oesophagus,cancer,onco
+96635,B17y000,Malignant neoplasm of ectopic pancreatic tissue,cancer,onco
+50152,B306500,Malignant sacral teratoma,cancer,onco
+50789,B103.00,Malignant neoplasm of upper third of oesophagus,cancer,onco
+85190,F562100,Malignant positional vertigo,cancer,onco
+31102,B49z.00,Malignant neoplasm of urinary bladder NOS,cancer,onco
+26034,B591.00,Other malignant neoplasm NOS,cancer,onco
+61390,B540000,Malignant neoplasm of adrenal cortex,cancer,onco
+59076,4E33.00,Sputum: malignant cells,cancer,onco
+69671,B010.11,Malignant neoplasm of posterior third of tongue,cancer,onco
+59381,B500100,Malignant neoplasm of iris,cancer,onco
+72723,B430000,Malignant neoplasm of cornu of corpus uteri,cancer,onco
+27509,BBP1.00,"[M]Mesothelioma, malignant",cancer,onco
+9237,B21z.00,Malignant neoplasm of larynx NOS,cancer,onco
+96802,B11y100,Malignant neoplasm of posterior wall of stomach NEC,cancer,onco
+86820,BBP7.00,"[M]Mesothelioma, biphasic type, malignant",cancer,onco
+44452,B300C00,Malignant neoplasm of vomer,cancer,onco
+101988,B060100,Malignant neoplasm of palatine tonsil,cancer,onco
+41515,ByuA100,"[X]Malignant neoplasm/central nervous system, unspecified",cancer,onco
+7805,B440.00,Malignant neoplasm of ovary,cancer,onco
+47734,BBP5.00,"[M]Epithelioid mesothelioma, malignant",cancer,onco
+60162,Byu5A00,[X]Malignant neoplasm overlapping lesion of skin,cancer,onco
+45077,B335700,Malignant neoplasm of skin of back,cancer,onco
+33444,B221100,Malignant neoplasm of hilus of lung,cancer,onco
+65357,B507100,Malignant neoplasm of nasolacrimal duct,cancer,onco
+59520,B300200,Malignant neoplasm of malar bone,cancer,onco
+18245,B330.00,Malignant neoplasm of skin of lip,cancer,onco
+30747,B336.00,Malignant neoplasm of skin of upper limb and shoulder,cancer,onco
+39027,ByuC000,[X]Malignant neoplasm of other specified sites,cancer,onco
+54234,B334.00,Malignant neoplasm of scalp and skin of neck,cancer,onco
+44884,B4Ay.00,Malignant neoplasm of other urinary organs,cancer,onco
+39897,B081.00,Malignant neoplasm of pyriform sinus,cancer,onco
+64686,B340100,Malignant neoplasm of areola of female breast,cancer,onco
+42218,B55y.00,Malignant neoplasm of other specified sites,cancer,onco
+100035,1J0L.00,Suspected malignant mesothelioma,cancer,onco
+46008,B333z00,Malignant neoplasm skin other and unspec part of face NOS,cancer,onco
+43479,B121.00,Malignant neoplasm of jejunum,cancer,onco
+27528,B303.00,"Malignant neoplasm of ribs, sternum and clavicle",cancer,onco
+45490,B430z00,Malignant neoplasm of corpus uteri NOS,cancer,onco
+63568,B524000,"Malignant neoplasm of peripheral nerves of head, face & neck",cancer,onco
+24048,B180200,Malignant neoplasm of retrocaecal tissue,cancer,onco
+99096,Byu2300,[X]Malignant neopl/overlapping les/resp+intrathoracic organs,cancer,onco
+63699,BBk0.00,"[M]Malignant lymphoma, nodular NOS",cancer,onco
+60092,B62y700,Malignant lymphoma NOS of spleen,cancer,onco
+47683,ZV10512,[V]Personal history of malignant neoplasm of kidney,cancer,onco
+28881,ZV10513,[V]Personal history of malignant neoplasm of kidney,cancer,onco
+38481,BBTK.00,"[M]Epithelioid haemangioendothelioma, malignant",cancer,onco
+17887,B62x.00,Malignant lymphoma otherwise specified,cancer,onco
+50505,B326000,Malignant melanoma of shoulder,cancer,onco
+67217,B55y100,Malignant neoplasm of trunk NOS,cancer,onco
+65434,B62z.00,Malignant neoplasms of lymphoid and histiocytic tissue NOS,cancer,onco
+61663,ZV76500,[V]Screening for malignant neoplasm of oral cavity,cancer,onco
+61716,B524100,"Malignant neoplasm of peripheral nerve,upp limb,incl should",cancer,onco
+57184,Byu4200,[X]Oth malignant neoplasm/skin of oth+unspecfd parts of face,cancer,onco
+93778,B1z1z00,Malignant neoplasm of spleen NOS,cancer,onco
+50296,B000100,"Malignant neoplasm of upper lip, lipstick area",cancer,onco
+22524,B58yz00,Secondary malignant neoplasm of other specified site NOS,cancer,onco
+24675,B07..00,Malignant neoplasm of nasopharynx,cancer,onco
+39554,B063.00,Malignant neoplasm of vallecula,cancer,onco
+89909,B003200,"Malignant neoplasm of lower lip, mucosa",cancer,onco
+49403,B333100,Malignant neoplasm of skin of chin,cancer,onco
+55246,B20z.00,Malignant neoplasm of accessory sinus NOS,cancer,onco
+58871,B623z00,Malignant histiocytosis NOS,cancer,onco
+96003,B055000,Malignant neoplasm of junction of hard and soft palate,cancer,onco
+23861,B551100,Malignant neoplasm of chest wall NOS,cancer,onco
+18616,B58y.00,Secondary malignant neoplasm of other specified sites,cancer,onco
+60335,B58y400,Secondary malignant neoplasm of vulva,cancer,onco
+73988,B524500,Malignant neoplasm of peripheral nerve of pelvis,cancer,onco
+54636,B203.00,Malignant neoplasm of ethmoid sinus,cancer,onco
+9505,B582600,Secondary malignant neoplasm of skin of breast,cancer,onco
+62126,B510500,Malignant neoplasm of thalamus,cancer,onco
+28241,B496.00,Malignant neoplasm of ureteric orifice,cancer,onco
+67236,B512000,Malignant neoplasm of hippocampus,cancer,onco
+105797,B304100,Malignant neoplasm of acromion,cancer,onco
+60134,B581000,Secondary malignant neoplasm of ureter,cancer,onco
+37590,B052.00,Malignant neoplasm of hard palate,cancer,onco
+61692,B004.00,"Malignant neoplasm of lip unspecified, inner aspect",cancer,onco
+46613,B18y.00,Malignant neoplasm of specified parts of peritoneum,cancer,onco
+48073,B510000,Malignant neoplasm of basal ganglia,cancer,onco
+48537,B17y.00,Malignant neoplasm of other specified sites of pancreas,cancer,onco
+34012,B08..00,Malignant neoplasm of hypopharynx,cancer,onco
+102151,B060200,Malignant neoplasm of overlapping lesion of tonsil,cancer,onco
+35357,B14..00,"Malignant neoplasm of rectum, rectosigmoid junction and anus",cancer,onco
+69981,BBe7.00,"[M]Neurilemmoma, malignant",cancer,onco
+30322,ZV10500,[V]Personal history of malignant neoplasm of urinary organ,cancer,onco
+91895,B064100,Malignant neoplasm of glossoepiglottic fold,cancer,onco
+1220,B13..00,Malignant neoplasm of colon,cancer,onco
+38931,B4y..00,Malignant neoplasm of genitourinary organ OS,cancer,onco
+38862,B490.00,Malignant neoplasm of trigone of urinary bladder,cancer,onco
+59036,B300.00,Malignant neoplasm of bones of skull and face,cancer,onco
+54631,B306.00,"Malignant neoplasm of pelvic bones, sacrum and coccyx",cancer,onco
+60052,B55yz00,Malignant neoplasm of specified site NOS,cancer,onco
+37553,B007.00,"Malignant neoplasm of lip, unspecified",cancer,onco
+15709,B1...00,Malignant neoplasm of digestive organs and peritoneum,cancer,onco
+56954,B337200,Malignant neoplasm of skin of knee,cancer,onco
+61741,B304200,Malignant neoplasm of humerus,cancer,onco
+95016,B0z1.00,Malignant neoplasm of Waldeyer's ring,cancer,onco
+93842,B062300,Malignant neoplasm of palatopharyngeal arch,cancer,onco
+43940,B431.00,Malignant neoplasm of isthmus of uterine body,cancer,onco
+53599,B300100,Malignant neoplasm of frontal bone,cancer,onco
+26448,B060000,Malignant neoplasm of faucial tonsil,cancer,onco
+37112,B6...11,Malignant neoplasm of histiocytic tissue,cancer,onco
+105488,B36..00,Local recurrence of malignant tumour of breast,cancer,onco
+94390,B070.00,Malignant neoplasm of roof of nasopharynx,cancer,onco
+67339,BBp2.00,[M]Malignant mastocytosis,cancer,onco
+59004,B072.00,Malignant neoplasm of lateral wall of nasopharynx,cancer,onco
+54352,B336300,Malignant neoplasm of skin of hand,cancer,onco
+68027,ByuA000,[X]Malignant neoplasm/other and unspecified cranial nerves,cancer,onco
+90124,B067.00,Malignant neoplasm of posterior wall of oropharynx,cancer,onco
+96226,ByuC100,[X]Malignant neoplasm/overlap lesion/other+ill-defined sites,cancer,onco
+46877,BBgL.00,"[M]Malignant lymphoma, small lymphocytic NOS",cancer,onco
+60275,BBgJ.00,"[M]Malignant lymphoma, centroblastic type NOS",cancer,onco
+43392,B483.00,"Malignant neoplasm of penis, part unspecified",cancer,onco
+42579,B62y300,Malignant lymphoma NOS of intra-abdominal lymph nodes,cancer,onco
+43614,B30X.00,"Malignant neoplasm/bones+articular cartilage/limb,unspfd",cancer,onco
+101778,B442.00,Malignant neoplasm of broad ligament,cancer,onco
+65106,B44z.00,Malignant neoplasm of uterine adnexa NOS,cancer,onco
+63994,BBgS.00,"[M]Malignant lymphoma, large cell, cleaved, diffuse",cancer,onco
+55946,B574000,Secondary malignant neoplasm of duodenum,cancer,onco
+58015,BBgQ.00,[M]Malignant lymphomatous polyposis,cancer,onco
+105613,B161300,Malignant neoplasm of sphincter of Oddi,cancer,onco
+43390,B12z.00,Malignant neoplasm of small intestine NOS,cancer,onco
+63574,BBEC.00,[M]Malignant melanoma in junctional naevus,cancer,onco
+47767,B486.00,Malignant neoplasm of scrotum,cancer,onco
+95671,Byu5700,"[X]Malignant neoplasm of peritoneum, unspecified",cancer,onco
+52141,ZV10414,[V]Personal history of malignant neoplasm of ovary,cancer,onco
+48808,ZV10416,[V]Personal history of malignant neoplasm of testis,cancer,onco
+109429,ZV10412,[V]Personal history of malignant neoplasm of genital organ,cancer,onco
+53629,B325200,Malignant melanoma of buttock,cancer,onco
+70383,BBM0100,"[M]Brenner tumour, malignant",cancer,onco
+28665,B07z.00,Malignant neoplasm of nasopharynx NOS,cancer,onco
+99001,B002100,"Malignant neoplasm of upper lip, frenulum",cancer,onco
+98537,B201100,Malignant neoplasm of tympanic cavity,cancer,onco
+95480,B001100,"Malignant neoplasm of lower lip, lipstick area",cancer,onco
+13252,B4...00,Malignant neoplasm of genitourinary organ,cancer,onco
+12490,B550200,Malignant neoplasm of nose NOS,cancer,onco
+12499,Byu6.00,[X]Malignant neoplasm of breast,cancer,onco
+47862,B213300,Malignant neoplasm of thyroid cartilage,cancer,onco
+7593,H51y700,Malignant pleural effusion,cancer,onco
+61542,BBQ7400,"[M]Malignant teratoma, undifferentiated type",cancer,onco
+91457,Byu5900,"[X]Malignant neoplasm/connective + soft tissue,unspecified",cancer,onco
+55630,B07y.00,Malignant neoplasm of other specified site of nasopharynx,cancer,onco
+54632,B321.00,Malignant melanoma of eyelid including canthus,cancer,onco
+31364,B050.00,Malignant neoplasm of cheek mucosa,cancer,onco
+37724,B056.00,Malignant neoplasm of retromolar area,cancer,onco
+34089,B62y400,Malignant lymphoma NOS of lymph nodes of axilla and arm,cancer,onco
+37516,B054.00,Malignant neoplasm of uvula,cancer,onco
+110903,B623800,Malignant histiocytosis of lymph nodes of multiple sites,cancer,onco
+110775,B151100,Malignant neoplasm of interlobular biliary canals,cancer,onco
+21590,B58y500,Secondary malignant neoplasm of prostate,cancer,onco
+94415,B623100,"Malignant histiocytosis of lymph nodes head, face and neck",cancer,onco
+102949,B312000,Malignant neoplasm of connective and soft tissue of hip,cancer,onco
+54747,B300600,Malignant neoplasm of parietal bone,cancer,onco
+8918,B15..00,Malignant neoplasm of liver and intrahepatic bile ducts,cancer,onco
+22290,B313.00,Malignant neoplasm of connective and soft tissue of thorax,cancer,onco
+64106,B18yz00,Malignant neoplasm of specified parts of peritoneum NOS,cancer,onco
+42426,B511.00,Malignant neoplasm of frontal lobe,cancer,onco
+15103,B577.00,Secondary malignant neoplasm of liver,cancer,onco
+30165,B18y200,Malignant neoplasm of mesorectum,cancer,onco
+36147,B153.00,Secondary malignant neoplasm of liver,cancer,onco
+47840,B545100,Malignant neoplasm of aortic body,cancer,onco
+39413,B18y500,Malignant neoplasm of pelvic peritoneum,cancer,onco
+56355,B066.00,Malignant neoplasm of lateral wall of oropharynx,cancer,onco
+65159,B180100,Malignant neoplasm of perinephric tissue,cancer,onco
+100267,BBZG.11,"[M]Adamantinoma, malignant",cancer,onco
+70637,B320.00,Malignant melanoma of lip,cancer,onco
+91240,B517300,Malignant neoplasm of pons,cancer,onco
+16241,B060.00,Malignant neoplasm of tonsil,cancer,onco
+38736,B5y..00,Malignant neoplasm of other and unspecified site OS,cancer,onco
+99257,B324z00,Malignant melanoma of scalp and neck NOS,cancer,onco
+50402,B307100,Malignant neoplasm of fibula,cancer,onco
+97996,B44y.00,Malignant neoplasm of other site of uterine adnexa,cancer,onco
+31609,BBC4.00,"[M]Granulosa cell tumour, malignant",cancer,onco
+55468,BB5R600,"[M]Mucocarcinoid tumour, malignant",cancer,onco
+15182,B31z.00,"Malignant neoplasm of connective and soft tissue, site NOS",cancer,onco
+60526,B336z00,Malignant neoplasm of skin of upper limb or shoulder NOS,cancer,onco
+43400,B03..00,Malignant neoplasm of gum,cancer,onco
+45793,B430300,Malignant neoplasm of myometrium of corpus uteri,cancer,onco
+10283,B01..00,Malignant neoplasm of tongue,cancer,onco
+65312,B11y000,Malignant neoplasm of anterior wall of stomach NEC,cancer,onco
+96445,B300B00,Malignant neoplasm of turbinate,cancer,onco
+43151,Byu3300,"[X]Malignant neoplasm/bone+articular cartilage, unspecified",cancer,onco
+94251,B00z100,"Malignant neoplasm of lip, unspecified, lipstick area",cancer,onco
+8627,BB07.00,"[M]Tumour cells, malignant",cancer,onco
+46458,B335600,Malignant neoplasm of skin of perineum,cancer,onco
+100144,B004300,"Malignant neoplasm of lip, oral aspect",cancer,onco
+57481,ByuC300,[X]Secondary malignant neoplasm/oth+unspc respiratory organs,cancer,onco
+65047,BBDA.00,"[M]Phaeochromocytoma, malignant",cancer,onco
+67763,B303400,Malignant neoplasm of costo-vertebral joint,cancer,onco
+21868,BB02.00,"[M]Neoplasm, malignant",cancer,onco
+62437,B62x400,Malignant reticulosis,cancer,onco
+43122,B336000,Malignant neoplasm of skin of shoulder,cancer,onco
+52029,ByuC800,[X]Malignant neoplasm without specification of site,cancer,onco
+73293,G240z00,Secondary malignant hypertension NOS,cancer,onco
+46931,BBg4.00,"[M]Malignant lymphoma, stem cell type",cancer,onco
+16460,BBg2.00,"[M]Malignant lymphoma, non Hodgkin's type",cancer,onco
+45408,B040.00,Malignant neoplasm of anterior portion of floor of mouth,cancer,onco
+68161,B48y000,Malignant neoplasm of seminal vesicle,cancer,onco
+30700,B10z.00,Malignant neoplasm of oesophagus NOS,cancer,onco
+22156,BB08.00,"[M]Malignant tumour, small cell type",cancer,onco
+70126,B520100,Malignant neoplasm of optic nerve,cancer,onco
+9030,B55..00,Malignant neoplasm of other and ill-defined sites,cancer,onco
+68787,B55y000,Malignant neoplasm of back NOS,cancer,onco
+48253,BBg8.00,"[M]Malignant lymphoma, immunoblastic type",cancer,onco
+47252,B323.00,Malignant melanoma of other and unspecified parts of face,cancer,onco
+59383,G240000,Secondary malignant renovascular hypertension,cancer,onco
+22441,B212.00,Malignant neoplasm of subglottis,cancer,onco
+38689,B325.00,Malignant melanoma of trunk (excluding scrotum),cancer,onco
+56121,Byu4300,"[X]Malignant neoplasm of skin, unspecified",cancer,onco
+20092,B04..00,Malignant neoplasm of floor of mouth,cancer,onco
+104324,B595.00,Malignant tumour of unknown origin,cancer,onco
+53591,B10y.00,Malignant neoplasm of other specified part of oesophagus,cancer,onco
+91843,B003100,"Malignant neoplasm of lower lip, frenulum",cancer,onco
+30645,B333000,"Malignant neoplasm of skin of cheek, external",cancer,onco
+74896,B161z00,Malignant neoplasm of extrahepatic bile ducts NOS,cancer,onco
+37477,BBe7.11,"[M]Schwannoma, malignant",cancer,onco
+33871,B122.00,Malignant neoplasm of ileum,cancer,onco
+57719,B41y100,Malignant neoplasm of squamocolumnar junction of cervix,cancer,onco
+2747,B41..00,Malignant neoplasm of cervix uteri,cancer,onco
+44089,B517.00,Malignant neoplasm of brain stem,cancer,onco
+59041,B500000,Malignant neoplasm of ciliary body,cancer,onco
+1599,B4A0.00,Malignant neoplasm of kidney parenchyma,cancer,onco
+72174,B4A4.00,Malignant neoplasm of paraurethral glands,cancer,onco
+88022,ByuC400,[X]Secondary malignant neoplasm/oth+unspcfd digestive organs,cancer,onco
+44399,B150z00,Primary malignant neoplasm of liver NOS,cancer,onco
+27363,BBd2.00,"[M]Meningioma, malignant",cancer,onco
+12870,B221.00,Malignant neoplasm of main bronchus,cancer,onco
+55595,B300700,Malignant neoplasm of sphenoid bone,cancer,onco
+27617,B45y000,Malignant neoplasm of overlapping lesion of vulva,cancer,onco
+72522,B313200,Malignant neoplasm of great vessels,cancer,onco
+15148,B47..00,Malignant neoplasm of testis,cancer,onco
+22146,B581100,Secondary malignant neoplasm of bladder,cancer,onco
+39899,B542100,Malignant neoplasm of craniopharyngeal duct,cancer,onco
+318,B210.00,Malignant neoplasm of glottis,cancer,onco
+64345,B311100,"Malignant neoplasm of connective and soft tissue, upper arm",cancer,onco
+58094,B412.00,"Malignant neoplasm, overlapping lesion of cervix uteri",cancer,onco
+38475,B34yz00,Malignant neoplasm of other site of female breast NOS,cancer,onco
+19475,B471.00,Malignant neoplasm of descended testis,cancer,onco
+61399,B510100,Malignant neoplasm of cerebral cortex,cancer,onco
+86996,B501000,Malignant neoplasm of connective tissue of orbit,cancer,onco
+73439,B064z00,Malignant neoplasm of anterior epiglottis NOS,cancer,onco
+103354,B308z00,Malignant neoplasm of short bones of leg NOS,cancer,onco
+100584,B110000,Malignant neoplasm of cardiac orifice of stomach,cancer,onco
+61510,B062200,Malignant neoplasm of palatoglossal arch,cancer,onco
+64848,B304400,Malignant neoplasm of ulna,cancer,onco
+105296,BBTD200,"[M]Haemangiopericytoma, malignant",cancer,onco
+62305,B335800,Malignant neoplasm of skin of buttock,cancer,onco
+73992,B504.00,Malignant neoplasm of cornea,cancer,onco
+15991,B506.00,Malignant neoplasm of choroid,cancer,onco
+99386,B073200,Malignant neoplasm posterior margin nasal septum and choanae,cancer,onco
+55090,B58y100,Secondary malignant neoplasm of uterus,cancer,onco
+64270,B337500,Malignant neoplasm of skin of ankle,cancer,onco
+73556,B305z00,Malignant neoplasm of hand bones NOS,cancer,onco
+53594,B300000,Malignant neoplasm of ethmoid bone,cancer,onco
+100918,B073z00,Malignant neoplasm of anterior wall of nasopharynx NOS,cancer,onco
+41958,B331200,Malignant neoplasm of lower eyelid,cancer,onco
+39084,B0z2.00,Malignant neoplasm of laryngopharynx,cancer,onco
+16297,B0z0.00,Malignant neoplasm of pharynx unspecified,cancer,onco
+43311,ZV10212,[V]Personal history of malignant neoplasm of larynx,cancer,onco
+61655,ZV10211,[V]Personal history of malignant neoplasm - accessory sinus,cancer,onco
+15543,BB01.00,"[M]Neoplasm, uncertain whether benign or malignant",cancer,onco
+17475,B300A00,Malignant neoplasm of maxilla,cancer,onco
+56490,B52z.00,Malignant neoplasm of nervous system NOS,cancer,onco
+50299,B300900,Malignant neoplasm of zygomatic bone,cancer,onco
+66319,B335500,Malignant neoplasm of skin of groin,cancer,onco
+73614,B004000,"Malignant neoplasm of lip unspecified, buccal aspect",cancer,onco
+54691,B302200,Malignant neoplasm of lumbar vertebra,cancer,onco
+27540,B4A1000,Malignant neoplasm of renal calyces,cancer,onco
+73296,Byu3100,"[X]Malignant neoplasm/bones+articular cartilage/limb,unspfd",cancer,onco
+50681,B480.00,Malignant neoplasm of prepuce (foreskin),cancer,onco
+48743,B482.00,Malignant neoplasm of body of penis,cancer,onco
+33333,B62..00,Other malignant neoplasm of lymphoid and histiocytic tissue,cancer,onco
+109473,B521200,Malignant neoplasm of cerebral pia mater,cancer,onco
+97852,BBk7.00,"[M]Malignant lymphoma, centroblastic type, follicular",cancer,onco
+72725,B62y200,Malignant lymphoma NOS of intrathoracic lymph nodes,cancer,onco
+2744,B40..00,"Malignant neoplasm of uterus, part unspecified",cancer,onco
+37872,B327400,Malignant melanoma of lower leg,cancer,onco
+47668,B48y100,Malignant neoplasm of tunica vaginalis,cancer,onco
+100721,B002z00,"Malignant neoplasm of upper lip, inner aspect NOS",cancer,onco
+40810,B171.00,Malignant neoplasm of body of pancreas,cancer,onco
+95505,B41y000,Malignant neoplasm of cervical stump,cancer,onco
+49701,B302z00,Malignant neoplasm of vertebral column NOS,cancer,onco
+95818,BBD1.00,"[M]Paraganglioma, malignant",cancer,onco
+105388,B498.00,Local recurrence of malignant tumour of urinary bladder,cancer,onco
+35180,Byu1.00,[X]Malignant neoplasm of digestive organs,cancer,onco
+39863,ZV10214,[V]Personal history of malignant neoplasm of nose,cancer,onco
+34259,B325300,Malignant melanoma of groin,cancer,onco
+64327,B327z00,Malignant melanoma of lower limb or hip NOS,cancer,onco
+95609,BB5B300,"[M]Insulinoma, malignant",cancer,onco
+99621,B520.00,Malignant neoplasm of cranial nerves,cancer,onco
+98500,B002200,"Malignant neoplasm of upper lip, mucosa",cancer,onco
+42012,B494.00,Malignant neoplasm of posterior wall of urinary bladder,cancer,onco
+54267,B59z.00,Malignant neoplasm of unspecified site NOS,cancer,onco
+110483,B32H.00,Malignant melanoma stage IV M1b,cancer,onco
+37805,B213100,Malignant neoplasm of cricoid cartilage,cancer,onco
+62909,B575100,Secondary malignant neoplasm of rectum,cancer,onco
+98559,BBW8.00,"[M]Chondroblastoma, malignant",cancer,onco
+51818,B550300,Malignant neoplasm of jaw NOS,cancer,onco
+72443,BBZ2.00,"[M]Odontogenic tumour, malignant",cancer,onco
+72464,B305.12,Malignant neoplasm of metacarpal bones,cancer,onco
+106069,B305.11,Malignant neoplasm of carpal bones,cancer,onco
+44529,B575.00,Secondary malignant neoplasm of large intestine and rectum,cancer,onco
+12323,B6...00,Malignant neoplasm of lymphatic and haemopoietic tissue,cancer,onco
+44996,B491.00,Malignant neoplasm of dome of urinary bladder,cancer,onco
+64557,B517000,Malignant neoplasm of cerebral peduncle,cancer,onco
+41144,B582300,Secondary malignant neoplasm of skin of trunk,cancer,onco
+49758,B0zy.00,"Malignant neoplasm of other sites lip, oral cavity, pharynx",cancer,onco
+73616,B58y200,Secondary malignant neoplasm of cervix uteri,cancer,onco
+69497,B623000,Malignant histiocytosis of unspecified site,cancer,onco
+63896,B582400,Secondary malignant neoplasm of skin of shoulder and arm,cancer,onco
+40292,B053.00,Malignant neoplasm of soft palate,cancer,onco
+93218,B03z.00,Malignant neoplasm of gum NOS,cancer,onco
+54184,B4A1z00,Malignant neoplasm of renal pelvis NOS,cancer,onco
+49463,B310400,Malignant neoplasm of tarsus of eyelid,cancer,onco
+67949,B48y.00,Malignant neoplasm of other male genital organ,cancer,onco
+46792,B512.00,Malignant neoplasm of temporal lobe,cancer,onco
+15711,B510.00,Malignant neoplasm cerebrum (excluding lobes and ventricles),cancer,onco
+36949,B49y.00,Malignant neoplasm of other site of urinary bladder,cancer,onco
+50898,B18y300,Malignant neoplasm of omentum,cancer,onco
+37618,B551000,Malignant neoplasm of axilla NOS,cancer,onco
+46789,B515000,Malignant neoplasm of choroid plexus,cancer,onco
+54120,B584.00,Secondary malignant neoplasm of other part of nervous system,cancer,onco
+45154,B516.00,Malignant neoplasm of cerebellum,cancer,onco
+39088,B514.00,Malignant neoplasm of occipital lobe,cancer,onco
+12106,ZV10.00,[V]Personal history of malignant neoplasm,cancer,onco
+34388,B17z.00,Malignant neoplasm of pancreas NOS,cancer,onco
+67914,B337900,Malignant neoplasm of skin of great toe,cancer,onco
+52594,B4z..00,Malignant neoplasm of genitourinary organ NOS,cancer,onco
+57988,B305000,Malignant neoplasm of carpal bone - scaphoid,cancer,onco
+71810,B304.00,Malignant neoplasm of scapula and long bones of upper arm,cancer,onco
+36716,B04z.00,Malignant neoplasm of floor of mouth NOS,cancer,onco
+64817,B502.00,Malignant neoplasm of lacrimal gland,cancer,onco
+59152,B315200,Malignant neoplasm of connective and soft tissue of perineum,cancer,onco
+56513,B307000,Malignant neoplasm of femur,cancer,onco
+93537,B517200,Malignant neoplasm of midbrain,cancer,onco
+30402,B050.11,Malignant neoplasm of buccal mucosa,cancer,onco
+65241,B51y200,"Malignant neoplasm, overlapping lesion of brain",cancer,onco
+26814,BB5D512,"[M]Hepatoma, malignant",cancer,onco
+56718,B500z00,Malignant neoplasm of eyeball NOS,cancer,onco
+69146,B300z00,Malignant neoplasm of bones of skull and face NOS,cancer,onco
+33833,B301.00,Malignant neoplasm of mandible,cancer,onco
+103946,B220100,Malignant neoplasm of mucosa of trachea,cancer,onco
+27855,B140.00,Malignant neoplasm of rectosigmoid junction,cancer,onco
+18882,B006.00,Malignant neoplasm of overlapping lesion of lip,cancer,onco
+63997,B326500,Malignant melanoma of thumb,cancer,onco
+2890,B430200,Malignant neoplasm of endometrium of corpus uteri,cancer,onco
+51786,B021.00,Malignant neoplasm of submandibular gland,cancer,onco
+51237,B303z00,"Malignant neoplasm of rib, sternum and clavicle NOS",cancer,onco
+37940,B072000,Malignant neoplasm of pharyngeal recess,cancer,onco
+17912,B042.00,"Malignant neoplasm, overlapping lesion of floor of mouth",cancer,onco
+72196,BBgG.00,"[M]Malignant lymphoma, lymphocytic, poorly different NOS",cancer,onco
+18314,B30..00,Malignant neoplasm of bone and articular cartilage,cancer,onco
+95429,B071.00,Malignant neoplasm of posterior wall of nasopharynx,cancer,onco
+44139,B073.00,Malignant neoplasm of anterior wall of nasopharynx,cancer,onco
+48809,B35zz00,Malignant neoplasm of male breast NOS,cancer,onco
+28727,B575000,Secondary malignant neoplasm of colon,cancer,onco
+2492,B33z.00,Malignant neoplasm of skin NOS,cancer,onco
+31726,BBgM.00,"[M]Malignant lymphoma, small cleaved cell, diffuse",cancer,onco
+26454,B45X.00,Malignant neoplasm/overlapping lesion/feml genital organs,cancer,onco
+24852,B016.00,Malignant neoplasm of lingual tonsil,cancer,onco
+66163,ByuC200,[X]2ndry+unspcf malignant neoplasm lymph nodes/multi regions,cancer,onco
+66447,B335A00,Malignant neoplasm of skin of scapular region,cancer,onco
+95323,B35z000,Malignant neoplasm of ectopic site of male breast,cancer,onco
+37916,B05y.00,Malignant neoplasm of other specified mouth parts,cancer,onco
+41278,B323000,Malignant melanoma of external surface of cheek,cancer,onco
+67323,B06y.00,"Malignant neoplasm of oropharynx, other specified sites",cancer,onco
+66444,Byu2100,"[X]Malignant neoplasm/overlap lesion/heart,mediastinm+pleura",cancer,onco
+64971,B520000,Malignant neoplasm of olfactory bulb,cancer,onco
+23389,B200.00,Malignant neoplasm of nasal cavities,cancer,onco
+39590,B206.00,"Malignant neoplasm, overlapping lesion of accessory sinuses",cancer,onco
+19226,B513.00,Malignant neoplasm of parietal lobe,cancer,onco
+15684,B204.00,Malignant neoplasm of frontal sinus,cancer,onco
+41754,BBg7.00,"[M]Malignant lymphoma, lymphoplasmacytoid type",cancer,onco
+63430,B241000,Malignant neoplasm of endocardium,cancer,onco
+43200,B06z.00,Malignant neoplasm of oropharynx NOS,cancer,onco
+3541,B48..00,Malignant neoplasm of penis and other male genital organs,cancer,onco
+66646,B26..00,"Malignant neoplasm, overlap lesion of resp & intrathor orgs",cancer,onco
+67504,B003000,"Malignant neoplasm of lower lip, buccal aspect",cancer,onco
+49814,B325000,Malignant melanoma of axilla,cancer,onco
+70819,B055.00,Malignant neoplasm of palate unspecified,cancer,onco
+51353,BBE1000,"[M]Malignant melanoma, regressing",cancer,onco
+28559,B055z00,Malignant neoplasm of palate NOS,cancer,onco
+5198,B583000,Secondary malignant neoplasm of brain,cancer,onco
+72212,B308200,Malignant neoplasm of calcaneum,cancer,onco
+67806,B323z00,Malignant melanoma of face NOS,cancer,onco
+37016,B33..14,Malignant neoplasm of sebaceous gland,cancer,onco
+40443,B33..15,Malignant neoplasm of sweat gland,cancer,onco
+66422,B074.00,"Malignant neoplasm, overlapping lesion of nasopharynx",cancer,onco
+60312,B16y.00,Malignant neoplasm other gallbladder/extrahepatic bile duct,cancer,onco
+34742,B23z.00,Malignant neoplasm of pleura NOS,cancer,onco
+107126,B553200,Malignant neoplasm of sacrococcygeal region,cancer,onco
+51255,B1zz.00,Malignant neoplasm of digestive tract and peritoneum NOS,cancer,onco
+50974,B14z.00,"Malignant neoplasm rectum,rectosigmoid junction and anus NOS",cancer,onco
+43548,B080.00,Malignant neoplasm of postcricoid region,cancer,onco
+54186,B313100,Malignant neoplasm of diaphragm,cancer,onco
+8550,B542000,Malignant neoplasm of pituitary gland,cancer,onco
+15644,B4A3.00,Malignant neoplasm of urethra,cancer,onco
+88362,B08y.00,Malignant neoplasm of other specified hypopharyngeal site,cancer,onco
+92329,B48yz00,Malignant neoplasm of other male genital organ NOS,cancer,onco
+9444,ZV10400,[V]Personal history of malignant neoplasm of genital organ,cancer,onco
+12389,B4A1.00,Malignant neoplasm of renal pelvis,cancer,onco
+54133,B510z00,Malignant neoplasm of cerebrum NOS,cancer,onco
+52316,B553.00,Malignant neoplasm of pelvis,cancer,onco
+50222,B311000,Malignant neoplasm of connective and soft tissue of shoulder,cancer,onco
+26393,B152.00,Malignant neoplasm of liver unspecified,cancer,onco
+108389,B310500,Malignant neoplasm soft tissues of cervical spine,cancer,onco
+68480,B350000,Malignant neoplasm of nipple of male breast,cancer,onco
+94427,B305C00,Malignant neoplasm of fifth metacarpal bone,cancer,onco
+34451,B31..00,Malignant neoplasm of connective and other soft tissue,cancer,onco
+51115,B522.00,Malignant neoplasm of spinal cord,cancer,onco
+18354,B33y.00,Malignant neoplasm of other specified skin sites,cancer,onco
+7046,B43..00,Malignant neoplasm of body of uterus,cancer,onco
+22894,B110100,Malignant neoplasm of cardio-oesophageal junction of stomach,cancer,onco
+62556,B24..00,"Malignant neoplasm of thymus, heart and mediastinum",cancer,onco
+53884,B060z00,Malignant neoplasm tonsil NOS,cancer,onco
+59223,B306100,Malignant neoplasm of ischium,cancer,onco
+103034,BB5j500,"[M]Endometrioid adenofibroma, malignant",cancer,onco
+91509,B471z00,Malignant neoplasm of descended testis NOS,cancer,onco
+44615,B586.00,Secondary malignant neoplasm of ovary,cancer,onco
+63104,B501z00,Malignant neoplasm of orbit NOS,cancer,onco
+73251,BBEM.00,[M]Malignant melanoma in giant pigmented naevus,cancer,onco
+41520,B51z.00,Malignant neoplasm of brain NOS,cancer,onco
+59831,B340z00,Malignant neoplasm of nipple or areola of female breast NOS,cancer,onco
+22893,B06..00,Malignant neoplasm of oropharynx,cancer,onco
+33682,B337400,Malignant neoplasm of skin of lower leg,cancer,onco
+34110,BB5R100,"[M]Carcinoid tumour, malignant",cancer,onco
+59415,BBB6100,"[M]Thymoma, malignant",cancer,onco
+5932,BB06.00,"[M]Tumour cells, uncertain whether benign or malignant",cancer,onco
+55550,B331100,Malignant neoplasm of upper eyelid,cancer,onco
+29283,B2zy.00,Malignant neoplasm of other site of respiratory tract,cancer,onco
+18618,B335300,Malignant neoplasm of skin of abdominal wall,cancer,onco
+111162,B32J.00,Malignant melanoma stage IV M1c,cancer,onco
+54202,B35z.00,Malignant neoplasm of other site of male breast,cancer,onco
+41523,B223000,Malignant neoplasm of middle lobe bronchus,cancer,onco
+66384,B001000,"Malignant neoplasm of lower lip, external",cancer,onco
+35364,B576000,Secondary malignant neoplasm of retroperitoneum,cancer,onco
+59823,B542.00,Malignant neoplasm pituitary gland and craniopharyngeal duct,cancer,onco
+10995,B5...00,Malignant neoplasm of other and unspecified sites,cancer,onco
+49292,Byu1300,[X]Malignant neoplsm/ill-defin sites within digestive system,cancer,onco
+57047,B544.00,Malignant neoplasm of carotid body,cancer,onco
+67107,B230.00,Malignant neoplasm of parietal pleura,cancer,onco
+65782,B337800,Malignant neoplasm of skin of toe,cancer,onco
+94022,ZV16211,[V]Family history malignant neoplasm other respiratory organ,cancer,onco
+67748,B335400,Malignant neoplasm of skin of umbilicus,cancer,onco
+69301,BBg5.00,"[M]Malignant lymphoma, convoluted cell type NOS",cancer,onco
+59097,B431000,Malignant neoplasm of lower uterine segment,cancer,onco
+71117,BBg3.00,"[M]Malignant lymphoma, undifferentiated cell type NOS",cancer,onco
+36114,BBg1.00,[M]Malignant lymphoma NOS,cancer,onco
+100906,B00z000,"Malignant neoplasm of lip, unspecified, external",cancer,onco
+58601,B337100,Malignant neoplasm of skin of thigh,cancer,onco
+39878,B327300,Malignant melanoma of popliteal fossa area,cancer,onco
+86046,B524400,Malignant neoplasm of peripheral nerve of abdomen,cancer,onco
+71946,B201300,Malignant neoplasm of mastoid air cells,cancer,onco
+32246,ZV10111,[V]Personal history of malignant neoplasm of bronchus,cancer,onco
+29284,ZV10112,[V]Personal history of malignant neoplasm of lung,cancer,onco
+5637,B53..00,Malignant neoplasm of thyroid gland,cancer,onco
+28311,B41z.00,Malignant neoplasm of cervix uteri NOS,cancer,onco
+35325,Byu2.00,[X]Malignant neoplasm of respiratory and intrathoracic orga,cancer,onco
+90610,B002300,"Malignant neoplasm of upper lip, oral aspect",cancer,onco
+15223,B4A2.00,Malignant neoplasm of ureter,cancer,onco
+21327,B333500,Malignant neoplasm of skin of temple,cancer,onco
+42023,B497.00,Malignant neoplasm of urachus,cancer,onco
+41571,B495.00,Malignant neoplasm of bladder neck,cancer,onco
+16915,B151.00,Malignant neoplasm of intrahepatic bile ducts,cancer,onco
+1056,B5z..00,Malignant neoplasm of other and unspecified site NOS,cancer,onco
+16075,B30z.00,Malignant neoplasm of bone and articular cartilage NOS,cancer,onco
+104480,B58y800,Secondary malignant neoplasm of epididymis and vas deferens,cancer,onco
+50285,B410z00,Malignant neoplasm of endocervix NOS,cancer,onco
+21682,BBQ7500,"[M]Malignant teratoma, intermediate type",cancer,onco
+72445,B161000,Malignant neoplasm of cystic duct,cancer,onco
+47286,B551.00,Malignant neoplasm of thorax,cancer,onco
+70736,B58y300,Secondary malignant neoplasm of vagina,cancer,onco
+31399,B555.00,Malignant neoplasm of lower limb NOS,cancer,onco
+10949,B162.00,Malignant neoplasm of ampulla of Vater,cancer,onco
+48820,B410.00,Malignant neoplasm of endocervix,cancer,onco
+32174,B202.00,Malignant neoplasm of maxillary sinus,cancer,onco
+67497,B106.00,"Malignant neoplasm, overlapping lesion of oesophagus",cancer,onco
+89657,B626z00,Malignant mast cell tumour NOS,cancer,onco
+47801,B49y000,"Malignant neoplasm, overlapping lesion of bladder",cancer,onco
+26165,B211.00,Malignant neoplasm of supraglottis,cancer,onco
+101753,B03y.00,Malignant neoplasm of other sites of gum,cancer,onco
+54679,B594.00,Secondary malignant neoplasm of unknown site,cancer,onco
+46159,B142000,Malignant neoplasm of cloacogenic zone,cancer,onco
+29160,B313000,Malignant neoplasm of connective and soft tissue of axilla,cancer,onco
+31700,B222000,Malignant neoplasm of upper lobe bronchus,cancer,onco
+69104,B305100,Malignant neoplasm of carpal bone - lunate,cancer,onco
+65124,B151000,Malignant neoplasm of interlobular bile ducts,cancer,onco
+20292,B02..00,Malignant neoplasm of major salivary glands,cancer,onco
+34409,B010000,Malignant neoplasm of base of tongue dorsal surface,cancer,onco
+67884,B350100,Malignant neoplasm of areola of male breast,cancer,onco
+68055,B307.00,Malignant neoplasm of long bones of leg,cancer,onco
+73530,B305.00,Malignant neoplasm of hand bones,cancer,onco
+15221,B220.00,Malignant neoplasm of trachea,cancer,onco
+45667,B501.00,Malignant neoplasm of orbit,cancer,onco
+63657,B503.00,Malignant neoplasm of conjunctiva,cancer,onco
+111172,BB5R300,"[M]Carcinoid tumour, argentaffin, malignant",cancer,onco
+111079,B328.00,Malignant melanoma stage IA,cancer,onco
+65861,BBQ9.00,[M]Dermoid cyst with malignant transformation,cancer,onco
+111426,B308900,Malignant neoplasm of second metatarsal bone,cancer,onco
+65215,B205.00,Malignant neoplasm of sphenoidal sinus,cancer,onco
+28069,B505.00,Malignant neoplasm of retina,cancer,onco
+71584,B507.00,Malignant neoplasm of lacrimal duct,cancer,onco
+45262,Byu8200,"[X]Malignant neoplasm of male genital organ, unspecified",cancer,onco
+99702,BBn3.00,"[M]Plasma cell tumour, malignant",cancer,onco
+42566,B224z00,"Malignant neoplasm of lower lobe, bronchus or lung NOS",cancer,onco
+44169,B222z00,"Malignant neoplasm of upper lobe, bronchus or lung NOS",cancer,onco
+46939,B302000,Malignant neoplasm of cervical vertebra,cancer,onco
+50579,B214.00,"Malignant neoplasm, overlapping lesion of larynx",cancer,onco
+37165,B334000,Malignant neoplasm of scalp,cancer,onco
+62630,B307z00,Malignant neoplasm of long bones of leg NOS,cancer,onco
+35535,B173.00,Malignant neoplasm of pancreatic duct,cancer,onco
+97875,B175.00,"Malignant neoplasm, overlapping lesion of pancreas",cancer,onco
+97091,ByuC500,[X]2ndry malignant neoplasm/bladder+oth+unsp urinary organs,cancer,onco
+110180,B32B.00,Malignant melanoma stage IIB,cancer,onco
+23433,B161.00,Malignant neoplasm of extrahepatic bile ducts,cancer,onco
+40437,B50y.00,Malignant neoplasm of other specified site of eye,cancer,onco
+9622,B525.00,Malignant neoplasm of cauda equina,cancer,onco
+71204,B200000,Malignant neoplasm of cartilage of nose,cancer,onco
+71136,B323100,Malignant melanoma of chin,cancer,onco
+8771,B170.00,Malignant neoplasm of head of pancreas,cancer,onco
+21330,B180.00,Malignant neoplasm of retroperitoneum,cancer,onco
+96585,B32y000,Overlapping malignant melanoma of skin,cancer,onco
+110139,B32A.00,Malignant melanoma stage IIA,cancer,onco
+61643,B151z00,Malignant neoplasm of intrahepatic bile ducts NOS,cancer,onco
+49629,BB5C100,"[M]Gastrinoma, malignant",cancer,onco
+30646,B6y..00,Malignant neoplasm lymphatic or haematopoietic tissue OS,cancer,onco
+43715,B325600,Malignant melanoma of umbilicus,cancer,onco
+61246,B327600,Malignant melanoma of heel,cancer,onco
+65253,B560300,Secondary and unspec malignant neoplasm occipital lymph node,cancer,onco
+41530,B01y.00,Malignant neoplasm of other sites of tongue,cancer,onco
+45922,B508.00,"Malignant neoplasm, overlapping lesion of eye and adnexa",cancer,onco
+33271,B332200,Malignant neoplasm of pinna NEC,cancer,onco
+11035,B593.00,Primary malignant neoplasm of unknown site,cancer,onco
+19144,Byu4.00,[X]Melanoma and other malignant neoplasms of skin,cancer,onco
+32768,B325100,Malignant melanoma of breast,cancer,onco
+49400,B430211,Malignant neoplasm of endometrium,cancer,onco
+779,B49..00,Malignant neoplasm of urinary bladder,cancer,onco
+51680,BBgV.00,"[M]Malignant lymphoma, small cell, noncleaved, diffuse",cancer,onco
+36371,B225.00,Malignant neoplasm of overlapping lesion of bronchus & lung,cancer,onco
+41215,B111100,Malignant neoplasm of pyloric canal of stomach,cancer,onco
+38918,B583100,Secondary malignant neoplasm of spinal cord,cancer,onco
+45986,B041.00,Malignant neoplasm of lateral portion of floor of mouth,cancer,onco
+42856,B200z00,Malignant neoplasm of nasal cavities NOS,cancer,onco
+45139,B323400,Malignant melanoma of external surface of nose,cancer,onco
+39430,B0zz.00,"Malignant neoplasm of lip, oral cavity and pharynx NOS",cancer,onco
+43111,B213.00,Malignant neoplasm of laryngeal cartilage,cancer,onco
+55374,B215.00,Malignant neoplasm of epiglottis NOS,cancer,onco
+29462,B4Az.00,Malignant neoplasm of kidney or urinary organs NOS,cancer,onco
+70696,B02y.00,Malignant neoplasm of other major salivary glands,cancer,onco
+31268,B223.00,"Malignant neoplasm of middle lobe, bronchus or lung",cancer,onco
+63224,B48z.00,Malignant neoplasm of penis and other male genital organ NOS,cancer,onco
+10851,B51..11,Cerebral tumour - malignant,cancer,onco
+44267,B623.00,Malignant histiocytosis,cancer,onco
+43642,B011.00,Malignant neoplasm of dorsal surface of tongue,cancer,onco
+7654,B585.00,Secondary malignant neoplasm of bone and bone marrow,cancer,onco
+4554,B454.00,Malignant neoplasm of vulva unspecified,cancer,onco
+20166,B45z.00,Malignant neoplasm of female genital organ NOS,cancer,onco
+47556,B512z00,Malignant neoplasm of temporal lobe NOS,cancer,onco
+87003,BBLC100,"[M]Mesenchymoma, malignant",cancer,onco
+86812,B305D00,Malignant neoplasm of phalanges of hand,cancer,onco
+59388,B18y100,Malignant neoplasm of mesocaecum,cancer,onco
+90659,B54y.00,Malignant neoplasm of other specified endocrine gland,cancer,onco
+70824,B540z00,Malignant neoplasm of adrenal gland NOS,cancer,onco
+51926,B062000,Malignant neoplasm of faucial pillar,cancer,onco
+65599,B520200,Malignant neoplasm of acoustic nerve,cancer,onco
+28148,B540.00,Malignant neoplasm of adrenal gland,cancer,onco
+44609,B306000,Malignant neoplasm of ilium,cancer,onco
+1800,B141.00,Malignant neoplasm of rectum,cancer,onco
+62088,BBEG.00,[M]Malignant melanoma in Hutchinson's melanotic freckle,cancer,onco
+4632,B33..00,Other malignant neoplasm of skin,cancer,onco
+3968,B34..00,Malignant neoplasm of female breast,cancer,onco
+56709,B04y.00,Malignant neoplasm of other sites of floor of mouth,cancer,onco
+50298,B300500,Malignant neoplasm of orbital bone,cancer,onco
+61555,B180z00,Malignant neoplasm of retroperitoneum NOS,cancer,onco
+45260,Byu9000,"[X]Malignant neoplasm of urinary organ, unspecified",cancer,onco
+70740,BBm1.11,[M]Malignant reticulosis,cancer,onco
+70587,B337700,Malignant neoplasm of skin of foot,cancer,onco
+66607,BBL4.00,"[M]Mixed tumour, malignant, NOS",cancer,onco
+36731,B331000,Malignant neoplasm of canthus,cancer,onco
+1062,B10..00,Malignant neoplasm of oesophagus,cancer,onco
+30543,B335200,Malignant neoplasm of skin of breast,cancer,onco
+37306,ZV10415,[V]Personal history of malignant neoplasm of prostate,cancer,onco
+46779,ZV10417,[V]Personal history of malignant neoplasm of uterine body,cancer,onco
+23936,ZV10411,[V]Personal history of malignant neoplasm of cervix uteri,cancer,onco
+27391,B576100,Secondary malignant neoplasm of peritoneum,cancer,onco
+20685,B346.00,Malignant neoplasm of axillary tail of female breast,cancer,onco
+58061,B452.00,Malignant neoplasm of labia minora,cancer,onco
+51551,B571.00,Secondary malignant neoplasm of mediastinum,cancer,onco
+30576,B333300,Malignant neoplasm of skin of forehead,cancer,onco
+26813,B21y.00,"Malignant neoplasm of larynx, other specified site",cancer,onco
+63598,ByuE.00,[X]Malignant neoplasms/independent (primary) multiple sites,cancer,onco
+35186,ByuC.00,"[X]Malignant neoplasm of ill-defined, secondary and unspeci",cancer,onco
+105475,B308.00,Malignant neoplasm of short bones of leg,cancer,onco
+63995,B123.00,Malignant neoplasm of Meckel's diverticulum,cancer,onco
+70988,B337000,Malignant neoplasm of skin of hip,cancer,onco
+18632,B135.00,Malignant neoplasm of appendix,cancer,onco
+63695,B524300,Malignant neoplasm of peripheral nerve of thorax,cancer,onco
+54613,B201200,Malignant neoplasm of tympanic antrum,cancer,onco
+94278,B110111,Malignant neoplasm of gastro-oesophageal junction,cancer,onco
+102145,B322100,Malignant melanoma of external auditory meatus,cancer,onco
+62475,B326300,Malignant melanoma of hand,cancer,onco
+95373,BBCC100,"[M]Leydig cell tumour, malignant",cancer,onco
+101668,Byu5400,"[X]Malignant neoplasm/peripheral nerves of trunk,unspecified",cancer,onco
+43435,B41yz00,Malignant neoplasm of other site of cervix NOS,cancer,onco
+70104,B521z00,Malignant neoplasm of cerebral meninges NOS,cancer,onco
+48828,B582500,Secondary malignant neoplasm of skin of hip and leg,cancer,onco
+22692,BBEG000,"[M]Acral lentiginous melanoma, malignant",cancer,onco
+55434,B116.00,Malignant neoplasm of greater curve of stomach unspecified,cancer,onco
+25602,B326400,Malignant melanoma of finger,cancer,onco
+56345,B57y.00,Secondary malignant neoplasm of other digestive organ,cancer,onco
+94776,B1z2.00,"Malignant neoplasm, overlapping lesion of digestive system",cancer,onco
+17559,B1z0.00,"Malignant neoplasm of intestinal tract, part unspecified",cancer,onco
+15504,B62y800,Malignant lymphoma NOS of lymph nodes of multiple sites,cancer,onco
+16202,B333400,Malignant neoplasm of skin of nose (external),cancer,onco
+45766,Byu1200,"[X]Malignant neoplasm of intestinal tract, part unspecified",cancer,onco
+33617,B43z.00,Malignant neoplasm of body of uterus NOS,cancer,onco
+45306,B324100,Malignant melanoma of neck,cancer,onco
+106194,B231.00,Malignant neoplasm of visceral pleura,cancer,onco
+45824,B58y900,Secondary malignant neoplasm of tongue,cancer,onco
+67446,B001.00,"Malignant neoplasm of lower lip, vermilion border",cancer,onco
+68824,B48y200,"Malignant neoplasm, overlapping lesion male genital orgs",cancer,onco
+100296,B582100,Secondary malignant neoplasm of skin of face,cancer,onco
+52537,B161100,Malignant neoplasm of hepatic duct,cancer,onco
+68612,ZV10z00,[V]Personal history of unspecified malignant neoplasm,cancer,onco
+579,BBE1.00,[M]Malignant melanoma NOS,cancer,onco
+16760,B58y000,Secondary malignant neoplasm of breast,cancer,onco
+58835,BBE1100,"[M]Desmoplastic melanoma, malignant",cancer,onco
+24370,B142.00,Malignant neoplasm of anal canal,cancer,onco
+62104,B300800,Malignant neoplasm of temporal bone,cancer,onco
+63376,F402100,Malignant myopia,cancer,onco
+40492,BBe9.00,"[M]Triton tumour, malignant",cancer,onco
+71619,BBgT.00,"[M]Malignant lymphoma, large cell, noncleaved, diffuse",cancer,onco
+15976,B552.00,Malignant neoplasm of abdomen,cancer,onco
+63331,B485.00,Malignant neoplasm of spermatic cord,cancer,onco
+34878,B308300,Malignant neoplasm of medial cuneiform,cancer,onco
+19141,B44..00,Malignant neoplasm of ovary and other uterine adnexa,cancer,onco
+38510,B47z.00,Malignant neoplasm of testis NOS,cancer,onco
+69980,BBgC.00,"[M]Malignant lymphoma, lymphocytic, well differentiated NOS",cancer,onco
+73510,B550500,Malignant neoplasm of supraclavicular fossa NOS,cancer,onco
+32362,B113.00,Malignant neoplasm of fundus of stomach,cancer,onco
+21620,B111.00,Malignant neoplasm of pylorus of stomach,cancer,onco
+51690,B117.00,"Malignant neoplasm, overlapping lesion of stomach",cancer,onco
+9470,B34z.00,Malignant neoplasm of female breast NOS,cancer,onco
+25886,B222100,Malignant neoplasm of upper lobe of lung,cancer,onco
+48517,B310200,Malignant neoplasm of soft tissue of neck,cancer,onco
+8386,B11..00,Malignant neoplasm of stomach,cancer,onco
+68447,BBEV.00,"[M]Blue naevus, malignant",cancer,onco
+36401,B587.00,Secondary malignant neoplasm of adrenal gland,cancer,onco
+65372,B11yz00,Malignant neoplasm of other specified site of stomach NOS,cancer,onco
+59170,B51y000,Malignant neoplasm of corpus callosum,cancer,onco
+48231,B13y.00,Malignant neoplasm of other specified sites of colon,cancer,onco
+49054,B304000,Malignant neoplasm of scapula,cancer,onco
+69927,B308800,Malignant neoplasm of first metatarsal bone,cancer,onco
+99896,B12y.00,Malignant neoplasm of other specified site small intestine,cancer,onco
+8166,B17..00,Malignant neoplasm of pancreas,cancer,onco
+57336,BB16.00,"[M]Epithelioma, malignant",cancer,onco
+55019,B11y.00,Malignant neoplasm of other specified site of stomach,cancer,onco
+99185,B062100,Malignant neoplasm of glossopalatine fold,cancer,onco
+42569,B2zz.00,Malignant neoplasm of respiratory tract NOS,cancer,onco
+23399,B344.00,Malignant neoplasm of upper-outer quadrant of female breast,cancer,onco
+100733,B51yz00,Malignant neoplasm of other part of brain NOS,cancer,onco
+29826,B342.00,Malignant neoplasm of upper-inner quadrant of female breast,cancer,onco
+26853,B340.00,Malignant neoplasm of nipple and areola of female breast,cancer,onco
+14792,B05..00,Malignant neoplasm of other and unspecified parts of mouth,cancer,onco
+88144,B52y.00,Malignant neoplasm of other specified part of nervous system,cancer,onco
+52493,BBQ7213,"[M]Teratoblastoma, malignant",cancer,onco
+43619,B334100,Malignant neoplasm of skin of neck,cancer,onco
+14800,B11z.00,Malignant neoplasm of stomach NOS,cancer,onco
+37842,B303000,Malignant neoplasm of rib,cancer,onco
+37810,B220z00,Malignant neoplasm of trachea NOS,cancer,onco
+18619,B137.00,Malignant neoplasm of splenic flexure of colon,cancer,onco
+51965,B315.00,Malignant neoplasm of connective and soft tissue of pelvis,cancer,onco
+6935,B131.00,Malignant neoplasm of transverse colon,cancer,onco
+29945,BBR4.00,"[M]Malignant teratoma, trophoblastic",cancer,onco
+2815,B133.00,Malignant neoplasm of sigmoid colon,cancer,onco
+32024,B030.00,Malignant neoplasm of upper gum,cancer,onco
+25245,B336400,Malignant neoplasm of skin of finger,cancer,onco
+59286,B4Ay000,Malignant neoplasm of overlapping lesion of urinary organs,cancer,onco
+45760,B325z00,"Malignant melanoma of trunk, excluding scrotum, NOS",cancer,onco
+64309,ByuB100,"[X]Malignant neoplasm of endocrine gland, unspecified",cancer,onco
+91037,B06yz00,Malignant neoplasm of other specified site of oropharynx NOS,cancer,onco
+47094,B323200,Malignant melanoma of eyebrow,cancer,onco
+18270,7G03K00,Excision malignant skin tumour,cancer,onco
+86997,Byu2400,[X]Malignant neoplasm/ill-defined sites within resp system,cancer,onco
+8154,B576200,Malignant ascites,cancer,onco
+4388,B020.00,Malignant neoplasm of parotid gland,cancer,onco
+44421,ZV67A00,[V]Folow-up exam aft other treatment for malignant neoplasm,cancer,onco
+31573,B23..00,Malignant neoplasm of pleura,cancer,onco
+98911,B200100,Malignant neoplasm of nasal conchae,cancer,onco
+57248,B082.00,"Malignant neoplasm aryepiglottic fold, hypopharyngeal aspect",cancer,onco
+71262,B62y600,Malignant lymphoma NOS of intrapelvic lymph nodes,cancer,onco
+73536,B327000,Malignant melanoma of hip,cancer,onco
+32213,BB0A.00,"[M]Malignant tumour, fusiform cell type",cancer,onco
+56918,B1zy.00,Malignant neoplasm other spec digestive tract and peritoneum,cancer,onco
+38961,B22y.00,Malignant neoplasm of other sites of bronchus or lung,cancer,onco
+32955,B41y.00,Malignant neoplasm of other site of cervix,cancer,onco
+60403,B303300,Malignant neoplasm of costal cartilage,cancer,onco
+43463,B325700,Malignant melanoma of back,cancer,onco
+41490,B327700,Malignant melanoma of foot,cancer,onco
+98104,B23y.00,Malignant neoplasm of other specified pleura,cancer,onco
+98961,BBk2.00,"[M]Malignant lymphoma, centroblastic-centrocytic, follicular",cancer,onco
+25535,B150.00,Primary malignant neoplasm of liver,cancer,onco
+41841,BBgB.00,"[M]Malignant lymphoma, follicular centre cell NOS",cancer,onco
+63460,B213000,Malignant neoplasm of arytenoid cartilage,cancer,onco
+35039,B163.00,"Malignant neoplasm, overlapping lesion of biliary tract",cancer,onco
+58958,B323500,Malignant melanoma of temple,cancer,onco
+49033,A220.11,Malignant pustule,cancer,onco
+27449,B554.00,Malignant neoplasm of upper limb NOS,cancer,onco
+100625,BB5R500,"[M]Carcinoid tumour, nonargentaffin, malignant",cancer,onco
+50297,B411.00,Malignant neoplasm of exocervix,cancer,onco
+57756,Byu7100,[X]Malignant neoplasm/other specified female genital organs,cancer,onco
+27715,B242.00,Malignant neoplasm of anterior mediastinum,cancer,onco
+42193,B115.00,Malignant neoplasm of lesser curve of stomach unspecified,cancer,onco
+1952,B580.00,Secondary malignant neoplasm of kidney,cancer,onco
+19945,B582.00,Secondary malignant neoplasm of skin,cancer,onco
+94975,B241300,Malignant neoplasm of pericardium,cancer,onco
+55101,B553z00,Malignant neoplasm of pelvis NOS,cancer,onco
+46728,B064.00,Malignant neoplasm of anterior epiglottis,cancer,onco
+96231,BBGJ.00,"[M]Fibroxanthoma, malignant",cancer,onco
+54222,B312400,Malignant neoplasm of connective and soft tissue of foot,cancer,onco
+57482,B311200,Malignant neoplasm of connective and soft tissue of fore-arm,cancer,onco
+60035,B310300,Malignant neoplasm of cartilage of ear,cancer,onco
+89916,B553100,Malignant neoplasm of presacral region,cancer,onco
+69821,B18y600,Malignant neoplasm of the pouch of Douglas,cancer,onco
+39923,B223100,Malignant neoplasm of middle lobe of lung,cancer,onco
+109827,B329.00,Malignant melanoma stage IB,cancer,onco
+40966,B306300,Malignant neoplasm of sacral vertebra,cancer,onco
+49341,4D56.00,Pleural fluid: malignant cells,cancer,onco
+23380,B340000,Malignant neoplasm of nipple of female breast,cancer,onco
+97530,B051100,Malignant neoplasm of lower buccal sulcus,cancer,onco
+14712,B00..00,Malignant neoplasm of lip,cancer,onco
+35113,Byu9.00,[X]Malignant neoplasm of urinary tract,cancer,onco
+40814,B307200,Malignant neoplasm of tibia,cancer,onco
+99797,BBX3.00,[M]Malignant giant cell tumour of soft parts,cancer,onco
+22158,B630000,"Malignant plasma cell neoplasm, extramedullary plasmacytoma",cancer,onco
+13243,B22..00,"Malignant neoplasm of trachea, bronchus and lung",cancer,onco
+58973,Byu0.00,"[X]Malignant neoplasm of lip, oral cavity and pharynx",cancer,onco
+55066,B062.00,Malignant neoplasm of tonsillar pillar,cancer,onco
+33388,B071000,Malignant neoplasm of adenoid,cancer,onco
+39870,B172.00,Malignant neoplasm of tail of pancreas,cancer,onco
+35795,B174.00,Malignant neoplasm of Islets of Langerhans,cancer,onco
+37969,B335100,"Malignant neoplasm of skin of chest, excluding breast",cancer,onco
+66908,B306400,Malignant neoplasm of coccygeal vertebra,cancer,onco
+111413,B32C.00,Malignant melanoma stage IIC,cancer,onco
+35999,B582200,Secondary malignant neoplasm of skin of neck,cancer,onco
+62828,B581z00,Secondary malignant neoplasm of other urinary organ NOS,cancer,onco
+55670,B333200,Malignant neoplasm of skin of eyebrow,cancer,onco
+49491,B303100,Malignant neoplasm of sternum,cancer,onco
+31608,B43y.00,Malignant neoplasm of other site of uterine body,cancer,onco
+63300,Byu3200,[X]Malignant neoplasm/overlap lesion/bone+articulr cartilage,cancer,onco
+54253,ByuC700,[X]Secondary malignant neoplasm of other specified sites,cancer,onco
+68197,B337300,Malignant neoplasm of skin of popliteal fossa area,cancer,onco
+89258,B524200,"Malignant neoplasm of peripheral nerve of low limb, incl hip",cancer,onco
+58088,B151400,Malignant neoplasm of intrahepatic gall duct,cancer,onco
+59061,B322000,Malignant melanoma of auricle (ear),cancer,onco
+45755,B326200,Malignant melanoma of fore-arm,cancer,onco
+17391,B221000,Malignant neoplasm of carina of bronchus,cancer,onco
+64897,ByuE000,[X]Malignant neoplasms/independent(primary)multiple sites,cancer,onco
+27370,B333.00,Malignant neoplasm skin of other and unspecified parts face,cancer,onco
+780,B46..00,Malignant neoplasm of prostate,cancer,onco
+51352,B592.00,Malignant neoplasms of independent (primary) multiple sites,cancer,onco
+47669,ZV10y14,[V]Personal history of malignant neoplasm of skin,cancer,onco
+35771,ZV10y15,[V]Personal history of malignant neoplasm of thyroid,cancer,onco
+45803,ZV10y16,[V]Personal history of malignant neoplasm of tongue,cancer,onco
+46282,ZV10y11,[V]Personal history of malignant neoplasm of bone,cancer,onco
+48085,ZV10y12,[V]Personal history of malignant neoplasm of brain,cancer,onco
+103100,ZV10y13,[V]Personal history of malignant neoplasm of eye,cancer,onco
+55292,B326z00,Malignant melanoma of upper limb or shoulder NOS,cancer,onco
+101608,B4A1100,Malignant neoplasm of ureteropelvic junction,cancer,onco
+66775,B560100,Secondary and unspec malignant neoplasm mastoid lymph nodes,cancer,onco
+59362,B451z00,Malignant neoplasm of labia majora NOS,cancer,onco
+55881,B324000,Malignant melanoma of scalp,cancer,onco
+93762,B42..00,Malignant neoplasm of placenta,cancer,onco
+54956,B50z.00,Malignant neoplasm of eye NOS,cancer,onco
+19321,B311300,Malignant neoplasm of connective and soft tissue of hand,cancer,onco
+20160,B50..00,Malignant neoplasm of eye,cancer,onco
+34145,B58y600,Secondary malignant neoplasm of testis,cancer,onco
+102205,B072z00,Malignant neoplasm of lateral wall of nasopharynx NOS,cancer,onco
+30537,F373.00,Polyneuropathy in malignant disease,cancer,onco
+64516,B18y400,Malignant neoplasm of parietal peritoneum,cancer,onco
+43930,B582000,Secondary malignant neoplasm of skin of head,cancer,onco
+47899,B451000,Malignant neoplasm of greater vestibular (Bartholin's) gland,cancer,onco
+7982,B161200,Malignant neoplasm of common bile duct,cancer,onco
+99913,B510300,Malignant neoplasm of globus pallidus,cancer,onco
+28451,B08z.00,Malignant neoplasm of hypopharynx NOS,cancer,onco
+102142,B013000,Malignant neoplasm of anterior 2/3 of tongue ventral surface,cancer,onco
+37328,B450.00,Malignant neoplasm of vagina,cancer,onco
+57191,Byu8000,[X]Malignant neoplasm/other specified male genital organs,cancer,onco
+55096,B582z00,Secondary malignant neoplasm of skin NOS,cancer,onco
+92720,B243.00,Malignant neoplasm of posterior mediastinum,cancer,onco
+43781,B011z00,Malignant neoplasm of dorsum of tongue NOS,cancer,onco
+49714,B523.00,Malignant neoplasm of spinal meninges,cancer,onco
+95421,B45y.00,Malignant neoplasm of other specified female genital organ,cancer,onco
+37859,B110z00,Malignant neoplasm of cardia of stomach NOS,cancer,onco
+46905,B545200,Malignant neoplasm of coccygeal body,cancer,onco
+58121,B014.00,Malignant neoplasm of anterior 2/3 of tongue unspecified,cancer,onco
+68236,B550.00,"Malignant neoplasm of head, neck and face",cancer,onco
+36161,B012.00,"Malignant neoplasm of tongue, tip and lateral border",cancer,onco
+58949,B308D00,Malignant neoplasm of phalanges of foot,cancer,onco
+96429,B470z00,Malignant neoplasm of undescended testis NOS,cancer,onco
+54493,B303500,Malignant neoplasm of xiphoid process,cancer,onco
+71139,B51y.00,Malignant neoplasm of other parts of brain,cancer,onco
+13575,4F32.00,Ascitic fluid: malignant cells,cancer,onco
+110961,B32F.00,Malignant melanoma stage IIIC,cancer,onco
+35963,B492.00,Malignant neoplasm of lateral wall of urinary bladder,cancer,onco
+10358,B222.00,"Malignant neoplasm of upper lobe, bronchus or lung",cancer,onco
+42460,B543.00,Malignant neoplasm of pineal gland,cancer,onco
+49875,B52X.00,"Malignant neoplasm of meninges, unspecified",cancer,onco
+95772,B051000,Malignant neoplasm of upper buccal sulcus,cancer,onco
+19423,B35..00,Malignant neoplasm of male breast,cancer,onco
+59251,BBM9.00,"[M]Cystosarcoma phyllodes, malignant",cancer,onco
+61695,B100.00,Malignant neoplasm of cervical oesophagus,cancer,onco
+63470,B102.00,Malignant neoplasm of abdominal oesophagus,cancer,onco
+54171,B104.00,Malignant neoplasm of middle third of oesophagus,cancer,onco
+58962,B62x500,Malignant immunoproliferative small intestinal disease,cancer,onco
+32022,B110.00,Malignant neoplasm of cardia of stomach,cancer,onco
+62584,B573.00,Secondary malignant neoplasm of other respiratory organs,cancer,onco
+50292,Byu2500,"[X]Malignant neoplasm of mediastinum, part unspecified",cancer,onco
+70463,B315000,Malignant neoplasm of connective and soft tissue of buttock,cancer,onco
+42707,B336100,Malignant neoplasm of skin of upper arm,cancer,onco
+38938,B306z00,"Malignant neoplasm of pelvis, sacrum or coccyx NOS",cancer,onco
+35285,ByuA.00,"[X]Malignant neoplasm of eye, brain and other parts of cent",cancer,onco
+106569,B500200,Malignant neoplasm of crystalline lens,cancer,onco
+32294,BB5B500,"[M]Glucagonoma, malignant",cancer,onco
+64810,B551z00,Malignant neoplasm of thorax NOS,cancer,onco
+37680,BBGF.00,"[M]Fibrous histiocytoma, malignant",cancer,onco
+18678,B224000,Malignant neoplasm of lower lobe bronchus,cancer,onco
+49148,B347.00,"Malignant neoplasm, overlapping lesion of breast",cancer,onco
+59375,B583z00,Secondary malignant neoplasm of brain or spinal cord NOS,cancer,onco
+49828,B441.00,Malignant neoplasm of fallopian tube,cancer,onco
+70729,B431z00,Malignant neoplasm of isthmus of uterine body NOS,cancer,onco
+16105,B160.00,Malignant neoplasm of gallbladder,cancer,onco
+73760,B334z00,Malignant neoplasm of scalp or skin of neck NOS,cancer,onco
+64406,B336500,Malignant neoplasm of skin of thumb,cancer,onco
+104025,B337600,Malignant neoplasm of skin of heel,cancer,onco
+46548,B071100,Malignant neoplasm of pharyngeal tonsil,cancer,onco
+51209,B325800,Malignant melanoma of chest wall,cancer,onco
+43087,B331.00,Malignant neoplasm of eyelid including canthus,cancer,onco
+103046,G210z00,Malignant hypertensive heart disease NOS,cancer,onco
+57442,B337.00,Malignant neoplasm of skin of lower limb and hip,cancer,onco
+102688,ByuD400,[X]Other malignant immunoproliferative diseases,cancer,onco
+57446,B335.00,"Malignant neoplasm of skin of trunk, excluding scrotum",cancer,onco
+40740,ByuD.00,"[X]Malignant neoplasms of lymphoid, haematopoietic and rela",cancer,onco
+4218,B541.00,Malignant neoplasm of parathyroid gland,cancer,onco
+92382,B308B00,Malignant neoplasm of fourth metatarsal bone,cancer,onco
+59092,B111z00,Malignant neoplasm of pylorus of stomach NOS,cancer,onco
+32372,B302100,Malignant neoplasm of thoracic vertebra,cancer,onco
+93478,B138.00,"Malignant neoplasm, overlapping lesion of colon",cancer,onco
+3811,B134.00,Malignant neoplasm of caecum,cancer,onco
+101707,B001z00,"Malignant neoplasm of lower lip, vermilion border NOS",cancer,onco
+62761,B200200,Malignant neoplasm of septum of nose,cancer,onco
+96782,B003z00,"Malignant neoplasm of lower lip, inner aspect NOS",cancer,onco
+68133,B323300,Malignant melanoma of forehead,cancer,onco
+64462,B083.00,Malignant neoplasm of posterior pharynx,cancer,onco
+51873,B327100,Malignant melanoma of thigh,cancer,onco
+56925,Byu4000,[X]Malignant melanoma of other+unspecified parts of face,cancer,onco
+16298,B18z.00,Malignant neoplasm of retroperitoneum and peritoneum NOS,cancer,onco
+19415,B0...00,"Malignant neoplasm of lip, oral cavity and pharynx",cancer,onco
+99511,B574200,Secondary malignant neoplasm of ileum,cancer,onco
+18613,B120.00,Malignant neoplasm of duodenum,cancer,onco
+16704,B302.00,Malignant neoplasm of vertebral column,cancer,onco
+66166,B124.00,"Malignant neoplasm, overlapping lesion of small intestine",cancer,onco
+98322,BBT7100,"[M]Haemangioendothelioma, malignant",cancer,onco
+71147,B003.00,"Malignant neoplasm of lower lip, inner aspect",cancer,onco
+50475,B02z.00,Malignant neoplasm of major salivary gland NOS,cancer,onco
+96869,B071z00,Malignant neoplasm of posterior wall of nasopharynx NOS,cancer,onco
+96783,B005.00,Malignant neoplasm of commissure of lip,cancer,onco
+12335,B62y.00,Malignant lymphoma NOS,cancer,onco
+109002,B325400,Malignant melanoma of perianal skin,cancer,onco
+36899,B327800,Malignant melanoma of toe,cancer,onco
+64680,B574.00,Secondary malignant neoplasm of small intestine and duodenum,cancer,onco
+65460,B1z1.00,Malignant neoplasm of spleen NEC,cancer,onco
+103995,B545z00,Malignant neoplasm of aortic body or paraganglia NOS,cancer,onco
+6806,B12..00,Malignant neoplasm of small intestine and duodenum,cancer,onco
+33997,B332000,Malignant neoplasm of skin of auricle (ear),cancer,onco
+39906,BBgE.00,"[M]Malignant lymphoma, centrocytic",cancer,onco
+68956,BBX1.00,"[M]Giant cell tumour of bone, malignant",cancer,onco
+42714,B327500,Malignant melanoma of ankle,cancer,onco
+28919,B521.00,Malignant neoplasm of cerebral meninges,cancer,onco
+55098,B550000,Malignant neoplasm of head NOS,cancer,onco
+73962,B000.00,"Malignant neoplasm of upper lip, vermilion border",cancer,onco
+63239,BBm1.00,[M]Malignant histiocytosis,cancer,onco
+95644,B241.00,Malignant neoplasm of heart,cancer,onco
+33636,BBQ7200,"[M]Teratoma, malignant, NOS",cancer,onco
+60772,B450z00,Malignant neoplasm of vagina NOS,cancer,onco
+49482,F396200,Myopathy due to malignant disease,cancer,onco
+97332,B213z00,Malignant neoplasm of laryngeal cartilage NOS,cancer,onco
+44108,B18..00,Malignant neoplasm of retroperitoneum and peritoneum,cancer,onco
+50289,B241z00,Malignant neoplasm of heart NOS,cancer,onco
+64497,Byu7000,"[X]Malignant neoplasm of uterine adnexa, unspecified",cancer,onco
+53528,B581200,Secondary malignant neoplasm of urethra,cancer,onco
+40557,B01z.00,Malignant neoplasm of tongue NOS,cancer,onco
+95057,B34y000,Malignant neoplasm of ectopic site of female breast,cancer,onco
+92371,B304300,Malignant neoplasm of radius,cancer,onco
+66639,B303200,Malignant neoplasm of clavicle,cancer,onco
+40749,Byu3.00,[X]Malignant neoplasm of bone and articular cartilage,cancer,onco
+23527,A840.00,Falciparum malaria - malignant,cancer,onco
+65642,B623300,Malignant histiocytosis of intra-abdominal lymph nodes,cancer,onco
+27897,B143.00,Malignant neoplasm of anus unspecified,cancer,onco
+55015,B05z.00,Malignant neoplasm of mouth NOS,cancer,onco
+43431,B010.00,Malignant neoplasm of base of tongue,cancer,onco
+18617,B51..00,Malignant neoplasm of brain,cancer,onco
+67232,G230.00,Malignant hypertensive heart and renal disease,cancer,onco
+65605,B241200,Malignant neoplasm of myocardium,cancer,onco
+43572,B114.00,Malignant neoplasm of body of stomach,cancer,onco
+53103,B410100,Malignant neoplasm of endocervical gland,cancer,onco
+41009,F501A00,Malignant otitis externa,cancer,onco
+48237,B111000,Malignant neoplasm of prepylorus of stomach,cancer,onco
+91035,B010z00,Malignant neoplasm of fixed part of tongue NOS,cancer,onco
+99572,B312500,Malignant neoplasm of connective and soft tissue of toe,cancer,onco
+49301,B6z..00,Malignant neoplasm lymphatic or haematopoietic tissue NOS,cancer,onco
+19318,B112.00,Malignant neoplasm of pyloric antrum of stomach,cancer,onco
+50035,B545.00,Malignant neoplasm of aortic body and other paraganglia,cancer,onco
+63988,B311500,Malignant neoplasm of connective and soft tissue of thumb,cancer,onco
+101429,BBj0.11,"[M]Lymphogranuloma, malignant",cancer,onco
+59382,B310000,Malignant neoplasm of soft tissue of head,cancer,onco
+57854,B553000,Malignant neoplasm of inguinal region NOS,cancer,onco
+90290,B18y700,Malignant neoplasm of mesentery,cancer,onco
+41362,B101.00,Malignant neoplasm of thoracic oesophagus,cancer,onco
+101086,B520z00,Malignant neoplasm of cranial nerves NOS,cancer,onco
+54103,B16..00,Malignant neoplasm gallbladder and extrahepatic bile ducts,cancer,onco
+12480,BB9K000,[M]Paget's disease and intraductal carcinoma of breast,cancer,onco
+2272,BB5..11,[M]Adenocarcinomas,cancer,onco
+25961,BB17.00,[M]Large cell carcinoma NOS,cancer,onco
+106519,BB1P.00,[M]Non-small cell carcinoma,cancer,onco
+65207,BB80z00,[M]Cystadenoma or carcinoma NOS,cancer,onco
+43380,B81y600,Carcinoma in situ of maxillary sinus,cancer,onco
+8101,BB5a.00,[M]Renal adenoma and carcinoma,cancer,onco
+9956,BB9E000,[M]Intraductal carcinoma and lobular carcinoma in situ,cancer,onco
+4217,BB5c.00,[M]Parathyroid adenomas and adenocarcinomas,cancer,onco
+52326,BB5L100,[M]Adenocarcinoma in adenomatous polyp,cancer,onco
+111238,BB5dz00,[M]Mixed cell adenoma or adenocarcinoma NOS,cancer,onco
+38685,BB5fz00,[M]Thyroid adenoma or adenocarcinoma NOS,cancer,onco
+93175,BBZ2.11,[M]Intraosseous carcinoma,cancer,onco
+27728,BB90.00,"[M]Intraductal carcinoma, noninfiltrating NOS",cancer,onco
+62871,BB92.00,"[M]Comedocarcinoma, noninfiltrating",cancer,onco
+100183,B807300,Carcinoma in situ of Meckel's diverticulum,cancer,onco
+49358,B826300,Carcinoma in situ of skin of hand,cancer,onco
+12609,BB19.00,"[M]Carcinoma, anaplastic type, NOS",cancer,onco
+66876,BB81E11,[M]Pseudomucinous adenocarcinoma,cancer,onco
+17151,BB81.11,[M]Ovarian cystadenoma or carcinoma,cancer,onco
+36876,BB5V311,[M]Eosinophil carcinoma,cancer,onco
+34395,BB24.00,[M]Verrucous carcinoma NOS,cancer,onco
+20807,BB26.00,[M]Papillary squamous cell carcinoma,cancer,onco
+5901,B141.12,Rectal carcinoma,cancer,onco
+63087,B802200,Carcinoma in situ of body of stomach,cancer,onco
+45510,BB2M.00,[M]Lymphoepithelial carcinoma,cancer,onco
+28003,B420.00,Choriocarcinoma,cancer,onco
+21833,BB91.11,[M]Duct carcinoma NOS,cancer,onco
+24801,B800400,Carcinoma in situ of floor of mouth,cancer,onco
+16931,B80z000,Carcinoma in situ of pancreas,cancer,onco
+52373,B812400,Carcinoma in situ of lower lobe bronchus and lung,cancer,onco
+28291,BB69.00,[M]Sebaceous adenoma and adenocarcinoma,cancer,onco
+70516,BB5D.11,[M]Biliary tract adenomas and adenocarcinomas,cancer,onco
+40632,BB82.00,[M]Mucinous adenoma and adenocarcinoma,cancer,onco
+34984,BB80.00,[M]Cystadenoma and carcinoma,cancer,onco
+73275,BB5N100,[M]Adenocarcinoma in adenomatous polposis coli,cancer,onco
+16677,BB9B.00,[M]Medullary carcinoma NOS,cancer,onco
+98883,BB9D.00,[M]Medullary carcinoma with lymphoid stroma,cancer,onco
+67342,BB5U100,[M]Adenocarcinoma in villous adenoma,cancer,onco
+47789,B823000,Carcinoma in situ of skin of forehead skin,cancer,onco
+56600,BB2A.11,[M]Epidermoid carcinoma NOS,cancer,onco
+100781,ByuF300,[X]Carcinoma in situ of other parts of respiratory system,cancer,onco
+57358,B825500,Carcinoma in situ of skin of groin,cancer,onco
+10375,B810811,Carcinoma in situ of glottis,cancer,onco
+44778,BB52000,[M]Adenocarcinoma in tubulovillous adenoma,cancer,onco
+21792,B808600,Carcinoma in situ of ampulla of Vater,cancer,onco
+50189,B822.00,Carcinoma in situ skin of ear and external auricular canal,cancer,onco
+98825,BB5B600,[M]Mixed islet cell and exocrine adenocarcinoma,cancer,onco
+38611,B8y..00,Carcinoma in situ of other and unspecified sites,cancer,onco
+29898,B832.00,Carcinoma in situ of other and unspecified parts of uterus,cancer,onco
+36882,BB5X.00,[M]Clear cell adenomas and adenocarcinomas,cancer,onco
+3969,BB9M.00,[M]Intracystic carcinoma NOS,cancer,onco
+39717,B81y100,Carcinoma in situ of nasal cavity,cancer,onco
+53987,BB5Dz00,[M]Hepatobiliary adenoma or carcinoma NOS,cancer,onco
+40240,BB5D500,[M]Hepatocellular carcinoma NOS,cancer,onco
+22699,B803700,Carcinoma in situ of splenic flexure of colon,cancer,onco
+29787,BB2C.00,"[M]Squamous cell carcinoma, keratinising type NOS",cancer,onco
+42553,BBB3.00,[M]Adenocarcinoma with cartilaginous and osseous metaplasia,cancer,onco
+31860,B810600,Carcinoma in situ of aryepiglottic fold,cancer,onco
+9291,BB1J.00,[M]Small cell carcinoma NOS,cancer,onco
+39080,B803000,Carcinoma in situ of hepatic flexure of colon,cancer,onco
+67970,BB1L.00,"[M]Small cell carcinoma, fusiform cell type",cancer,onco
+98142,B107.00,Siewert type I adenocarcinoma,cancer,onco
+95390,B800.00,"Carcinoma in situ of lip, oral cavity and pharynx",cancer,onco
+45458,BB2F.00,"[M]Squamous cell carcinoma, spindle cell type",cancer,onco
+17093,B802.00,Carcinoma in situ of stomach,cancer,onco
+44166,B80z.00,Carcinoma in situ of other and unspecified digestive organs,cancer,onco
+28388,BB5jz00,[M]Endometrioid adenoma or carcinoma NOS,cancer,onco
+56077,B801200,Carcinoma in situ of lower 1/3 oesophagus,cancer,onco
+54182,B33z100,Naevoid basal cell carcinoma syndrome,cancer,onco
+35348,BB5T100,[M]Papillary adenocarcinoma NOS,cancer,onco
+42273,BB5T.00,[M]Papillary adenomas and adenocarcinomas,cancer,onco
+56554,B826000,Carcinoma in situ of skin of shoulder,cancer,onco
+97499,B118.00,Siewert type II adenocarcinoma,cancer,onco
+71627,BB61200,[M]Sweat gland adenocarcinoma,cancer,onco
+33497,BB2J.00,"[M]Squamous cell carcinoma, microinvasive",cancer,onco
+51054,B805.00,Carcinoma in situ of anal canal,cancer,onco
+60775,BB5h100,[M]Adrenal cortical carcinoma,cancer,onco
+48145,D212000,Anaemia in ovarian carcinoma,cancer,onco
+65216,BB49.00,[M]Cloacogenic carcinoma,cancer,onco
+58883,B802400,Carcinoma in situ of pyloric canal,cancer,onco
+27811,B804000,Carcinoma in situ of rectosigmoid junction,cancer,onco
+94438,BB85z00,[M]Signet ring carcinoma NOS,cancer,onco
+51748,B802300,Carcinoma in situ of pyloric antrum,cancer,onco
+37187,B800z00,"Carcinoma in situ of lip, oral cavity and pharynx NOS",cancer,onco
+27651,B58..11,Secondary carcinoma of other specified sites,cancer,onco
+51656,BB81E00,[M]Mucinous cystadenocarcinoma NOS,cancer,onco
+57802,BB5S400,[M]Alveolar adenocarcinoma,cancer,onco
+67712,BBR2.00,[M]Choriocarcinoma,cancer,onco
+36104,B800700,Carcinoma in situ of nasopharynx,cancer,onco
+53803,ByuFG00,[X]Other carcinoma in situ of breast,cancer,onco
+29580,BBCA.00,[M]Sertoli cell carcinoma,cancer,onco
+45307,B2...11,Carcinoma of respiratory tract and intrathoracic organs,cancer,onco
+110147,BB5D711,[M]Hepatocholangiocarcinoma,cancer,onco
+101561,ByuF900,"[X]Carcinoma in situ of skin, unspecified",cancer,onco
+61103,B823300,Carcinoma in situ of skin of cheek,cancer,onco
+8351,BB91.00,[M]Infiltrating duct carcinoma,cancer,onco
+58131,BB93.00,[M]Comedocarcinoma NOS,cancer,onco
+42212,B825400,Carcinoma in situ of skin of abdominal wall,cancer,onco
+59919,BB32.00,[M]Multicentric basal cell carcinoma,cancer,onco
+10387,B830000,Lobular carcinoma in situ of breast,cancer,onco
+21609,BB18.00,"[M]Carcinoma, undifferentiated type, NOS",cancer,onco
+5136,B911013,Choriocarcinoma,cancer,onco
+57284,B826100,Carcinoma in situ of skin of upper arm,cancer,onco
+16126,B150000,Primary carcinoma of liver,cancer,onco
+47920,BB9B.11,[M]C cell carcinoma,cancer,onco
+93490,B33z.11,Squamous cell carcinoma of skin NOS,cancer,onco
+31893,B803600,Carcinoma in situ of ascending colon,cancer,onco
+8606,BB5j.00,[M]Endometrioid adenomas and carcinomas,cancer,onco
+22392,B807.00,Carcinoma in situ of other and unspecified small intestine,cancer,onco
+24293,BB2B.00,"[M]Squamous cell carcinoma, metastatic NOS",cancer,onco
+12580,BBB0.00,[M]Adenosquamous carcinoma,cancer,onco
+43594,BB5Cz00,[M]Gastrinoma or carcinoma NOS,cancer,onco
+37774,B802z00,Carcinoma in situ of stomach NOS,cancer,onco
+61803,B832.11,Carcinoma in situ of body of uterus,cancer,onco
+21914,BB11.11,[M]Intraepithelial carcinoma NOS,cancer,onco
+40359,BB94.00,[M]Juvenile breast carcinoma,cancer,onco
+90339,B826z00,Carcinoma in situ of skin of upper limb or shoulder NOS,cancer,onco
+12427,BB9F.00,[M]Lobular carcinoma NOS,cancer,onco
+27542,B827300,Carcinoma in situ of skin of lower leg,cancer,onco
+58124,B8y0.00,Carcinoma in situ of eye,cancer,onco
+70295,B822z00,Carcinoma in situ skin of ear/external auricular canal NOS,cancer,onco
+57513,BB2C.11,"[M]Epidermoid carcinoma, keratinising type",cancer,onco
+50946,BB9C.00,[M]Medullary carcinoma with amyloid stroma,cancer,onco
+66541,BB1J.12,[M]Round cell carcinoma,cancer,onco
+110614,B823z00,Carcinoma in situ of skin of other parts of face NOS,cancer,onco
+61467,BB5f300,"[M]Follicular adenocarcinoma, trabecular type",cancer,onco
+73164,B808400,Carcinoma in situ of cystic duct,cancer,onco
+91842,BB69z00,[M]Sebaceous adenoma or adenocarcinoma NOS,cancer,onco
+48048,BB1B.00,[M]Giant cell and spindle cell carcinoma,cancer,onco
+46469,B827100,Carcinoma in situ of skin of thigh,cancer,onco
+6966,BB1D.00,[M]Spindle cell carcinoma,cancer,onco
+69300,BB1F.00,[M]Polygonal cell carcinoma,cancer,onco
+68358,B83z.00,Carcinoma in situ of urinary organs NOS,cancer,onco
+21217,BB1N.00,[M]Small cell-large cell carcinoma,cancer,onco
+29975,B804100,Carcinoma in situ of rectum,cancer,onco
+73662,BB5Wz00,[M]Oxyphilic adenoma or adenocarcinoma NOS,cancer,onco
+50419,B800800,Carcinoma in situ of oropharynx,cancer,onco
+9156,BB1K.00,[M]Oat cell carcinoma,cancer,onco
+65953,B810300,Carcinoma in situ of arytenoid cartilage,cancer,onco
+104147,BBQ4.11,[M]Infantile embryonal carcinoma,cancer,onco
+57866,B800300,Carcinoma in situ of gums,cancer,onco
+59240,BB58.00,"[M]Carcinoma, diffuse type",cancer,onco
+63102,BB5B100,[M]Islet cell carcinoma,cancer,onco
+35058,B812100,Carcinoma in situ of main bronchus,cancer,onco
+95046,BB60.00,[M]Skin appendage adenoma and carcinoma,cancer,onco
+65051,BB81500,"[M]Papillary cystadenocarcinoma, NOS",cancer,onco
+63957,B820.00,Carcinoma in situ of skin of lip,cancer,onco
+50108,BB5Uz00,[M]Villous adenoma or adenocarcinoma NOS,cancer,onco
+36221,BB5Sz00,[M]Respiratory tract adenoma or adenocarcinoma NOS,cancer,onco
+102593,BB96.00,[M]Noninfiltrating intraductal papillary adenocarcinoma,cancer,onco
+58798,BB47.00,"[M]Transitional cell carcinoma, spindle cell type",cancer,onco
+6436,BB43.00,[M]Transitional cell carcinoma NOS,cancer,onco
+55741,BB5L200,[M]Adenocarcinoma in situ in adenomatous polyp,cancer,onco
+6920,BB5U.00,[M]Villous adenomas and adenocarcinomas,cancer,onco
+35136,B8z..00,Carcinoma in situ NOS,cancer,onco
+36286,BB5Lz00,[M]Adenomatous or adenocarcinomatous polyp NOS,cancer,onco
+39875,BB5Nz00,[M]Adenomatous or adenocarcinomatous polyps of the colon NOS,cancer,onco
+28941,BBQ3.00,[M]Embryonal carcinoma NOS,cancer,onco
+3357,B1...11,Carcinoma of digestive organs and peritoneum,cancer,onco
+104973,BB62z00,[M]Apocrine adenoma or adenocarcinoma NOS,cancer,onco
+102417,BB3C.00,[M]Superficial basal cell carcinoma,cancer,onco
+40622,BB5V711,[M]Mucoid cell carcinoma,cancer,onco
+38454,BB48.00,[M]Basaloid carcinoma,cancer,onco
+107299,BB5D700,[M]Combined hepatocellular carcinoma and cholangiocarcinoma,cancer,onco
+38651,BB21.00,[M]Papillary carcinoma in situ,cancer,onco
+39038,BB85.00,[M]Signet ring carcinoma,cancer,onco
+47656,B803500,Carcinoma in situ of appendix,cancer,onco
+16874,B4...11,Carcinoma of genitourinary organ,cancer,onco
+60477,B804.00,Carcinoma in situ of rectum and rectosigmoid junction,cancer,onco
+26120,BB5V.00,[M]Pituitary adenomas and carcinomas,cancer,onco
+21861,BB9E.00,[M]Lobular carcinoma in situ,cancer,onco
+7319,BB9G.00,[M]Infiltrating ductular carcinoma,cancer,onco
+68456,BB5V100,[M]Chromophobe carcinoma,cancer,onco
+26253,BB5R900,[M]Neuroendocrine carcinoma,cancer,onco
+103178,BB3F.00,"[M]Basal cell carcinoma, infiltrative",cancer,onco
+43717,BB24.11,[M]Verrucous epidermoid carcinoma,cancer,onco
+4852,BB24.12,[M]Verrucous squamous cell carcinoma,cancer,onco
+67912,BB26.11,[M]Papillary epidermoid carcinoma,cancer,onco
+8695,BB12.00,[M]Carcinoma NOS,cancer,onco
+18255,BB5L.00,[M]Adenomatous and adenocarcinomatous polyps,cancer,onco
+16692,BB14.00,[M]Carcinomatosis,cancer,onco
+33897,BB4z.00,[M]Transitional cell papilloma or carcinoma NOS,cancer,onco
+32351,44a4.00,Squamous cell carcinoma antigen level,cancer,onco
+34269,BB69100,[M]Sebaceous adenocarcinoma,cancer,onco
+19665,B824000,Carcinoma in situ of scalp,cancer,onco
+59284,BB82114,[M]Mucous adenocarcinoma,cancer,onco
+40438,BB5D111,[M]Bile duct carcinoma,cancer,onco
+35975,BB5z.00,[M]Adenoma or adenocarcinoma NOS,cancer,onco
+37501,B808200,Carcinoma in situ of hepatic duct,cancer,onco
+29170,BB51000,[M]Adenocarcinoma in situ in villous adenoma,cancer,onco
+67701,BB94.11,[M]Secretory breast carcinoma,cancer,onco
+58016,B8yy200,Carcinoma in situ of parathyroid gland,cancer,onco
+59918,BB5f200,"[M]Follicular adenocarcinoma, well differentiated type",cancer,onco
+98540,B808z00,Carcinoma in situ of liver or biliary system NOS,cancer,onco
+64089,B808500,Carcinoma in situ of common bile duct,cancer,onco
+64630,B827z00,Carcinoma in situ of skin of lower limb or hip NOS,cancer,onco
+7219,B141.11,Carcinoma of rectum,cancer,onco
+60563,B825z00,Carcinoma in situ of skin of trunk NOS,cancer,onco
+56640,B8yyz00,Carcinoma in situ of other specified site NOS,cancer,onco
+71655,B827000,Carcinoma in situ of skin of hip,cancer,onco
+30988,BB1M.00,"[M]Small cell carcinoma, intermediate cell",cancer,onco
+26413,BB1A.00,[M]Pleomorphic carcinoma,cancer,onco
+97200,B81y400,Carcinoma in situ of Eustachian tube,cancer,onco
+44663,B800900,Carcinoma in situ of hypopharynx,cancer,onco
+53460,B810200,Carcinoma in situ of epiglottis,cancer,onco
+32472,BB9H.00,[M]Inflammatory carcinoma,cancer,onco
+38032,B825300,Carcinoma in situ of skin of back,cancer,onco
+9366,BB13.11,[M]Secondary carcinoma,cancer,onco
+45681,B83..00,Carcinoma in situ of breast and genitourinary system,cancer,onco
+47737,B800000,Carcinoma in situ of lip,cancer,onco
+3230,B41..11,Cervical carcinoma (uterus),cancer,onco
+49159,B812000,Carcinoma in situ of carina of bronchus,cancer,onco
+66000,BBB5.00,[M]Adenocarcinoma with apocrine metaplasia,cancer,onco
+51934,B808.11,Carcinoma in situ of biliary system,cancer,onco
+67966,BBE1.14,[M]Naevocarcinoma,cancer,onco
+24551,BBE1.11,[M]Melanocarcinoma,cancer,onco
+54749,BB81H00,[M]Papillary mucinous cystadenocarcinoma,cancer,onco
+12497,BB82100,[M]Mucinous adenocarcinoma,cancer,onco
+44915,B833.00,Carcinoma in situ other and unspecified female genital organ,cancer,onco
+31511,B823500,Carcinoma in situ of skin of temple,cancer,onco
+39390,B825200,Carcinoma in situ of skin of axilla,cancer,onco
+21659,BB5Bz00,[M]Pancreatic adenoma or carcinoma NOS,cancer,onco
+73434,BB5L300,[M]Adenocarcinoma in multiple adenomatous polyps,cancer,onco
+48223,BB54.00,[M]Scirrhous adenocarcinoma,cancer,onco
+37505,B800.11,Carcinoma in situ of oral cavity,cancer,onco
+71895,BB56.00,[M]Superficial spreading adenocarcinoma,cancer,onco
+70728,B807z00,Carcinoma in situ other and unspecified small intestine NOS,cancer,onco
+14815,B827.00,Carcinoma in situ of skin of lower limb and hip,cancer,onco
+52328,B825.00,"Carcinoma in situ of skin of trunk, excluding scrotum",cancer,onco
+57450,B82y.00,Carcinoma in situ of other specified sites of skin,cancer,onco
+58879,B836300,Carcinoma in situ of scrotum,cancer,onco
+35474,BB1C.00,[M]Giant cell carcinoma,cancer,onco
+22187,B150300,Hepatocellular carcinoma,cancer,onco
+54276,BB1E.00,[M]Pseudosarcomatous carcinoma,cancer,onco
+61984,BB1G.00,[M]Spheroidal cell carcinoma,cancer,onco
+12388,BB43.11,[M]Urothelial carcinoma,cancer,onco
+45217,B807200,Carcinoma in situ of ileum,cancer,onco
+13574,BB36.00,[M]Metatypical carcinoma,cancer,onco
+27944,B800100,Carcinoma in situ of tongue,cancer,onco
+72277,BB5V700,[M]Basophil carcinoma,cancer,onco
+102708,ByuF100,[X]Carcinoma in situ of other specified digestive organs,cancer,onco
+19041,BB29.12,[M]Intraepidermal carcinoma NOS,cancer,onco
+48182,BB29.11,[M]Epidermoid carcinoma in situ,cancer,onco
+96494,BB5Tz00,[M]Papillary adenoma or adenocarcinoma NOS,cancer,onco
+57422,BB5Vz00,[M]Pituitary adenoma or carcinoma NOS,cancer,onco
+41816,BB2E.00,"[M]Squamous cell carcinoma, small cell, non-keratinising",cancer,onco
+69208,B833z00,Carcinoma in situ of female genital organs NOS,cancer,onco
+30189,BB91000,[M]Intraductal papillary adenocarcinoma with invasion,cancer,onco
+54140,B824100,Carcinoma in situ of skin of neck,cancer,onco
+37137,BB51100,[M]Adenocarcinoma in situ in tubulovillous adenoma,cancer,onco
+46594,B808300,Carcinoma in situ of gall bladder,cancer,onco
+53129,BB5W112,[M]Oncytic adenocarcinoma,cancer,onco
+61321,B825700,Carcinoma in situ of skin of buttock,cancer,onco
+7904,B832000,Carcinoma in situ of endometrium,cancer,onco
+68783,BB60100,[M]Skin appendage carcinoma,cancer,onco
+38883,B804z00,Carcinoma in situ of rectum or rectosigmoid junction NOS,cancer,onco
+28625,BB71.00,[M]Mucoepidermoid carcinoma,cancer,onco
+10541,BB22.00,[M]Papillary carcinoma NOS,cancer,onco
+94873,BB2A.13,[M]Squamous cell carcinoma of skin NOS,cancer,onco
+57680,BB2A.12,[M]Spinous cell carcinoma,cancer,onco
+8711,BB5D100,[M]Cholangiocarcinoma,cancer,onco
+67913,BB6A.00,[M]Ceruminous adenoma and adenocarcinoma,cancer,onco
+36948,B810100,Carcinoma in situ of cricoid cartilage,cancer,onco
+21847,BB5f111,[M]Follicular carcinoma,cancer,onco
+8032,BB5B.00,[M]Pancreatic adenomas and carcinomas,cancer,onco
+54874,BB85100,[M]Metastatic signet ring cell carcinoma,cancer,onco
+16146,BBB2.00,[M]Adenocarcinoma with squamous metaplasia,cancer,onco
+95150,BB81B00,[M]Serous surface papillary carcinoma,cancer,onco
+47897,B812300,Carcinoma in situ of middle lobe bronchus and lung,cancer,onco
+64274,B801100,Carcinoma in situ of middle 1/3 oesophagus,cancer,onco
+62199,BB5W.00,[M]Oxyphilic adenomas and adenocarcinomas,cancer,onco
+102547,BB3D.00,"[M]Basal cell carcinoma, nodular",cancer,onco
+106003,ByuFC00,[X]Carcinoma in situ of oth+unspecified male genital organs,cancer,onco
+36495,B161211,Carcinoma common bile duct,cancer,onco
+41702,BB5N.00,[M]Adenomatous and adenocarcinomatous polyps of colon,cancer,onco
+33775,BB5J.00,[M]Adenoid cystic carcinoma,cancer,onco
+27849,BB5U200,[M]Villous adenocarcinoma,cancer,onco
+64700,B80z100,Carcinoma in situ of spleen,cancer,onco
+9712,BB4A.00,[M]Papillary transitional cell carcinoma,cancer,onco
+35467,BB5az00,[M]Renal adenoma or carcinoma NOS,cancer,onco
+26858,BB5C.00,[M]Gastrinoma and carcinomas,cancer,onco
+6746,BB5M.00,[M]Tubular adenomas and adenocarcinomas,cancer,onco
+3152,BB13.00,"[M]Carcinoma, metastatic, NOS",cancer,onco
+68135,B81y500,Carcinoma in situ of mastoid air cells,cancer,onco
+3135,B823400,Carcinoma in situ of skin of nose,cancer,onco
+39760,BB91100,[M]Infiltrating duct and lobular carcinoma,cancer,onco
+21652,BB42.00,[M]Transitional cell carcinoma in situ,cancer,onco
+68757,BB5f700,[M]Nonencapsulated sclerosing carcinoma,cancer,onco
+12273,B806.00,Carcinoma in situ of anus NOS,cancer,onco
+66673,B808.00,Carcinoma in situ of liver and biliary system,cancer,onco
+37542,BBQ7300,[M]Teratocarcinoma,cancer,onco
+53349,B8yy.00,Carcinoma in situ of other specified site,cancer,onco
+8693,B5...11,Carcinoma of other and unspecified sites,cancer,onco
+38575,BB62100,[M]Apocrine adenocarcinoma,cancer,onco
+63804,B807100,Carcinoma in situ of jejunum,cancer,onco
+95008,BB82112,[M]Gelatinous adenocarcinoma,cancer,onco
+30416,BB82111,[M]Colloid adenocarcinoma,cancer,onco
+52496,BB61.00,[M]Sweat gland adenoma and adenocarcinomas,cancer,onco
+6328,B834.00,Carcinoma in situ of prostate,cancer,onco
+107958,B836.00,Carcinoma in situ other and unspecified male genital organs,cancer,onco
+46761,BB5f600,[M]Papillary and follicular adenocarcinoma,cancer,onco
+17144,B803300,Carcinoma in situ of sigmoid colon,cancer,onco
+9902,B3...11,"Carcinoma of bone, connective tissue, skin and breast",cancer,onco
+22163,B134.11,Carcinoma of caecum,cancer,onco
+72192,BB5Xz00,[M]Clear cell adenoma or adenocarcinoma NOS,cancer,onco
+62610,B81z.00,Carcinoma in situ of respiratory organ NOS,cancer,onco
+9267,B812.00,Carcinoma in situ of bronchus and lung,cancer,onco
+11403,B810.00,Carcinoma in situ of larynx,cancer,onco
+24374,B0...11,"Carcinoma of lip, oral cavity and pharynx",cancer,onco
+708,B827.11,Carcinoma in situ of skin of leg,cancer,onco
+61588,BB85000,[M]Signet ring cell carcinoma,cancer,onco
+30966,B800600,Carcinoma in situ of palate,cancer,onco
+37579,B812200,Carcinoma in situ of upper lobe bronchus and lung,cancer,onco
+37510,BBLG.00,[M]Carcinoma in pleomorphic adenoma,cancer,onco
+10668,BB5a000,[M]Renal cell carcinoma,cancer,onco
+44930,BB81800,[M]Papillary serous cystadenocarcinoma,cancer,onco
+42169,BB5cz00,[M]Parathyroid adenoma or adenocarcinoma NOS,cancer,onco
+39148,BB5Mz00,[M]Tubular adenoma or adenocarcinoma NOS,cancer,onco
+8930,BB52.00,[M]Adenocarcinoma NOS,cancer,onco
+28272,BB57.00,"[M]Adenocarcinoma, intestinal type",cancer,onco
+8647,B825000,Carcinoma in situ of skin of breast,cancer,onco
+16723,BB5S212,[M]Bronchiolar carcinoma,cancer,onco
+19263,BB5f.00,[M]Thyroid adenoma and adenocarcinoma,cancer,onco
+69345,B824.00,Carcinoma in situ of scalp and skin of neck,cancer,onco
+49254,B823.00,Carcinoma in situ of skin of other parts of face,cancer,onco
+63142,B82z.00,Carcinoma in situ of skin NOS,cancer,onco
+19091,BB5..00,[M]Adenomas and adenocarcinomas,cancer,onco
+34823,B800500,Carcinoma in situ of cheek,cancer,onco
+71497,BB5W100,[M]Oxyphilic adenocarcinoma,cancer,onco
+35457,BB35.00,[M]Basosquamous carcinoma,cancer,onco
+35772,B810000,Carcinoma in situ of thyroid cartilage,cancer,onco
+31393,B160.11,Carcinoma gallbladder,cancer,onco
+9447,BB5j200,[M]Endometrioid carcinoma,cancer,onco
+96094,B119.00,Siewert type III adenocarcinoma,cancer,onco
+25372,B812z00,Carcinoma in situ of bronchus or lung NOS,cancer,onco
+100111,BB46.00,[M]Schneiderian carcinoma,cancer,onco
+53882,B810z00,Carcinoma in situ of larynx NOS,cancer,onco
+19678,BB29.13,[M]Intraepithelial squamous cell carcinoma,cancer,onco
+17258,B802000,Carcinoma in situ of cardia of stomach,cancer,onco
+26848,BB5S.00,[M]Respiratory tract adenomas and adenocarcinomas,cancer,onco
+42542,BB9K.00,[M]Paget's disease and infiltrating breast duct carcinoma,cancer,onco
+38442,BB81200,"[M]Serous cystadenocarcinoma, NOS",cancer,onco
+38770,BBB7.00,[M]Epithelial-myoepithelial carcinoma,cancer,onco
+94083,BB5P.00,[M]Solid carcinoma NOS,cancer,onco
+64796,BB82z00,[M]Mucinous adenoma or adenocarcinoma NOS,cancer,onco
+103066,BB3G.00,[M]Pigmented basal cell carcinoma,cancer,onco
+103440,BB3E.00,"[M]Basal cell carcinoma, micronodular",cancer,onco
+97954,B81y.00,Carcinoma in situ of other specified part respiratory system,cancer,onco
+37354,BB5X100,[M]Clear cell adenocarcinoma NOS,cancer,onco
+34096,BB5b.00,[M]Granular cell carcinoma,cancer,onco
+43490,Byu1100,[X]Other specified carcinomas of liver,cancer,onco
+59143,BB2D.00,"[M]Squamous cell carcinoma, large cell, non-keratinising",cancer,onco
+21741,BB5f100,[M]Follicular adenocarcinoma NOS,cancer,onco
+37688,BBA2.00,[M]Acinar cell carcinoma,cancer,onco
+16916,B803400,Carcinoma in situ of caecum,cancer,onco
+59614,B822000,Carcinoma in situ of skin of auricle,cancer,onco
+54790,B826200,Carcinoma in situ of skin of lower arm,cancer,onco
+19731,BB5N.11,[M]Adenoma or or adenocarcinoma in polyposis coli,cancer,onco
+34879,BB5J.11,[M]Cylindroid adenocarcinoma,cancer,onco
+33561,B803z00,Carcinoma in situ of colon NOS,cancer,onco
+36031,BB5D.00,[M]Hepatobiliary tract adenomas and carcinomas,cancer,onco
+98781,BB5F.00,[M]Trabecular adenocarcinoma,cancer,onco
+36530,BB5S211,[M]Alveolar cell carcinoma,cancer,onco
+9984,B00..11,Carcinoma of lip,cancer,onco
+47667,B803200,Carcinoma in situ of descending colon,cancer,onco
+34946,B833200,Carcinoma in situ of vagina,cancer,onco
+8244,B801.00,Carcinoma in situ of oesophagus,cancer,onco
+31004,BB2G.00,[M]Adenoid squamous cell carcinoma,cancer,onco
+1624,BB2A.00,[M]Squamous cell carcinoma NOS,cancer,onco
+7697,B810800,Carcinoma in situ of vocal fold - glottis,cancer,onco
+34000,BB80100,[M]Cystadenocarcinoma NOS,cancer,onco
+109831,B836z00,Carcinoma in situ of male genital organs NOS,cancer,onco
+32249,B822.11,Carcinoma in situ of ear,cancer,onco
+54627,BBR3.00,[M]Choriocarcinoma combined with teratoma,cancer,onco
+60511,B80..00,Carcinoma in situ of digestive organs,cancer,onco
+94810,BBB4.00,[M]Adenocarcinoma with spindle cell metaplasia,cancer,onco
+9491,B142.11,Anal carcinoma,cancer,onco
+44074,BB84.00,[M]Mucin-producing adenocarcinoma,cancer,onco
+50140,BB5K.00,[M]Cribriform carcinoma,cancer,onco
+60045,BB5M100,[M]Tubular adenocarcinoma,cancer,onco
+72695,ByuFA00,[X]Carcinoma in situ of other parts of cervix,cancer,onco
+29008,BB5W111,[M]Hurthle cell adenocarcinoma,cancer,onco
+69601,B827200,Carcinoma in situ of skin of knee,cancer,onco
+25641,BB5D513,[M]Liver cell carcinoma,cancer,onco
+69720,B823100,Carcinoma in situ of skin of eyebrow,cancer,onco
+27827,BB51.00,[M]Adenocarcinoma in situ,cancer,onco
+5455,BB53.00,"[M]Adenocarcinoma, metastatic, NOS",cancer,onco
+59426,B81y.11,Carcinoma in situ of nasal sinuses,cancer,onco
+1950,BB4..00,[M]Transitional cell papillomas and carcinomas,cancer,onco
+38777,B825600,Carcinoma in situ of skin of perineum,cancer,onco
+65222,B823600,Carcinoma in situ of skin of jaw,cancer,onco
+99155,B801000,Carcinoma in situ of upper 1/3 oesophagus,cancer,onco
+93352,B338.00,Squamous cell carcinoma of skin,cancer,onco
+57550,B821.00,Carcinoma in situ of skin of eyelid including canthus,cancer,onco
+45909,B8yy300,Carcinoma in situ of pituitary gland,cancer,onco
+99580,B808100,Carcinoma in situ of intrahepatic bile ducts,cancer,onco
+42129,B800.12,Carcinoma in situ of pharynx,cancer,onco
+44228,B801z00,Carcinoma in situ of oesophagus NOS,cancer,onco
+16902,BB5y000,[M]Basal cell adenocarcinoma,cancer,onco
+67755,B827400,Carcinoma in situ of skin of foot,cancer,onco
+56374,B825800,Carcinoma in situ of perianal skin,cancer,onco
+32641,BB5RA00,[M]Merkel cell carcinoma,cancer,onco
+95559,B81yz00,Carcinoma in situ of specified parts respiratory system NOS,cancer,onco
+39064,B81y900,Carcinoma in situ of sphenoidal sinus,cancer,onco
+24312,BB62.00,[M]Apocrine adenoma and adenocarcinomas,cancer,onco
+46771,BB5D800,"[M]Hepatocellular carcinoma, fibrolamellar",cancer,onco
+6170,B590.11,Carcinomatosis,cancer,onco
+37125,B803100,Carcinoma in situ of transverse colon,cancer,onco
+10134,BB29.00,[M]Squamous cell carcinoma in situ NOS,cancer,onco
+46497,B81y000,Carcinoma in situ of pleura,cancer,onco
+72947,B802100,Carcinoma in situ of fundus of stomach,cancer,onco
+45070,B807000,Carcinoma in situ of duodenum,cancer,onco
+64050,B81..00,Carcinoma in situ of respiratory system,cancer,onco
+26846,B81y700,Carcinoma in situ of ethmoidal sinus,cancer,onco
+41313,BB5D300,[M]Bile duct cystadenocarcinoma,cancer,onco
+73076,B810700,Carcinoma in situ of vestibular fold,cancer,onco
+24301,B57..12,Secondary carcinoma of respiratory and/or digestive systems,cancer,onco
+51714,B811.00,Carcinoma in situ of trachea,cancer,onco
+34015,BB5S200,[M]Bronchiolo-alveolar adenocarcinoma,cancer,onco
+59499,B833100,Carcinoma in situ of fallopian tube,cancer,onco
+27931,B33z000,Kaposi's sarcoma of skin,cancer,onco
+37549,B05z000,Kaposi's sarcoma of palate,cancer,onco
+49525,B59zX00,"Kaposi's sarcoma, unspecified",cancer,onco
+50290,B6z0.00,Kaposi's sarcoma of lymph nodes,cancer,onco
+27439,BBTA.00,[M]Kaposi's sarcoma,cancer,onco
+65466,B592X00,Kaposi's sarcoma of multiple organs,cancer,onco
+104128,B31z000,Kaposi's sarcoma of soft tissue,cancer,onco
+98361,Byu5B00,[X]Kaposi's sarcoma of other sites,cancer,onco
+93665,Byu5300,"[X]Kaposi's sarcoma, unspecified",cancer,onco
+65490,B58y411,Secondary cancer of the vulva,cancer,onco
+4865,B10z.11,Oesophageal cancer,cancer,onco
+97832,B58y211,Secondary cancer of the cervix,cancer,onco
+2755,B....11,Cancers,cancer,onco
+2587,B22z.11,Lung cancer,cancer,onco
+11991,B454.11,Primary vulval cancer,cancer,onco
+11628,B1z0.11,Cancer of bowel,cancer,onco
+9118,B13z.11,Colonic cancer,cancer,onco
+1986,B440.11,Cancer of ovary,cancer,onco
+10368,B11..11,Gastric neoplasm,cancer,onco
+17874,B181.00,Mesothelioma of peritoneum,cancer,onco
+30526,Byu5100,"[X]Mesothelioma, unspecified",cancer,onco
+21770,BBPX.00,"[M]Mesothelioma, unspecified",cancer,onco
+38756,BBP9.00,[M]Cystic mesothelioma,cancer,onco
+100375,BBP4.00,"[M]Epithelioid mesothelioma, benign",cancer,onco
+67034,Byu5000,[X]Mesothelioma of other sites,cancer,onco
+9600,B232.00,Mesothelioma of pleura,cancer,onco
+21715,Byu5011,[X]Mesothelioma of lung,cancer,onco
+70951,BBP0.00,"[M]Mesothelioma, benign",cancer,onco
+96515,BBP2.00,"[M]Fibrous mesothelioma, benign",cancer,onco
+7484,B226.00,Mesothelioma,cancer,onco
+101885,B241400,Mesothelioma of pericardium,cancer,onco
+104720,BBP3.11,[M]Sarcomatoid mesothelioma,cancer,onco
+348,B34..11,Ca female breast,cancer,onco
+7740,B470200,Seminoma of undescended testis,cancer,onco
+57084,BBQ1000,"[M]Seminoma, anaplastic type",cancer,onco
+35223,BBQ1100,[M]Spermatocytic seminoma,cancer,onco
+7476,BBQ1.00,[M]Seminomas,cancer,onco
+9859,BBQ1z00,[M]Seminoma NOS,cancer,onco
+2961,B47z.11,Seminoma of testis,cancer,onco
+21786,B471000,Seminoma of descended testis,cancer,onco
+15989,B47z.12,Teratoma of testis,cancer,onco
+36325,B470300,Teratoma of undescended testis,cancer,onco
+9476,B471100,Teratoma of descended testis,cancer,onco
+20710,BBj..00,[M]Hodgkin's disease,cancer,onco
+2462,B61..00,Hodgkin's disease,cancer,onco
+99200,BBj7.00,"[M]Hodgkin's disease, nodular sclerosis, cellular phase",cancer,onco
+44196,B611.00,Hodgkin's granuloma,cancer,onco
+38939,B613.00,"Hodgkin's disease, lymphocytic-histiocytic predominance",cancer,onco
+96183,BBj4.00,"[M]Hodgkin's disease,lymphocytic depletion,diffuse fibrosis",cancer,onco
+28639,B627000,Follicular non-Hodgkin's small cleaved cell lymphoma,cancer,onco
+21549,B627C00,Follicular non-Hodgkin's lymphoma,cancer,onco
+70509,B627D00,Diffuse non-Hodgkin's centroblastic lymphoma,cancer,onco
+29876,B613z00,"Hodgkin's, lymphocytic-histiocytic predominance NOS",cancer,onco
+56041,BBj1.00,"[M]Hodgkin's disease, lymphocytic predominance",cancer,onco
+107032,B616800,Hodgkin's lymphocytic depletion lymph nodes multiple sites,cancer,onco
+106597,B61B.00,Lymphocyte-rich classical Hodgkin lymphoma,cancer,onco
+31794,B627W00,Unspecified B-cell non-Hodgkin's lymphoma,cancer,onco
+67506,B614200,Hodgkin's nodular sclerosis of intrathoracic lymph nodes,cancer,onco
+104391,B627.11,Non-Hodgkin lymphoma,cancer,onco
+31576,B627B00,Other types of follicular non-Hodgkin's lymphoma,cancer,onco
+42461,B61zz00,Hodgkin's disease NOS,cancer,onco
+51285,BBj2.00,"[M]Hodgkin's disease, mixed cellularity",cancer,onco
+40508,BBj6000,"[M]Hodgkin,s disease, nodular sclerosis, lymphocytic predom",cancer,onco
+17460,B627700,Diffuse non-Hodgkin's lymphoblastic (diffuse) lymphoma,cancer,onco
+58684,B615200,Hodgkin's mixed cellularity of intrathoracic lymph nodes,cancer,onco
+104291,B61..11,Hodgkin lymphoma,cancer,onco
+108886,B615500,Hodgkin's mixed cellularity of lymph nodes inguinal and leg,cancer,onco
+94005,B615z00,"Hodgkin's disease, mixed cellularity NOS",cancer,onco
+93951,B613500,"Hodgkin's, lymphocytic-histiocytic pred inguinal and leg",cancer,onco
+42198,BBj6.00,"[M]Hodgkin's disease, nodular sclerosis NOS",cancer,onco
+61997,BBj0.00,[M]Hodgkin's disease NOS,cancer,onco
+101715,B616700,"Hodgkin's disease, lymphocytic depletion of spleen",cancer,onco
+65483,B614400,Hodgkin's nodular sclerosis of lymph nodes of axilla and arm,cancer,onco
+99012,B61z500,Hodgkin's disease NOS of lymph nodes inguinal region and leg,cancer,onco
+57225,B614000,"Hodgkin's disease, nodular sclerosis of unspecified site",cancer,onco
+107804,B61z300,Hodgkin's disease NOS of intra-abdominal lymph nodes,cancer,onco
+95338,B613600,"Hodgkin's, lymphocytic-histiocytic pred intrapelvic nodes",cancer,onco
+64343,BBj6100,"[M]Hodgkin,s disease, nodular sclerosis, mixed cellularity",cancer,onco
+91900,B61z400,Hodgkin's disease NOS of lymph nodes of axilla and arm,cancer,onco
+98909,B611100,"Hodgkin's granuloma of lymph nodes of head, face and neck",cancer,onco
+53551,B627600,Diffuse non-Hodgkin's immunoblastic (diffuse) lymphoma,cancer,onco
+39798,B627X00,"Diffuse non-Hodgkin's lymphoma, unspecified",cancer,onco
+101114,B627A00,Diffuse non-Hodgkin's large cell lymphoma,cancer,onco
+104484,B61C.00,Other classical Hodgkin lymphoma,cancer,onco
+108775,B619.00,Mixed cellularity classical Hodgkin lymphoma,cancer,onco
+7940,ByuDF11,[X]Non-Hodgkin's lymphoma NOS,cancer,onco
+53397,B61z.00,Hodgkin's disease NOS,cancer,onco
+68039,B612400,Hodgkin's sarcoma of lymph nodes of axilla and upper limb,cancer,onco
+100423,B610100,"Hodgkin's paragranuloma of lymph nodes of head, face, neck",cancer,onco
+63375,ByuDE00,[X]Unspecified B-cell non-Hodgkin's lymphoma,cancer,onco
+29178,B614.00,"Hodgkin's disease, nodular sclerosis",cancer,onco
+50695,B627500,Diffuse non-Hodgkin mixed sml & lge cell (diffuse) lymphoma,cancer,onco
+40561,ZV10711,[V]Personal history of Hodgkin's disease,cancer,onco
+105472,B614700,"Hodgkin's disease, nodular sclerosis of spleen",cancer,onco
+63054,B614z00,"Hodgkin's disease, nodular sclerosis NOS",cancer,onco
+71142,B613000,"Hodgkin's, lymphocytic-histiocytic predominance unspec site",cancer,onco
+59755,B61z200,Hodgkin's disease NOS of intrathoracic lymph nodes,cancer,onco
+106911,B613700,"Hodgkin's, lymphocytic-histiocytic predominance of spleen",cancer,onco
+31741,BBj6200,"[M]Hodgkin,s disease, nodular sclerosis, lymphocytic deplet",cancer,onco
+67703,B616.00,"Hodgkin's disease, lymphocytic depletion",cancer,onco
+3371,BBg2.11,[M]Non Hodgkins lymphoma,cancer,onco
+64515,ByuDC00,"[X]Diffuse non-Hodgkin's lymphoma, unspecified",cancer,onco
+43415,ByuD000,[X]Other Hodgkin's disease,cancer,onco
+50668,B627300,Diffuse non-Hodgkin's small cell (diffuse) lymphoma,cancer,onco
+110563,B616500,Hodgkin's lymphocytic depletion lymph nodes inguinal and leg,cancer,onco
+108182,B627400,Diffuse non-Hodgkin's small cleaved cell (diffuse) lymphoma,cancer,onco
+106349,B61z.11,Hodgkin lymphoma NOS,cancer,onco
+97746,B61z800,Hodgkin's disease NOS of lymph nodes of multiple sites,cancer,onco
+68330,B613100,"Hodgkin's, lymphocytic-histiocytic pred of head, face, neck",cancer,onco
+95049,B616000,Hodgkin's lymphocytic depletion of unspecified site,cancer,onco
+59778,B61z100,"Hodgkin's disease NOS of lymph nodes of head, face and neck",cancer,onco
+104743,B613800,"Hodgkin's, lymphocytic-histiocytic pred of multiple sites",cancer,onco
+49605,B615.00,"Hodgkin's disease, mixed cellularity",cancer,onco
+66367,A789700,HIV dis resulting oth types of non-Hodgkin's lymphoma,cancer,onco
+94407,B615100,"Hodgkin's mixed cellularity of lymph nodes head, face, neck",cancer,onco
+8649,ByuDF00,"[X]Non-Hodgkin's lymphoma, unspecified type",cancer,onco
+31537,BBj1100,"[M]Hodgkin,s disease, lymphocytic predominance, nodular",cancer,onco
+61662,B61z000,"Hodgkin's disease NOS, unspecified site",cancer,onco
+101530,B616z00,"Hodgkin's disease, lymphocytic depletion NOS",cancer,onco
+98840,B610300,Hodgkin's paragranuloma of intra-abdominal lymph nodes,cancer,onco
+49262,B627200,Follicular non-Hodgkin's large cell lymphoma,cancer,onco
+65180,B627800,Diffuse non-Hodgkin's lymphoma undifferentiated (diffuse),cancer,onco
+67518,ByuD100,[X]Other types of follicular non-Hodgkin's lymphoma,cancer,onco
+55303,B614100,"Hodgkin's nodular sclerosis of head, face and neck",cancer,onco
+104895,B617.00,Nodular lymphocyte predominant Hodgkin lymphoma,cancer,onco
+92245,B613200,"Hodgkin's, lymphocytic-histiocytic pred intrathoracic nodes",cancer,onco
+98596,ByuD200,[X]Other types of diffuse non-Hodgkin's lymphoma,cancer,onco
+89230,BBj9.00,[M]Hodgkin's granuloma,cancer,onco
+42769,BBjz.00,[M]Hodgkin's disease NOS,cancer,onco
+65584,BBj1000,"[M]Hodgkin,s disease, lymphocytic predominance, diffuse",cancer,onco
+94279,B61z700,Hodgkin's disease NOS of spleen,cancer,onco
+111113,BBj3.00,"[M]Hodgkin's disease, lymphocytic depletion NOS",cancer,onco
+65489,B610.00,Hodgkin's paragranuloma,cancer,onco
+64036,B612.00,Hodgkin's sarcoma,cancer,onco
+73532,B613300,"Hodgkin's, lymphocytic-histiocytic pred intra-abdominal node",cancer,onco
+63625,B616400,Hodgkin's lymphocytic depletion lymph nodes axilla and arm,cancer,onco
+64336,ByuD300,[X]Other specified types of non-Hodgkin's lymphoma,cancer,onco
+3604,B627.00,Non - Hodgkin's lymphoma,cancer,onco
+61149,B614300,Hodgkin's nodular sclerosis of intra-abdominal lymph nodes,cancer,onco
+19140,B614800,Hodgkin's nodular sclerosis of lymph nodes of multiple sites,cancer,onco
+105841,B618.00,Nodular sclerosis classical Hodgkin lymphoma,cancer,onco
+97863,B615000,"Hodgkin's disease, mixed cellularity of unspecified site",cancer,onco
+95630,B62x600,True histiocytic lymphoma,cancer,onco
+95715,B627900,Mucosa-associated lymphoma,cancer,onco
+21463,BBgC.11,[M]Lymphocytic lymphoma NOS,cancer,onco
+105095,B628100,Follicular lymphoma grade 2,cancer,onco
+106884,B62F.00,Nonfollicular lymphoma,cancer,onco
+107949,B62E500,Hepatosplenic T-cell lymphoma,cancer,onco
+104386,B62F000,Small cell B-cell lymphoma,cancer,onco
+59115,B602100,"Burkitt's lymphoma of lymph nodes of head, face and neck",cancer,onco
+40513,BBkz.00,"[M]Lymphoma, nodular or follicular NOS",cancer,onco
+31749,BBv0.00,[M]Monocytoid B-cell lymphoma,cancer,onco
+27965,BBv2.00,[M]AngiocentricT-cell lymphoma,cancer,onco
+12464,B62x200,Peripheral T-cell lymphoma,cancer,onco
+108719,B628600,Cutaneous follicle centre lymphoma,cancer,onco
+61251,BBgN.00,"[M]Malign lymphoma,lymphocytic,intermediate differn, diffuse",cancer,onco
+109780,B62E400,"Extranodal NK/T-cell lymphoma, nasal type",cancer,onco
+105375,B62E800,Blastic NK-cell lymphoma,cancer,onco
+34352,BBgG.12,[M]Lymphoblastic lymphoma NOS,cancer,onco
+104152,B628.00,Follicular lymphoma,cancer,onco
+49131,BBg0.00,"[M]Lymphomatous tumour, benign",cancer,onco
+104620,B62F100,Mantle cell lymphoma,cancer,onco
+105203,B620200,Nodular lymphoma of intrathoracic lymph nodes,cancer,onco
+94995,B620500,Nodular lymphoma of lymph nodes of inguinal region and leg,cancer,onco
+57544,BBm4.00,[M]True histiocytic lymphoma,cancer,onco
+49253,BBk0.13,[M]Giant follicular lymphoma,cancer,onco
+19083,1J04.00,Suspected lymphoma,cancer,onco
+106063,B628700,Other types of follicular lymphoma,cancer,onco
+106970,BBk3.00,"[M]Malig lymphoma, lymphocytic, well differentiated,nodular",cancer,onco
+1483,BBg1.11,[M]Lymphoma NOS,cancer,onco
+105955,B62E200,"Anaplastic large cell lymphoma, ALK-negative",cancer,onco
+107166,B628200,Follicular lymphoma grade 3,cancer,onco
+44318,B62xX00,Oth and unspecif peripheral & cutaneous T-cell lymphomas,cancer,onco
+66603,BBgK.00,"[M]Malig lymphoma, follicular centre cell, non-cleaved NOS",cancer,onco
+90201,B62x000,T-zone lymphoma,cancer,onco
+92068,B620300,Nodular lymphoma of intra-abdominal lymph nodes,cancer,onco
+107973,B628400,Follicular lymphoma grade 3b,cancer,onco
+18383,BBmH.00,[M] Large cell lymphoma,cancer,onco
+105020,B628300,Follicular lymphoma grade 3a,cancer,onco
+17178,BBg..00,"[M]Lymphomas, NOS or diffuse",cancer,onco
+60918,4M20.00,Lymphoma stage I,cancer,onco
+32240,4M22.00,Lymphoma stage III,cancer,onco
+105559,B62E100,"Anaplastic large cell lymphoma, ALK-positive",cancer,onco
+104934,B62Ew00,Other mature T/NK-cell lymphoma,cancer,onco
+105709,B62E600,Enteropathy-associated T-cell lymphoma,cancer,onco
+40766,BBm5.00,[M] Peripheral T-cell lymphoma NOS,cancer,onco
+105925,B62E700,Subcutaneous panniculitic T-cell lymphoma,cancer,onco
+92380,B602500,Burkitt's lymphoma of lymph nodes of inguinal region and leg,cancer,onco
+105038,B627G00,Mediastinal (thymic) large B-cell lymphoma,cancer,onco
+104412,B62F200,Lymphoblastic (diffuse) lymphoma,cancer,onco
+66327,B620000,Nodular lymphoma of unspecified site,cancer,onco
+65701,B620z00,Nodular lymphoma NOS,cancer,onco
+106969,B628500,Diffuse follicle centre lymphoma,cancer,onco
+105889,B628000,Follicular lymphoma grade 1,cancer,onco
+71304,B602z00,Burkitt's lymphoma NOS,cancer,onco
+100006,B602200,Burkitt's lymphoma of intrathoracic lymph nodes,cancer,onco
+40991,4M2..00,Lymphoma staging system,cancer,onco
+94935,4M21.00,Lymphoma stage II,cancer,onco
+71672,4M23.00,Lymphoma stage IV,cancer,onco
+51852,BBgD.00,"[M]Malig lymphoma, lymphocytic, intermediate different NOS",cancer,onco
+45264,B620100,"Nodular lymphoma of lymph nodes of head, face and neck",cancer,onco
+105636,B62E900,Angioimmunoblastic T-cell lymphoma,cancer,onco
+109714,ByuDD00,[X]Oth and unspecif peripheral & cutaneous T-cell lymphomas,cancer,onco
+16774,BBmD.00,[M] Cutaneous lymphoma,cancer,onco
+21402,B602.00,Burkitt's lymphoma,cancer,onco
+17182,B627C11,Follicular lymphoma NOS,cancer,onco
+57737,B62x100,Lymphoepithelioid lymphoma,cancer,onco
+31492,BBm9.00,[M] Monocytoid B-cell lymphoma,cancer,onco
+70842,B627100,Follicular non-Hodg mixed sml cleavd & lge cell lymphoma,cancer,onco
+104939,B64y500,Adult T-cell lymphoma/leukaemia (HTLV-1-associated),cancer,onco
+104862,B62E300,Cutaneous T-cell lymphoma,cancer,onco
+102594,B627E00,Diffuse large B-cell lymphoma,cancer,onco
+105085,B62E.00,T/NK-cell lymphoma,cancer,onco
+5179,B620.00,Nodular lymphoma (Brill - Symmers disease),cancer,onco
+97577,B602300,Burkitt's lymphoma of intra-abdominal lymph nodes,cancer,onco
+3710,BBB1.00,[M]Adenolymphoma,cancer,onco
+51895,BBgz.00,"[M]Lymphoma, diffuse or NOS",cancer,onco
+106867,B62F.11,Non-follicular lymphoma,cancer,onco
+26111,M162800,Lymphomatoid papulosis,cancer,onco
+29335,BBr2700,[M]Adult T-cell leukaemia/lymphoma,cancer,onco
+20437,BBk..00,"[M]Lymphomas, nodular or follicular",cancer,onco
+58082,B620800,Nodular lymphoma of lymph nodes of multiple sites,cancer,onco
+37272,B67..00,Other specified leukaemia,cancer,onco
+5137,B624.11,Leukaemic reticuloendotheliosis,cancer,onco
+87335,B624.12,Hairy cell leukaemia,cancer,onco
+57671,B672.00,Megakaryocytic leukaemia,cancer,onco
+38331,B64yz00,Other lymphoid leukaemia NOS,cancer,onco
+73777,B624z00,Leukaemic reticuloendotheliosis NOS,cancer,onco
+107236,B651300,"Atypical chronic myeloid leukaemia, BCR/ABL negative",cancer,onco
+35875,B66..00,Monocytic leukaemia,cancer,onco
+27458,B661.00,Chronic monocytic leukaemia,cancer,onco
+72197,B67y000,Lymphosarcoma cell leukaemia,cancer,onco
+65165,ByuD900,[X]Other leukaemia of unspecified cell type,cancer,onco
+37723,BBr6011,[M]Granulocytic leukaemia NOS,cancer,onco
+57713,BBr8.00,[M]Eosinophilic leukaemias,cancer,onco
+67029,ByuD500,[X]Other lymphoid leukaemia,cancer,onco
+62330,BBr6z00,[M]Other myeloid leukaemia NOS,cancer,onco
+59929,BBr0z00,"[M]Leukaemia unspecified, NOS",cancer,onco
+108656,B64y300,B-cell prolymphocytic leukaemia,cancer,onco
+46263,BBr6700,[M]Acute myelomonocytic leukaemia,cancer,onco
+27664,B65y100,Acute promyelocytic leukaemia,cancer,onco
+7176,B65..00,Myeloid leukaemia,cancer,onco
+27330,B624.00,Leukaemic reticuloendotheliosis,cancer,onco
+65777,B672.11,Thrombocytic leukaemia,cancer,onco
+30632,B67z.00,Other specified leukaemia NOS,cancer,onco
+42539,B670.00,Acute erythraemia and erythroleukaemia,cancer,onco
+110838,B676.00,Acute erythroid leukaemia,cancer,onco
+108715,B66..11,Histiocytic leukaemia,cancer,onco
+65721,B673.00,Mast cell leukaemia,cancer,onco
+61693,ByuD600,[X]Other myeloid leukaemia,cancer,onco
+16416,B681.00,Chronic leukaemia NOS,cancer,onco
+100786,B651000,Chronic eosinophilic leukaemia,cancer,onco
+73088,BBr9000,[M]Monocytic leukaemia NOS,cancer,onco
+107163,B641300,Clinical stage C chronic lymphocytic leukaemia,cancer,onco
+65123,B624300,Leukaemic reticuloend of intra-abdominal lymph nodes,cancer,onco
+70935,BBr4000,[M]Erythroleukaemia,cancer,onco
+37461,B64y200,Adult T-cell leukaemia,cancer,onco
+71850,BBr6000,[M]Myeloid leukaemia NOS,cancer,onco
+71377,BBr8000,[M]Eosinophilic leukaemia,cancer,onco
+41500,BBr2300,[M]Chronic lymphoid leukaemia,cancer,onco
+107773,BBr8z00,[M]Eosinophilic leukaemia NOS,cancer,onco
+72179,BBr0200,[M]Subacute leukaemia NOS,cancer,onco
+104325,B640000,B-cell acute lymphoblastic leukaemia,cancer,onco
+65122,B624000,Leukaemic reticuloendotheliosis of unspecified sites,cancer,onco
+108424,B663.00,Acute monoblastic leukaemia,cancer,onco
+61500,B690.00,Acute myelomonocytic leukaemia,cancer,onco
+99413,B67yz00,Other and unspecified leukaemia NOS,cancer,onco
+19692,1J02.00,Suspected leukaemia,cancer,onco
+66089,B65yz00,Other myeloid leukaemia NOS,cancer,onco
+33344,B65z.00,Myeloid leukaemia NOS,cancer,onco
+4637,BBr..00,[M]Leukaemias,cancer,onco
+57316,BBr6600,[M]Acute promyelocytic leukaemia,cancer,onco
+89762,ByuD700,[X]Other monocytic leukaemia,cancer,onco
+54793,B682.00,Subacute leukaemia NOS,cancer,onco
+4072,B680.00,Acute leukaemia NOS,cancer,onco
+106924,B641200,Clinical stage B chronic lymphocytic leukaemia,cancer,onco
+110349,BBr3z00,[M]Plasma cell leukaemia NOS,cancer,onco
+103645,B66yz00,Other monocytic leukaemia NOS,cancer,onco
+104475,B692.00,Subacute myelomonocytic leukaemia,cancer,onco
+31586,B64y100,Prolymphocytic leukaemia,cancer,onco
+54585,BBr6100,[M]Acute myeloid leukaemia,cancer,onco
+4250,B68z.00,Leukaemia NOS,cancer,onco
+49327,BBrA500,[M]Acute megakaryoblastic leukaemia,cancer,onco
+94174,B67y.00,Other and unspecified leukaemia,cancer,onco
+20635,BBr2011,[M]Lymphatic leukaemia,cancer,onco
+31750,BBr0300,[M]Chronic leukaemia NOS,cancer,onco
+34692,B68y.00,Other leukaemia of unspecified cell type,cancer,onco
+8625,B641.00,Chronic lymphoid leukaemia,cancer,onco
+107052,B641100,Clinical stage A chronic lymphocytic leukaemia,cancer,onco
+73066,BBrA.00,[M]Miscellaneous leukaemias,cancer,onco
+108316,BBrAz00,[M]Miscellaneous leukaemia NOS,cancer,onco
+12146,BBr2000,[M]Lymphoid leukaemia NOS,cancer,onco
+105957,B651100,"Chronic myeloid leukaemia, BCR/ABL positive",cancer,onco
+42297,BBrz.00,[M]Leukaemia NOS,cancer,onco
+101606,B662.00,Subacute monocytic leukaemia,cancer,onco
+22050,B691.00,Chronic myelomonocytic leukaemia,cancer,onco
+105069,B693.00,Juvenile myelomonocytic leukaemia,cancer,onco
+27520,B651z00,Chronic myeloid leukaemia NOS,cancer,onco
+5915,BBrA400,[M]Hairy cell leukaemia,cancer,onco
+46048,BBr2500,[M]Prolymphocytic leukaemia,cancer,onco
+41734,BBr0000,[M]Leukaemia NOS,cancer,onco
+69299,BBrA111,[M]Thrombocytic leukaemia,cancer,onco
+48049,BBr6800,[M]Chronic myelomonocytic leukaemia,cancer,onco
+104328,B641000,B-cell chronic lymphocytic leukaemia,cancer,onco
+99015,B66y.00,Other monocytic leukaemia,cancer,onco
+4413,B650.00,Acute myeloid leukaemia,cancer,onco
+63475,B652.00,Subacute myeloid leukaemia,cancer,onco
+104788,B654.00,Acute myeloblastic leukaemia,cancer,onco
+100927,BBr4z00,[M]Erythroleukaemia NOS,cancer,onco
+27790,B641.11,Chronic lymphatic leukaemia,cancer,onco
+39187,B631.00,Plasma cell leukaemia,cancer,onco
+31701,B651.11,Chronic granulocytic leukaemia,cancer,onco
+72774,B642.00,Subacute lymphoid leukaemia,cancer,onco
+4251,B640.00,Acute lymphoid leukaemia,cancer,onco
+64618,BBr3.00,[M]Plasma cell leukaemias,cancer,onco
+52942,BBr6300,[M]Chronic myeloid leukaemia,cancer,onco
+19372,B64..00,Lymphoid leukaemia,cancer,onco
+36693,ZV10600,[V]Personal history of leukaemia,cancer,onco
+4222,B64..11,Lymphatic leukaemia,cancer,onco
+19974,B660.00,Acute monocytic leukaemia,cancer,onco
+50928,BBr2600,[M]Burkitt's cell leukaemia,cancer,onco
+6316,BBr0100,[M]Acute leukaemia NOS,cancer,onco
+106483,BBr6200,[M]Subacute myeloid leukaemia,cancer,onco
+108964,BBr6900,[M]Juvenile myelomonocytic leukaemia,cancer,onco
+37410,BBr2100,[M]Acute lymphoid leukaemia,cancer,onco
+72310,BBr0400,[M]Aleukaemic leukaemia NOS,cancer,onco
+49725,B64y.00,Other lymphoid leukaemia,cancer,onco
+25191,B68..00,Leukaemia of unspecified cell type,cancer,onco
+72222,BBrA100,[M]Megakaryocytic leukaemia,cancer,onco
+66694,BBr6311,[M]Naegeli-type monocytic leukaemia,cancer,onco
+20440,B69..00,Myelomonocytic leukaemia,cancer,onco
+40420,BBr0.00,[M]Leukaemias unspecified,cancer,onco
+48155,BBr2.00,[M]Lymphoid leukaemias,cancer,onco
+93342,B66z.00,Monocytic leukaemia NOS,cancer,onco
+106197,BBr7000,[M]Basophilic leukaemia,cancer,onco
+46444,BBr4.00,[M]Erythroleukaemias,cancer,onco
+35697,BBr6.00,[M]Myeloid leukaemias,cancer,onco
+10726,B651.00,Chronic myeloid leukaemia,cancer,onco
+56540,D40y400,Leukaemoid reaction,cancer,onco
+102783,B651200,Chronic neutrophilic leukaemia,cancer,onco
+89329,ByuD800,[X]Other specified leukaemias,cancer,onco
+110058,ZV10613,[V]Personal history of myeloid leukaemia,cancer,onco
+94597,ZV10611,[V]Personal history of lymphoid leukaemia,cancer,onco
+38914,B64z.00,Lymphoid leukaemia NOS,cancer,onco
+67700,B66..12,Monoblastic leukaemia,cancer,onco
+107643,B64y400,T-cell prolymphocytic leukaemia,cancer,onco
+107017,B641011,Chronic lymphocytic leukaemia of B-cell type,cancer,onco
+63570,BBr0113,[M]Stem cell leukaemia,cancer,onco
+64963,BBr0112,[M]Blastic leukaemia,cancer,onco
+22071,BBr0111,[M]Blast cell leukaemia,cancer,onco
+95792,B62zz00,Lymphoid and histiocytic malignancy NOS,cancer,onco
+28396,BB81D00,"[M]Mucinous cystadenoma, borderline malignancy",cancer,onco
+6203,BB81M00,"[M]Papillary serous cystadenoma, borderline malignancy",cancer,onco
+100615,B626500,Mast cell malignancy of lymph nodes inguinal region and leg,cancer,onco
+71490,BBM0000,"[M]Brenner tumour, borderline malignancy",cancer,onco
+30283,7B2C700,Intravesical install chemotherapeutic agent for malignancy,cancer,onco
+57551,F381100,Myasthenic syndrome due to other malignancy,cancer,onco
+31324,B626800,Mast cell malignancy of lymph nodes of multiple sites,cancer,onco
+103900,B626000,Mast cell malignancy of unspecified site,cancer,onco
+13569,B590.00,Disseminated malignancy NOS,cancer,onco
+37793,4M4..00,FIGO staging of gynaecological malignancy,cancer,onco
+35747,BB5j100,"[M]Endometrioid adenoma, borderline malignancy",cancer,onco
+43450,B63z.00,Immunoproliferative neoplasm or myeloma NOS,cancer,onco
+37182,B63..00,Multiple myeloma and immunoproliferative neoplasms,cancer,onco
+4944,B630.00,Multiple myeloma,cancer,onco
+18744,BBn0.11,[M]Multiple myeloma,cancer,onco
+68808,BBb2.00,[M]Mixed glioma,cancer,onco
+109110,BBD9.11,[M]Chromaffin paraganglioma,cancer,onco
+93717,BBD7.00,"[M]Extra-adrenal paraganglioma, NOS",cancer,onco
+12309,BBb..00,[M]Gliomas,cancer,onco
+52070,BBDE.00,[M]Gangliocytic paraganglioma,cancer,onco
+94267,BBb3.00,[M]Subependymal glioma,cancer,onco
+27653,BBbz.00,[M]Glioma NOS,cancer,onco
+69421,BBDz.00,[M]Paraganglioma or glomus tumour NOS,cancer,onco
+49186,BBbR.00,"[M]Oligodendroglioma, anaplastic type",cancer,onco
+70320,BBD4.11,[M]Jugular paraganglioma,cancer,onco
+38551,BBb1.00,[M]Gliomatosis cerebri,cancer,onco
+63973,BBm0.00,[M]Microglioma,cancer,onco
+27748,BBbB.11,[M]Astrocytic glioma,cancer,onco
+31629,BBc6.00,[M]Ganglioglioma,cancer,onco
+8523,BBb0.11,[M]Glioma NOS,cancer,onco
+39386,BBb2.11,[M]Mixed glioma,cancer,onco
+10913,BBD0.00,[M]Paraganglioma NOS,cancer,onco
+27744,BBbQ.00,[M]Oligodendroglioma NOS,cancer,onco
+101342,BBD3.00,[M]Parasympathetic paraganglioma,cancer,onco
+24924,BBD..00,[M]Paragangliomas and glomus tumours,cancer,onco
+90487,BBb3.11,[M]Subependymal astrocytoma NOS,cancer,onco
+28344,BBb3.12,[M]Subependymal astrocytoma NOS,cancer,onco
+45531,BBbE.00,[M]Gemistocytic astrocytoma,cancer,onco
+67587,BBbZ.00,[M]Pleomorphic xanthoastrocytoma,cancer,onco
+8328,BBbC.00,"[M]Astrocytoma, anaplastic type",cancer,onco
+61783,BBbG.11,[M]Juvenile astrocytoma,cancer,onco
+98800,BBbG.12,[M]Piloid astrocytoma,cancer,onco
+8547,BBbB.00,[M]Astrocytoma NOS,cancer,onco
+27846,BBbF.00,[M]Fibrillary astrocytoma,cancer,onco
+30273,BBbG.00,[M]Pilocytic astrocytoma,cancer,onco
+49168,BBb4.00,[M]Subependymal giant cell astrocytoma,cancer,onco
+68479,BBc7.11,[M]Neuroastrocytoma,cancer,onco
+34763,BBbT.00,[M]Medulloblastoma NOS,cancer,onco
+65952,BBbU.00,[M]Desmoplastic medulloblastoma,cancer,onco
+4473,BBY0.00,[M]Ewing's sarcoma,cancer,onco
+17468,BBQ..00,[M]Germ cell neoplasms,cancer,onco
+43582,BBQz.00,[M]Germ cell neoplasm NOS,cancer,onco
+35071,BBQB.00,[M]Mixed germ cell tumour,cancer,onco
+66064,BBbM.00,[M]Giant cell glioblastoma,cancer,onco
+9575,BBbL.11,[M]Glioblastoma multiforme,cancer,onco
+23083,BBbL.00,[M]Glioblastoma NOS,cancer,onco
+28836,BBc9.00,[M]Retinoblastomas,cancer,onco
+103883,BBc9100,"[M]Retinoblastoma, undifferentiated type",cancer,onco
+48952,BBc9z00,[M]Retinoblastoma NOS,cancer,onco
+62567,BBc0200,[M]Ganglioneuromatosis,cancer,onco
+32357,BBc0.00,[M]Ganglioneuromatous neoplasms,cancer,onco
+34713,BBc0000,[M]Ganglioneuroma,cancer,onco
+2123,BBc1.00,[M]Neuroblastoma NOS,cancer,onco
+51878,BBcC.00,[M]Aesthesioneuroblastoma,cancer,onco
+11297,1J05.00,Suspected neuroblastoma,cancer,onco
+39121,BBc0100,[M]Ganglioneuroblastoma,cancer,onco
+100083,B546.00,Neuroblastoma,cancer,onco
+39388,BBcC.11,[M]Olfactory neuroblastoma,cancer,onco
+63518,BBLE.00,[M]Adenosarcoma,cancer,onco
+18771,BBLJ.00,[M]Clear cell sarcoma of kidney,cancer,onco
+17212,BBLH.00,[M]Rhabdoid sarcoma,cancer,onco
+68220,BBW4.11,[M]Fibrochondrosarcoma,cancer,onco
+105335,B62A.00,Sarcoma of dendritic cells,cancer,onco
+41369,B60..00,Lymphosarcoma and reticulosarcoma,cancer,onco
+100352,B601500,Lymphosarcoma of lymph nodes of inguinal region and leg,cancer,onco
+105083,B62D.00,Histiocytic sarcoma,cancer,onco
+48275,BBK3600,[M]Embryonal rhabdomyosarcoma,cancer,onco
+37473,BBbW.00,[M]Cerebellar sarcoma NOS,cancer,onco
+59310,BBV1.12,[M]Osteochondrosarcoma,cancer,onco
+49862,BBV1.11,[M]Osteoblastic sarcoma,cancer,onco
+96893,BBrA300,[M]Myeloid sarcoma,cancer,onco
+68730,BBZN.00,[M]Ameloblastic fibrosarcoma,cancer,onco
+50859,BBX1.11,[M]Giant cell bone sarcoma,cancer,onco
+7856,BBJH.00,[M]Dedifferentiated liposarcoma,cancer,onco
+60347,BBd2.11,[M]Leptomeningeal sarcoma,cancer,onco
+96798,BBd2.12,[M]Meningothelial sarcoma,cancer,onco
+62396,BBF6.00,[M]Epithelioid cell sarcoma,cancer,onco
+64596,BBK0700,[M]Myxoid leiomyosarcoma,cancer,onco
+42082,BBK3700,[M]Alveolar rhabdomyosarcoma,cancer,onco
+98797,BBLD.00,[M]Embryonal sarcoma,cancer,onco
+34030,BBL0.00,[M]Endometrial stromal sarcoma,cancer,onco
+64670,B601300,Lymphosarcoma of intra-abdominal lymph nodes,cancer,onco
+59651,BBJ8.00,[M]Mixed type liposarcoma,cancer,onco
+71869,BBf2.00,[M]Alveolar soft part sarcoma,cancer,onco
+62941,BBe2.00,[M]Neurofibrosarcoma,cancer,onco
+57796,BBN4.00,"[M]Synovial sarcoma, biphasic type",cancer,onco
+99655,BBg6.00,[M]Lymphosarcoma NOS,cancer,onco
+67203,BBgG.11,[M]Lymphoblastic lymphosarcoma NOS,cancer,onco
+56676,BBJ5.00,[M]Myxoid liposarcoma,cancer,onco
+8085,BBF1.00,[M]Sarcoma NOS,cancer,onco
+95058,B600700,Reticulosarcoma of spleen,cancer,onco
+60504,BBgC.12,[M]Lymphocytic lymphosarcoma NOS,cancer,onco
+72241,BBgH.00,[M]Prolymphocytic lymphosarcoma,cancer,onco
+68410,B150200,Primary angiosarcoma of liver,cancer,onco
+5052,BBV1.13,[M]Osteogenic sarcoma NOS,cancer,onco
+27562,BBk0.12,[M]Follicular lymphosarcoma NOS,cancer,onco
+31026,BBF3.00,[M]Spindle cell sarcoma,cancer,onco
+62380,B601200,Lymphosarcoma of intrathoracic lymph nodes,cancer,onco
+68999,BBK2z00,[M]Myoma or myosarcoma NOS,cancer,onco
+17366,BBF..00,[M]Soft tissue tumours and sarcomas NOS,cancer,onco
+63571,BBV..12,[M]Parosteal osteosarcoma,cancer,onco
+46741,BBZC.00,[M]Ameloblastic odontosarcoma,cancer,onco
+49023,BBY0.11,[M]Endothelial bone sarcoma,cancer,onco
+39312,BBM8.00,[M]Cystosarcoma phyllodes NOS,cancer,onco
+108682,BBgJ.11,[M]Germinoblastic sarcoma NOS,cancer,onco
+21447,BBV3.00,[M]Fibroblastic osteosarcoma,cancer,onco
+57505,BBK3200,[M]Pleomorphic rhabdomyosarcoma,cancer,onco
+71031,B600100,"Reticulosarcoma of lymph nodes of head, face and neck",cancer,onco
+31818,BBK2.00,[M]Myoma and myosarcoma,cancer,onco
+60127,BBJ5.12,[M]Myxoliposarcoma,cancer,onco
+19334,BBL9.00,[M]Carcinosarcoma NOS,cancer,onco
+49825,BBh0.11,[M]Reticulum cell sarcoma NOS,cancer,onco
+41803,BBf..00,[M]Granular cell tumours and alveolar soft part sarcoma,cancer,onco
+50605,BBDB.00,[M]Glomangiosarcoma,cancer,onco
+62348,BBT1.00,[M]Haemangiosarcoma,cancer,onco
+28628,BBJ3.00,"[M]Liposarcoma, well differentiated type",cancer,onco
+22650,BBT1.11,[M]Angiosarcoma,cancer,onco
+94239,BBp1.00,[M]Mast cell sarcoma,cancer,onco
+36870,BBL7111,[M]Adenosarcoma,cancer,onco
+71238,B601100,"Lymphosarcoma of lymph nodes of head, face and neck",cancer,onco
+46423,B933.11,Cystosarcoma phyllodes,cancer,onco
+97463,BBF4.00,[M]Giant cell sarcoma (except of bone),cancer,onco
+44157,BBE1.13,[M]Melanosarcoma NOS,cancer,onco
+29337,BBVA.00,[M] Small cell osteosarcoma,cancer,onco
+31772,BBGM.00,[M]Dermatofibrosarcoma NOS,cancer,onco
+73916,BBK0400,[M]Epithelioid leiomyosarcoma,cancer,onco
+34891,BBF2.00,[M]Sarcomatosis NOS,cancer,onco
+55116,BBFz.00,[M]Soft tissue tumour or sarcoma NOS,cancer,onco
+99240,B600z00,Reticulosarcoma NOS,cancer,onco
+27416,B601.00,Lymphosarcoma,cancer,onco
+21732,BBH1.00,[M]Myxosarcoma,cancer,onco
+63659,BBW6.00,[M]Juxtacortical chondrosarcoma,cancer,onco
+95024,BBG8.00,[M]Infantile fibrosarcoma,cancer,onco
+108667,B1z1000,Angiosarcoma of spleen,cancer,onco
+39629,B653100,Granulocytic sarcoma,cancer,onco
+100544,BBh2.00,"[M]Reticulosarcoma, nodular",cancer,onco
+72433,BBh0.00,[M]Reticulosarcoma NOS,cancer,onco
+24539,BBV2.00,[M]Chondroblastic osteosarcoma,cancer,onco
+19437,B30z000,Osteosarcoma,cancer,onco
+36242,BBM7.11,"[M]Cystosarcoma phyllodes, benign",cancer,onco
+55947,BBJ7.00,[M]Pleomorphic liposarcoma,cancer,onco
+71625,B601000,Lymphosarcoma of unspecified site,cancer,onco
+48271,BBVz.00,[M]Osteoma or osteosarcoma NOS,cancer,onco
+101923,BBJ1.11,[M]Fibroliposarcoma,cancer,onco
+67934,BBLA.00,"[M]Carcinosarcoma, embryonal type",cancer,onco
+63723,B601z00,Lymphosarcoma NOS,cancer,onco
+60631,BBV5.00,[M]Osteosarcoma in Paget's disease of bone,cancer,onco
+28599,BBJ1.00,[M]Liposarcoma NOS,cancer,onco
+31323,BBG1.00,[M]Fibrosarcoma NOS,cancer,onco
+46581,BBF4.11,[M]Pleomorphic cell sarcoma,cancer,onco
+105275,BBV..13,[M]Periosteal osteogenic sarcoma,cancer,onco
+99665,BBV..11,[M]Juxtacortical osteogenic sarcoma,cancer,onco
+24375,B339.00,Dermatofibrosarcoma protuberans,cancer,onco
+50379,BBN1.00,[M]Synovial sarcoma NOS,cancer,onco
+12539,B3...12,Sarcoma of bone and connective tissue,cancer,onco
+31090,BBGP.00,[M]Pigmented dermatofibrosarcoma protuberans,cancer,onco
+70374,B600300,Reticulosarcoma of intra-abdominal lymph nodes,cancer,onco
+104790,B601800,Lymphosarcoma of lymph nodes of multiple sites,cancer,onco
+72224,B1z1100,Fibrosarcoma of spleen,cancer,onco
+63286,BBN5.00,[M]Clear cell sarcoma of tendons and aponeuroses,cancer,onco
+105166,BBDB.11,[M]Glomoid sarcoma,cancer,onco
+34252,BBb0.12,[M]Gliosarcoma,cancer,onco
+35034,BBGJ.11,[M]Fibroxanthosarcoma,cancer,onco
+94286,BBG8.11,[M]Congenital fibrosarcoma,cancer,onco
+8088,BBG3.00,[M]Fibromyxosarcoma,cancer,onco
+99887,B60y.00,Other specified reticulosarcoma or lymphosarcoma,cancer,onco
+60242,B600000,Reticulosarcoma of unspecified site,cancer,onco
+103245,B601700,Lymphosarcoma of spleen,cancer,onco
+1481,B600.00,Reticulosarcoma,cancer,onco
+69844,BBF5.11,[M]Round cell sarcoma,cancer,onco
+4118,BBV9.00,[M]Myxoid chondrosarcoma,cancer,onco
+7941,BBW4.00,[M]Chondrosarcoma NOS,cancer,onco
+8660,BBV1.00,[M]Osteosarcoma NOS,cancer,onco
+52684,BBW9.00,[M]Mesenchymal chondrosarcoma,cancer,onco
+63247,BBK3611,[M]Sarcoma botryoides,cancer,onco
+8327,1J01.00,Suspected sarcoma,cancer,onco
+105073,BBN2.00,"[M]Synovial sarcoma, spindle cell type",cancer,onco
+70724,B653.00,Myeloid sarcoma,cancer,onco
+65405,N237300,Pseudosarcomatous fibromatosis,cancer,onco
+106137,BBh..00,[M]Reticulosarcomas,cancer,onco
+31421,BBK3100,[M]Rhabdomyosarcoma NOS,cancer,onco
+10588,BBK0200,[M]Leiomyosarcoma NOS,cancer,onco
+39522,BBV..00,[M]Osteomas and osteosarcomas,cancer,onco
+105944,BBK3300,[M]Mixed cell rhabdomyosarcoma,cancer,onco
+98009,BBrA312,[M]Granulocytic sarcoma,cancer,onco
+98483,BBZN.11,[M]Odontogenic fibrosarcoma,cancer,onco
+57729,BBU1.00,[M]Lymphangiosarcoma,cancer,onco
+103708,BBJ6.00,[M]Round cell liposarcoma,cancer,onco
+22561,BBV4.00,[M]Telangiectatic osteosarcoma,cancer,onco
+67019,BBK1100,[M]Angiomyosarcoma,cancer,onco
+106134,BBdB.00,[M]Meningeal sarcomatosis,cancer,onco
+55268,BBK2100,[M]Myosarcoma,cancer,onco
+99951,B60z.00,Reticulosarcoma or lymphosarcoma NOS,cancer,onco
+58837,BBF5.00,[M]Small cell sarcoma,cancer,onco
+41695,BBba.00,[M]Primitive neuroectodermal tumour,cancer,onco
+64874,BBa4.00,[M]Melanotic neuroectodermal tumour,cancer,onco
+107884,BBba000,[M]Peripheral neuroectodermal tumour,cancer,onco
+102211,7H00013,Wilms thoracoplasty,cancer,onco
+67248,5A12.00,Thyroid tumour/metast irradiat,cancer,onco
+3197,BB03.00,"[M]Neoplasm, metastatic",cancer,onco
+12204,C354A00,Metastatic calcification,cancer,onco
+104699,BBy2.00,"[M]No microscopic confirmation tumour, clinically metastatic",cancer,onco
+7830,B56..11,Lymph node metastases,cancer,onco
+62951,5A15.00,Bone tumour/metast.irradiat.,cancer,onco
+67906,F431400,Metastatic disseminated retinitis,cancer,onco
+18676,B585000,Pathological fracture due to metastatic bone disease,cancer,onco
+48991,5136,X-ray metastasis control,cancer,onco
+8600,1D18.00,Pain from metastases,cancer,onco
+5199,B583200,Cerebral metastasis,cancer,onco
+22267,BB04.00,"[M]Neoplasm, malig, uncertain whether primary or metastatic",cancer,onco
+4403,B577.11,Liver metastases,cancer,onco
+6471,B57..11,Metastases of respiratory and/or digestive systems,cancer,onco
